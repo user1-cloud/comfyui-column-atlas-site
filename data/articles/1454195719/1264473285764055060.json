@@ -1,0 +1,36 @@
+{
+  "schema_version": "2.0.0",
+  "article_id": "1264473285764055060",
+  "author_uid": "1454195719",
+  "title": "送100份《影之刃零》豪华版！！！",
+  "url": "https://t.bilibili.com/1264473285764055060",
+  "opus_id": null,
+  "published_at": "2026-10-29T12:02:09+08:00",
+  "updated_at": "2026-10-29T12:02:09+08:00",
+  "cover_image_id": "img_c3d2ddc7e6bb",
+  "image_count": 1,
+  "images": [
+    {
+      "image_id": "img_c3d2ddc7e6bb",
+      "ordinal": 0,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/cf610a13b570c133fc4596f9a50468cf360046931.png",
+      "width": 3840,
+      "height": 2160,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_c3d2ddc7e6bb.webp",
+          "width": 360,
+          "height": 202
+        },
+        "preview": {
+          "path": "media/preview/img_c3d2ddc7e6bb.webp",
+          "width": 1440,
+          "height": 810
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    }
+  ]
+}

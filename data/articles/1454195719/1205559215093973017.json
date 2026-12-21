@@ -1,0 +1,36 @@
+{
+  "schema_version": "2.0.0",
+  "article_id": "1205559215093973017",
+  "author_uid": "1454195719",
+  "title": "【地平线6】5060笔电强行最高画质",
+  "url": "https://www.bilibili.com/video/BV17cGi6aEd3",
+  "opus_id": null,
+  "published_at": "2026-05-23T17:45:28+08:00",
+  "updated_at": "2026-05-23T17:45:28+08:00",
+  "cover_image_id": "img_555155ec3a8f",
+  "image_count": 1,
+  "images": [
+    {
+      "image_id": "img_555155ec3a8f",
+      "ordinal": 0,
+      "original_url": "https://i2.hdslb.com/bfs/archive/cf6f0baaf252fa20b9735e888841b2b95dddff2f.jpg",
+      "width": 1920,
+      "height": 1080,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_555155ec3a8f.webp",
+          "width": 360,
+          "height": 202
+        },
+        "preview": {
+          "path": "media/preview/img_555155ec3a8f.webp",
+          "width": 1440,
+          "height": 810
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    }
+  ]
+}

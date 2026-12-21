@@ -1,0 +1,36 @@
+{
+  "schema_version": "2.0.0",
+  "article_id": "1265370216698740737",
+  "author_uid": "1454195719",
+  "title": "鲸神开播了？",
+  "url": "https://t.bilibili.com/1265370216698740737",
+  "opus_id": null,
+  "published_at": "2026-10-31T22:02:42+08:00",
+  "updated_at": "2026-10-31T22:02:42+08:00",
+  "cover_image_id": "img_9cb0d0cee38e",
+  "image_count": 1,
+  "images": [
+    {
+      "image_id": "img_9cb0d0cee38e",
+      "ordinal": 0,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/d453c53b9e05890c08962e7a36829aa53747571004608077.png",
+      "width": 2389,
+      "height": 1344,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_9cb0d0cee38e.webp",
+          "width": 360,
+          "height": 203
+        },
+        "preview": {
+          "path": "media/preview/img_9cb0d0cee38e.webp",
+          "width": 1440,
+          "height": 810
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    }
+  ]
+}

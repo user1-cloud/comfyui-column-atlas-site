@@ -1,0 +1,36 @@
+{
+  "schema_version": "2.0.0",
+  "article_id": "876042117171904601",
+  "author_uid": "1454195719",
+  "title": "2023热门年度盘点",
+  "url": "https://t.bilibili.com/876042117171904601",
+  "opus_id": null,
+  "published_at": "2023-12-17T18:10:50+08:00",
+  "updated_at": "2023-12-17T18:10:50+08:00",
+  "cover_image_id": "img_08f53c9760a7",
+  "image_count": 1,
+  "images": [
+    {
+      "image_id": "img_08f53c9760a7",
+      "ordinal": 0,
+      "original_url": "https://i0.hdslb.com/bfs/activity-plat/static/69f9e4f3aac6e9a83ffc867f236bdd0c/7BjavDlpN5.jpg",
+      "width": 300,
+      "height": 300,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_08f53c9760a7.webp",
+          "width": 300,
+          "height": 300
+        },
+        "preview": {
+          "path": "media/preview/img_08f53c9760a7.webp",
+          "width": 300,
+          "height": 300
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "2.0.0",
+  "article_id": "1271313936007823362",
+  "author_uid": "1454195719",
+  "title": "【终潮战争】匕首没入花香",
+  "url": "https://www.bilibili.com/video/BV172sN6CEiq",
+  "opus_id": null,
+  "published_at": "2026-11-16T22:27:22+08:00",
+  "updated_at": "2026-11-16T22:27:22+08:00",
+  "cover_image_id": "img_54d601a1ffa5",
+  "image_count": 1,
+  "images": [
+    {
+      "image_id": "img_54d601a1ffa5",
+      "ordinal": 0,
+      "original_url": "https://i1.hdslb.com/bfs/archive/828b9b0254c9e318b2a453268e407e3a39f60bc1.jpg",
+      "width": 1442,
+      "height": 811,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_54d601a1ffa5.webp",
+          "width": 360,
+          "height": 202
+        },
+        "preview": {
+          "path": "media/preview/img_54d601a1ffa5.webp",
+          "width": 1440,
+          "height": 810
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    }
+  ]
+}

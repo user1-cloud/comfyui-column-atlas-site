@@ -1,0 +1,36 @@
+{
+  "schema_version": "2.0.0",
+  "article_id": "1272813845951283204",
+  "author_uid": "1454195719",
+  "title": "【终末灯塔】荷光者管理员大人",
+  "url": "https://www.bilibili.com/video/BV1kxyszqEW8",
+  "opus_id": null,
+  "published_at": "2026-11-20T23:27:47+08:00",
+  "updated_at": "2026-11-20T23:27:47+08:00",
+  "cover_image_id": "img_b0e1ff076c74",
+  "image_count": 1,
+  "images": [
+    {
+      "image_id": "img_b0e1ff076c74",
+      "ordinal": 0,
+      "original_url": "https://i1.hdslb.com/bfs/archive/1820805daef02383a380db9614ddd2200605cb1d.jpg",
+      "width": 1718,
+      "height": 966,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_b0e1ff076c74.webp",
+          "width": 360,
+          "height": 202
+        },
+        "preview": {
+          "path": "media/preview/img_b0e1ff076c74.webp",
+          "width": 1440,
+          "height": 810
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    }
+  ]
+}

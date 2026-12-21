@@ -1,0 +1,36 @@
+{
+  "schema_version": "2.0.0",
+  "article_id": "1278973580674072584",
+  "author_uid": "1454195719",
+  "title": "【精神污染】滚木之刻（猎奇部分已打码）",
+  "url": "https://www.bilibili.com/video/BV1e9kDz4EjF",
+  "opus_id": null,
+  "published_at": "2026-12-07T13:50:42+08:00",
+  "updated_at": "2026-12-07T13:50:42+08:00",
+  "cover_image_id": "img_88e161240375",
+  "image_count": 1,
+  "images": [
+    {
+      "image_id": "img_88e161240375",
+      "ordinal": 0,
+      "original_url": "https://i0.hdslb.com/bfs/archive/2621361b760adb9d810660984a3fff69ce4c40b2.jpg",
+      "width": 1920,
+      "height": 1080,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_88e161240375.webp",
+          "width": 360,
+          "height": 202
+        },
+        "preview": {
+          "path": "media/preview/img_88e161240375.webp",
+          "width": 1440,
+          "height": 810
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    }
+  ]
+}

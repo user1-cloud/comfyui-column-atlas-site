@@ -1,0 +1,36 @@
+{
+  "schema_version": "2.0.0",
+  "article_id": "1146979735185653808",
+  "author_uid": "1454195719",
+  "title": "python实现的3d魔方命令行渲染",
+  "url": "https://www.bilibili.com/video/BV14bqYBAEkT",
+  "opus_id": null,
+  "published_at": "2025-12-16T21:07:10+08:00",
+  "updated_at": "2025-12-16T21:07:10+08:00",
+  "cover_image_id": "img_db9dfea7af1c",
+  "image_count": 1,
+  "images": [
+    {
+      "image_id": "img_db9dfea7af1c",
+      "ordinal": 0,
+      "original_url": "https://i1.hdslb.com/bfs/archive/0870f11cca79be62459a69c6eb16db6e974ffd70.jpg",
+      "width": 1307,
+      "height": 735,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_db9dfea7af1c.webp",
+          "width": 360,
+          "height": 202
+        },
+        "preview": {
+          "path": "media/preview/img_db9dfea7af1c.webp",
+          "width": 1307,
+          "height": 735
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    }
+  ]
+}

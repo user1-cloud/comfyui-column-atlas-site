@@ -1,0 +1,36 @@
+{
+  "schema_version": "2.0.0",
+  "article_id": "1250146851116548105",
+  "author_uid": "1454195719",
+  "title": "灰蓝：序章 | H3零成本动画测试",
+  "url": "https://www.bilibili.com/video/BV1jxez6tEVb",
+  "opus_id": null,
+  "published_at": "2026-09-20T21:28:16+08:00",
+  "updated_at": "2026-09-20T21:28:16+08:00",
+  "cover_image_id": "img_9852d3c1ee9b",
+  "image_count": 1,
+  "images": [
+    {
+      "image_id": "img_9852d3c1ee9b",
+      "ordinal": 0,
+      "original_url": "https://i1.hdslb.com/bfs/archive/151d4f3682723147b31ce150740314499ad2490e.jpg",
+      "width": 2240,
+      "height": 1260,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_9852d3c1ee9b.webp",
+          "width": 360,
+          "height": 203
+        },
+        "preview": {
+          "path": "media/preview/img_9852d3c1ee9b.webp",
+          "width": 1440,
+          "height": 810
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    }
+  ]
+}

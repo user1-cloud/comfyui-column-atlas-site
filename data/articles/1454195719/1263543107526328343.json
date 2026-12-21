@@ -1,0 +1,36 @@
+{
+  "schema_version": "2.0.0",
+  "article_id": "1263543107526328343",
+  "author_uid": "1454195719",
+  "title": "“奶蛙与现实模糊的美感”",
+  "url": "https://www.bilibili.com/video/BV1H5no6QEdR",
+  "opus_id": null,
+  "published_at": "2026-10-26T23:52:35+08:00",
+  "updated_at": "2026-10-26T23:52:35+08:00",
+  "cover_image_id": "img_5878af1f89fa",
+  "image_count": 1,
+  "images": [
+    {
+      "image_id": "img_5878af1f89fa",
+      "ordinal": 0,
+      "original_url": "https://i1.hdslb.com/bfs/archive/4b74b410e497bcf485fb55b7af5a549c0ade5bda.jpg",
+      "width": 1920,
+      "height": 1080,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_5878af1f89fa.webp",
+          "width": 360,
+          "height": 202
+        },
+        "preview": {
+          "path": "media/preview/img_5878af1f89fa.webp",
+          "width": 1440,
+          "height": 810
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    }
+  ]
+}

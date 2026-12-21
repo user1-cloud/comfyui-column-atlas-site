@@ -1,0 +1,36 @@
+{
+  "schema_version": "2.0.0",
+  "article_id": "1236401547015880707",
+  "author_uid": "1454195719",
+  "title": "“当人们欲分开骸骨，他便化为了尘土。”",
+  "url": "https://www.bilibili.com/video/BV1yfgK6pEFF",
+  "opus_id": null,
+  "published_at": "2026-08-14T20:29:28+08:00",
+  "updated_at": "2026-08-14T20:29:28+08:00",
+  "cover_image_id": "img_589f781f1bf2",
+  "image_count": 1,
+  "images": [
+    {
+      "image_id": "img_589f781f1bf2",
+      "ordinal": 0,
+      "original_url": "https://i0.hdslb.com/bfs/archive/193e453e6c81bc7e5e3c3a81c35b2607b0753e85.jpg",
+      "width": 1920,
+      "height": 1080,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_589f781f1bf2.webp",
+          "width": 360,
+          "height": 202
+        },
+        "preview": {
+          "path": "media/preview/img_589f781f1bf2.webp",
+          "width": 1440,
+          "height": 810
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    }
+  ]
+}

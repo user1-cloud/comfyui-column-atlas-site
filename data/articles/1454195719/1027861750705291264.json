@@ -1,0 +1,36 @@
+{
+  "schema_version": "2.0.0",
+  "article_id": "1027861750705291264",
+  "author_uid": "1454195719",
+  "title": "Lost Rivers，但是升高24个调并且加速为4倍",
+  "url": "https://www.bilibili.com/video/BV1xTFTeHEAt",
+  "opus_id": null,
+  "published_at": "2025-01-29T21:08:33+08:00",
+  "updated_at": "2025-01-29T21:08:33+08:00",
+  "cover_image_id": "img_227af024c5a3",
+  "image_count": 1,
+  "images": [
+    {
+      "image_id": "img_227af024c5a3",
+      "ordinal": 0,
+      "original_url": "https://i2.hdslb.com/bfs/archive/9e2316dcc7697cb09ca0aefff441c9481eaf054e.jpg",
+      "width": 640,
+      "height": 480,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_227af024c5a3.webp",
+          "width": 360,
+          "height": 270
+        },
+        "preview": {
+          "path": "media/preview/img_227af024c5a3.webp",
+          "width": 640,
+          "height": 480
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "2.0.0",
+  "article_id": "1257957962121478178",
+  "author_uid": "1454195719",
+  "title": "【DeepSeek MV】南京夜无电波讯号",
+  "url": "https://www.bilibili.com/video/BV1pxpn6xE24",
+  "opus_id": null,
+  "published_at": "2026-10-11T22:39:22+08:00",
+  "updated_at": "2026-10-11T22:39:22+08:00",
+  "cover_image_id": "img_4c09258a4b27",
+  "image_count": 1,
+  "images": [
+    {
+      "image_id": "img_4c09258a4b27",
+      "ordinal": 0,
+      "original_url": "https://i0.hdslb.com/bfs/archive/40c2d33932578aed95f4a0d1c86e64c948c1f206.jpg",
+      "width": 1920,
+      "height": 1080,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_4c09258a4b27.webp",
+          "width": 360,
+          "height": 202
+        },
+        "preview": {
+          "path": "media/preview/img_4c09258a4b27.webp",
+          "width": 1440,
+          "height": 810
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "2.0.0",
+  "article_id": "995921865652305927",
+  "author_uid": "1454195719",
+  "title": "我能在电脑健忘的情况下通关我的世界吗？",
+  "url": "https://www.bilibili.com/video/BV1mRDHYVEo6",
+  "opus_id": null,
+  "published_at": "2024-11-04T19:25:29+08:00",
+  "updated_at": "2024-11-04T19:25:29+08:00",
+  "cover_image_id": "img_f998537ef9b5",
+  "image_count": 1,
+  "images": [
+    {
+      "image_id": "img_f998537ef9b5",
+      "ordinal": 0,
+      "original_url": "https://i0.hdslb.com/bfs/archive/86cf493888b8e25393e4d05ad4fc2034f7632efd.jpg",
+      "width": 480,
+      "height": 360,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_f998537ef9b5.webp",
+          "width": 360,
+          "height": 270
+        },
+        "preview": {
+          "path": "media/preview/img_f998537ef9b5.webp",
+          "width": 480,
+          "height": 360
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    }
+  ]
+}

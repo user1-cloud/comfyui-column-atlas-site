@@ -1,0 +1,36 @@
+{
+  "schema_version": "2.0.0",
+  "article_id": "1275244964957126693",
+  "author_uid": "1454195719",
+  "title": "衣服给我",
+  "url": "https://www.bilibili.com/video/BV1ty1szEEEH",
+  "opus_id": null,
+  "published_at": "2026-11-27T12:41:46+08:00",
+  "updated_at": "2026-11-27T12:41:46+08:00",
+  "cover_image_id": "img_54324944888c",
+  "image_count": 1,
+  "images": [
+    {
+      "image_id": "img_54324944888c",
+      "ordinal": 0,
+      "original_url": "https://i0.hdslb.com/bfs/archive/a98c7c7d04b68823082689546b989e78c7abcd8b.jpg",
+      "width": 1920,
+      "height": 1080,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_54324944888c.webp",
+          "width": 360,
+          "height": 202
+        },
+        "preview": {
+          "path": "media/preview/img_54324944888c.webp",
+          "width": 1440,
+          "height": 810
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    }
+  ]
+}

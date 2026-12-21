@@ -1,0 +1,36 @@
+{
+  "schema_version": "2.0.0",
+  "article_id": "1237137549766426627",
+  "author_uid": "1454195719",
+  "title": "乙骨忧奶",
+  "url": "https://www.bilibili.com/video/BV1UnbX66Edt",
+  "opus_id": null,
+  "published_at": "2026-08-16T20:05:32+08:00",
+  "updated_at": "2026-08-16T20:05:32+08:00",
+  "cover_image_id": "img_597b714237f1",
+  "image_count": 1,
+  "images": [
+    {
+      "image_id": "img_597b714237f1",
+      "ordinal": 0,
+      "original_url": "https://i1.hdslb.com/bfs/archive/221e5d5c88b23beeb96949bf1c8dac03d6e816b5.jpg",
+      "width": 1920,
+      "height": 1080,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_597b714237f1.webp",
+          "width": 360,
+          "height": 202
+        },
+        "preview": {
+          "path": "media/preview/img_597b714237f1.webp",
+          "width": 1440,
+          "height": 810
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    }
+  ]
+}

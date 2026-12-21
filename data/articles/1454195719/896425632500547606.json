@@ -1,0 +1,36 @@
+{
+  "schema_version": "2.0.0",
+  "article_id": "896425632500547606",
+  "author_uid": "1454195719",
+  "title": "我参与了投票​梅西在中国的评价 我投给了“哟西”",
+  "url": "https://t.bilibili.com/896425632500547606",
+  "opus_id": null,
+  "published_at": "2024-02-10T16:29:17+08:00",
+  "updated_at": "2024-02-10T16:29:17+08:00",
+  "cover_image_id": "img_e258fdb3d50e",
+  "image_count": 1,
+  "images": [
+    {
+      "image_id": "img_e258fdb3d50e",
+      "ordinal": 0,
+      "original_url": "https://i0.hdslb.com/bfs/archive/642ca03663e8f98c9279dcca406996d5b69818f4.jpg",
+      "width": 980,
+      "height": 612,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_e258fdb3d50e.webp",
+          "width": 360,
+          "height": 225
+        },
+        "preview": {
+          "path": "media/preview/img_e258fdb3d50e.webp",
+          "width": 980,
+          "height": 612
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "2.0.0",
+  "article_id": "1282772406220357632",
+  "author_uid": "1454195719",
+  "title": "【琵琶曲】最具张力版 Kling 4.5 Preview",
+  "url": "https://www.bilibili.com/video/BV1nBmfzMEKw",
+  "opus_id": null,
+  "published_at": "2026-12-17T19:32:05+08:00",
+  "updated_at": "2026-12-17T19:32:05+08:00",
+  "cover_image_id": "img_392f1403208d",
+  "image_count": 1,
+  "images": [
+    {
+      "image_id": "img_392f1403208d",
+      "ordinal": 0,
+      "original_url": "https://i2.hdslb.com/bfs/archive/0ac35f036f21410d6c58b734486fa3f30eaa81fe.jpg",
+      "width": 2047,
+      "height": 1151,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_392f1403208d.webp",
+          "width": 360,
+          "height": 202
+        },
+        "preview": {
+          "path": "media/preview/img_392f1403208d.webp",
+          "width": 1440,
+          "height": 810
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    }
+  ]
+}

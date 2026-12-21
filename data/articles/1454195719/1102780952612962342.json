@@ -1,0 +1,36 @@
+{
+  "schema_version": "2.0.0",
+  "article_id": "1102780952612962342",
+  "author_uid": "1454195719",
+  "title": "豆包所认为的中国历史上最无耻的人",
+  "url": "https://www.bilibili.com/video/BV1sdewzpEkb",
+  "opus_id": null,
+  "published_at": "2025-08-19T18:33:19+08:00",
+  "updated_at": "2025-08-19T18:33:19+08:00",
+  "cover_image_id": "img_af10d8966478",
+  "image_count": 1,
+  "images": [
+    {
+      "image_id": "img_af10d8966478",
+      "ordinal": 0,
+      "original_url": "https://i0.hdslb.com/bfs/archive/b2d5f65f6f0d89909b523910b568a5196deb8783.jpg",
+      "width": 626,
+      "height": 352,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_af10d8966478.webp",
+          "width": 360,
+          "height": 202
+        },
+        "preview": {
+          "path": "media/preview/img_af10d8966478.webp",
+          "width": 626,
+          "height": 352
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    }
+  ]
+}

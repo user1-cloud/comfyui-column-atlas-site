@@ -1,0 +1,36 @@
+{
+  "schema_version": "2.0.0",
+  "article_id": "1253738968510365701",
+  "author_uid": "1454195719",
+  "title": "实验体【A.N.D.Y.】",
+  "url": "https://www.bilibili.com/video/BV1huad64EPj",
+  "opus_id": null,
+  "published_at": "2026-09-30T13:47:31+08:00",
+  "updated_at": "2026-09-30T13:47:31+08:00",
+  "cover_image_id": "img_9b601aaea1e4",
+  "image_count": 1,
+  "images": [
+    {
+      "image_id": "img_9b601aaea1e4",
+      "ordinal": 0,
+      "original_url": "https://i1.hdslb.com/bfs/archive/118c4dcfa292044163053539a0e631a489199c12.jpg",
+      "width": 960,
+      "height": 540,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_9b601aaea1e4.webp",
+          "width": 360,
+          "height": 202
+        },
+        "preview": {
+          "path": "media/preview/img_9b601aaea1e4.webp",
+          "width": 960,
+          "height": 540
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    }
+  ]
+}

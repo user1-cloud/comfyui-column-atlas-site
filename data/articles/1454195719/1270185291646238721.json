@@ -1,0 +1,36 @@
+{
+  "schema_version": "2.0.0",
+  "article_id": "1270185291646238721",
+  "author_uid": "1454195719",
+  "title": "视频模型的开源盛世",
+  "url": "https://t.bilibili.com/1270185291646238721",
+  "opus_id": null,
+  "published_at": "2026-11-13T21:27:39+08:00",
+  "updated_at": "2026-11-13T21:27:39+08:00",
+  "cover_image_id": "img_241c4822800b",
+  "image_count": 1,
+  "images": [
+    {
+      "image_id": "img_241c4822800b",
+      "ordinal": 0,
+      "original_url": "https://i1.hdslb.com/bfs/archive/96f65058361a69e9b597e612dcc0a954d757f8cc.jpg",
+      "width": 1672,
+      "height": 940,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_241c4822800b.webp",
+          "width": 360,
+          "height": 202
+        },
+        "preview": {
+          "path": "media/preview/img_241c4822800b.webp",
+          "width": 1440,
+          "height": 810
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    }
+  ]
+}

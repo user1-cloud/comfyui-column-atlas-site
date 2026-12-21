@@ -1,0 +1,36 @@
+{
+  "schema_version": "2.0.0",
+  "article_id": "1269445887240699906",
+  "author_uid": "1454195719",
+  "title": "【AI】666漂子这期在教学楼摸到专武了 四区兄弟秒开仙豪模式",
+  "url": "https://www.bilibili.com/video/BV1S4W26CEn5",
+  "opus_id": null,
+  "published_at": "2026-11-11T21:38:23+08:00",
+  "updated_at": "2026-11-11T21:38:23+08:00",
+  "cover_image_id": "img_89e087aa51ee",
+  "image_count": 1,
+  "images": [
+    {
+      "image_id": "img_89e087aa51ee",
+      "ordinal": 0,
+      "original_url": "https://i2.hdslb.com/bfs/archive/38478f105418aaf7d7f5b3dcf6ca8e47977d6576.jpg",
+      "width": 1890,
+      "height": 1063,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_89e087aa51ee.webp",
+          "width": 360,
+          "height": 202
+        },
+        "preview": {
+          "path": "media/preview/img_89e087aa51ee.webp",
+          "width": 1440,
+          "height": 810
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    }
+  ]
+}

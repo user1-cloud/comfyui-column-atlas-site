@@ -1,0 +1,36 @@
+{
+  "schema_version": "2.0.0",
+  "article_id": "1241229322208935941",
+  "author_uid": "1454195719",
+  "title": "佩丽卡的背叛",
+  "url": "https://www.bilibili.com/video/BV1T8496iEkM",
+  "opus_id": null,
+  "published_at": "2026-08-27T20:43:42+08:00",
+  "updated_at": "2026-08-27T20:43:42+08:00",
+  "cover_image_id": "img_5441718a4e03",
+  "image_count": 1,
+  "images": [
+    {
+      "image_id": "img_5441718a4e03",
+      "ordinal": 0,
+      "original_url": "https://i0.hdslb.com/bfs/archive/5c4c757dcad6db01e2461fd307e7164e546b9d6a.jpg",
+      "width": 2560,
+      "height": 1440,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_5441718a4e03.webp",
+          "width": 360,
+          "height": 202
+        },
+        "preview": {
+          "path": "media/preview/img_5441718a4e03.webp",
+          "width": 1440,
+          "height": 810
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    }
+  ]
+}

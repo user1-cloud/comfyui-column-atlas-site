@@ -1,0 +1,36 @@
+{
+  "schema_version": "2.0.0",
+  "article_id": "1137976822346022921",
+  "author_uid": "1454195719",
+  "title": "吸大麻的后果",
+  "url": "https://www.bilibili.com/video/BV1KyUpBaExs",
+  "opus_id": null,
+  "published_at": "2025-11-22T14:51:16+08:00",
+  "updated_at": "2025-11-22T14:51:16+08:00",
+  "cover_image_id": "img_cc09eaa53643",
+  "image_count": 1,
+  "images": [
+    {
+      "image_id": "img_cc09eaa53643",
+      "ordinal": 0,
+      "original_url": "https://i0.hdslb.com/bfs/archive/d9ac644efb2a069044ec073ebea47198d46db6bb.jpg",
+      "width": 654,
+      "height": 368,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_cc09eaa53643.webp",
+          "width": 360,
+          "height": 203
+        },
+        "preview": {
+          "path": "media/preview/img_cc09eaa53643.webp",
+          "width": 654,
+          "height": 368
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    }
+  ]
+}

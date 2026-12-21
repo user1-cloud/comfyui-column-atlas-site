@@ -1,0 +1,36 @@
+{
+  "schema_version": "2.0.0",
+  "article_id": "1272089014398091289",
+  "author_uid": "1454195719",
+  "title": "【终末地】女管の东京闪景",
+  "url": "https://www.bilibili.com/video/BV1edsD6PEnu",
+  "opus_id": null,
+  "published_at": "2026-11-19T00:35:04+08:00",
+  "updated_at": "2026-11-19T00:35:04+08:00",
+  "cover_image_id": "img_0934be207b35",
+  "image_count": 1,
+  "images": [
+    {
+      "image_id": "img_0934be207b35",
+      "ordinal": 0,
+      "original_url": "https://i1.hdslb.com/bfs/archive/f869f1e24a9f60eb185652b01abb45e0503cc831.jpg",
+      "width": 1920,
+      "height": 1080,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_0934be207b35.webp",
+          "width": 360,
+          "height": 202
+        },
+        "preview": {
+          "path": "media/preview/img_0934be207b35.webp",
+          "width": 1440,
+          "height": 810
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    }
+  ]
+}

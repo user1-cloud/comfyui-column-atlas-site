@@ -1,0 +1,36 @@
+{
+  "schema_version": "2.0.0",
+  "article_id": "1284096652017139735",
+  "author_uid": "1454195719",
+  "title": "源 石 战 甲 ！",
+  "url": "https://www.bilibili.com/video/BV1kdURzPEV7",
+  "opus_id": null,
+  "published_at": "2026-12-21T09:10:50+08:00",
+  "updated_at": "2026-12-21T09:10:50+08:00",
+  "cover_image_id": "img_db8dd5347d1b",
+  "image_count": 1,
+  "images": [
+    {
+      "image_id": "img_db8dd5347d1b",
+      "ordinal": 0,
+      "original_url": "https://i0.hdslb.com/bfs/archive/ff3560dd16aea8fa7f2677d93df2b04cb6a250b2.jpg",
+      "width": 2048,
+      "height": 1152,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_db8dd5347d1b.webp",
+          "width": 360,
+          "height": 202
+        },
+        "preview": {
+          "path": "media/preview/img_db8dd5347d1b.webp",
+          "width": 1440,
+          "height": 810
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    }
+  ]
+}

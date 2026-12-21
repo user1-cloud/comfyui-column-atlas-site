@@ -1,0 +1,36 @@
+{
+  "schema_version": "2.0.0",
+  "article_id": "1235623320451285010",
+  "author_uid": "1454195719",
+  "title": "奶 龙",
+  "url": "https://www.bilibili.com/video/BV1Z2g56eEB9",
+  "opus_id": null,
+  "published_at": "2026-08-12T18:09:33+08:00",
+  "updated_at": "2026-08-12T18:09:33+08:00",
+  "cover_image_id": "img_3a60b4b8489e",
+  "image_count": 1,
+  "images": [
+    {
+      "image_id": "img_3a60b4b8489e",
+      "ordinal": 0,
+      "original_url": "https://i0.hdslb.com/bfs/archive/bcb823281c5710a4fccb90cb4c12fbf13e5d2e58.jpg",
+      "width": 1878,
+      "height": 1056,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_3a60b4b8489e.webp",
+          "width": 360,
+          "height": 202
+        },
+        "preview": {
+          "path": "media/preview/img_3a60b4b8489e.webp",
+          "width": 1440,
+          "height": 810
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    }
+  ]
+}

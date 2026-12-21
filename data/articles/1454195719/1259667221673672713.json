@@ -1,0 +1,36 @@
+{
+  "schema_version": "2.0.0",
+  "article_id": "1259667221673672713",
+  "author_uid": "1454195719",
+  "title": "选择一个奶伴，陪你洞穴潜水",
+  "url": "https://www.bilibili.com/video/BV1o8JD6WEPw",
+  "opus_id": null,
+  "published_at": "2026-10-16T13:12:10+08:00",
+  "updated_at": "2026-10-16T13:12:10+08:00",
+  "cover_image_id": "img_f1297e86fc6d",
+  "image_count": 1,
+  "images": [
+    {
+      "image_id": "img_f1297e86fc6d",
+      "ordinal": 0,
+      "original_url": "https://i2.hdslb.com/bfs/archive/d80e696875df26a6235f56c07e1e4503919793e9.jpg",
+      "width": 1080,
+      "height": 607,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_f1297e86fc6d.webp",
+          "width": 360,
+          "height": 202
+        },
+        "preview": {
+          "path": "media/preview/img_f1297e86fc6d.webp",
+          "width": 1080,
+          "height": 607
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    }
+  ]
+}

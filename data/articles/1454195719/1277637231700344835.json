@@ -1,0 +1,36 @@
+{
+  "schema_version": "2.0.0",
+  "article_id": "1277637231700344835",
+  "author_uid": "1454195719",
+  "title": "滚木之战",
+  "url": "https://www.bilibili.com/video/BV1jfk1zUEEv",
+  "opus_id": null,
+  "published_at": "2026-12-03T23:24:59+08:00",
+  "updated_at": "2026-12-03T23:24:59+08:00",
+  "cover_image_id": "img_9085e0ba8a56",
+  "image_count": 1,
+  "images": [
+    {
+      "image_id": "img_9085e0ba8a56",
+      "ordinal": 0,
+      "original_url": "https://i0.hdslb.com/bfs/archive/918aa512f0c2015fb784a3a64ac9469950e2ae37.jpg",
+      "width": 1920,
+      "height": 1080,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_9085e0ba8a56.webp",
+          "width": 360,
+          "height": 202
+        },
+        "preview": {
+          "path": "media/preview/img_9085e0ba8a56.webp",
+          "width": 1440,
+          "height": 810
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    }
+  ]
+}

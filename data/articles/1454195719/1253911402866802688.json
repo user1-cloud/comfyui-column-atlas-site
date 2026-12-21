@@ -1,0 +1,36 @@
+{
+  "schema_version": "2.0.0",
+  "article_id": "1253911402866802688",
+  "author_uid": "1454195719",
+  "title": "“高冷西装的硬核才是王道，你的萌系鲸娘根本没技巧”",
+  "url": "https://www.bilibili.com/video/BV1yTaf6sEfq",
+  "opus_id": null,
+  "published_at": "2026-10-01T00:56:39+08:00",
+  "updated_at": "2026-10-01T00:56:39+08:00",
+  "cover_image_id": "img_c61a74b28eb4",
+  "image_count": 1,
+  "images": [
+    {
+      "image_id": "img_c61a74b28eb4",
+      "ordinal": 0,
+      "original_url": "https://i0.hdslb.com/bfs/archive/ce5ce2fb794d8eb31a466bcdf5f3058971772690.jpg",
+      "width": 1296,
+      "height": 729,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_c61a74b28eb4.webp",
+          "width": 360,
+          "height": 202
+        },
+        "preview": {
+          "path": "media/preview/img_c61a74b28eb4.webp",
+          "width": 1296,
+          "height": 729
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "2.0.0",
+  "article_id": "1173327139093610499",
+  "author_uid": "1454195719",
+  "title": "c++作业 蛇对蛇 Demo",
+  "url": "https://www.bilibili.com/video/BV1qVftBWEoL",
+  "opus_id": null,
+  "published_at": "2026-02-25T21:08:33+08:00",
+  "updated_at": "2026-02-25T21:08:33+08:00",
+  "cover_image_id": "img_8ae5fb2b32e7",
+  "image_count": 1,
+  "images": [
+    {
+      "image_id": "img_8ae5fb2b32e7",
+      "ordinal": 0,
+      "original_url": "https://i2.hdslb.com/bfs/archive/df06538277e46e6823039f2aa9f0d2dd79a2349a.jpg",
+      "width": 1728,
+      "height": 972,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_8ae5fb2b32e7.webp",
+          "width": 360,
+          "height": 202
+        },
+        "preview": {
+          "path": "media/preview/img_8ae5fb2b32e7.webp",
+          "width": 1440,
+          "height": 810
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    }
+  ]
+}

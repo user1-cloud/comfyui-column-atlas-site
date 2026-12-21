@@ -1,0 +1,36 @@
+{
+  "schema_version": "2.0.0",
+  "article_id": "1244226539378180112",
+  "author_uid": "1454195719",
+  "title": "阿达希尔，都是你的错……",
+  "url": "https://www.bilibili.com/video/BV1rxt66REBx",
+  "opus_id": null,
+  "published_at": "2026-09-04T22:34:26+08:00",
+  "updated_at": "2026-09-04T22:34:26+08:00",
+  "cover_image_id": "img_ad89347cdc7b",
+  "image_count": 1,
+  "images": [
+    {
+      "image_id": "img_ad89347cdc7b",
+      "ordinal": 0,
+      "original_url": "https://i0.hdslb.com/bfs/archive/d6eb8f967dbd5c8bdbd64aaf2ec439d5089669f4.jpg",
+      "width": 1920,
+      "height": 1080,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_ad89347cdc7b.webp",
+          "width": 360,
+          "height": 202
+        },
+        "preview": {
+          "path": "media/preview/img_ad89347cdc7b.webp",
+          "width": 1440,
+          "height": 810
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    }
+  ]
+}

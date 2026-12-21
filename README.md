@@ -2,9 +2,9 @@
 
 本站由三层组成，彼此解耦：
 
-1. **采集层**（`atlas collect`）：手动运行时抓取 LoginAnonymous（UID 1454195719）B 站账号的专栏图文并下载原图到本地 `.originals/`，只更新专栏记录里的标题、时间与图片清单。
+1. **采集层**（`atlas collect`）：手动运行时抓取 LoginAnonymous（UID 1454195719）B 站账号的所有动态（视频、cv 专栏、opus 图文、转发、纯文字等）并下载原图/封面到本地 `.originals/`，只更新专栏记录里的标题、时间与图片清单。
 2. **解析层**（`atlas parse column <UID/专栏ID>` / `atlas parse image <文件>`）：解析图片里的 ComfyUI 工作流，把提示词、LoRA 用量、基础模型写回对应专栏的 JSON 记录。解析报错只出现在解析层输出和本地日志中，不会写入数据库。
-3. **网页层**（`atlas publish` + `atlas build`）：只读取 `data/` 数据库，派生索引/搜索/预览图并构建静态站；页面不显示任何解析状态或错误，空字段直接显示为空。
+3. **网页层**（`atlas publish` + `atlas build`）：只读取 `data/` 数据库，派生索引/搜索/预览图并构建静态站；首页默认开启“仅显示含工作流的”筛选，卡片显示“x 张带工作流 / 共 x 张”，并基于 GitHub 提交记录生成更新日志页；页面不显示任何解析状态或错误，空字段直接显示为空。
 
 ## 配置
 
@@ -21,7 +21,7 @@
 ```powershell
 $atlas = "..\comfyui-column-atlas-template\.venv\Scripts\atlas.exe"
 
-# 采集：抓取自己 B 站账号的新专栏 / 更新并下载原图
+# 采集：抓取自己 B 站账号的全部动态（视频/专栏/opus/转发/文字）并下载原图或封面
 & $atlas collect --config atlas.yaml
 
 # 解析：解析某个专栏的全部正文图并写回数据库（也可 --image 指定若干张图片按顺序对应）
@@ -32,7 +32,7 @@ $atlas = "..\comfyui-column-atlas-template\.venv\Scripts\atlas.exe"
 # 发布 + 校验 + 构建 + 隐私扫描
 & $atlas all --config atlas.yaml --template-dir ..\comfyui-column-atlas-template
 
-# 手动一键：抓取并下载自己 B 站账号的专栏图文 -> 交给解析层解析 -> 发布
+# 手动一键：抓取并下载自己 B 站账号的全部动态 -> 交给解析层解析 -> 发布
 # 只在本地手动运行，不放进 GitHub Actions，也不需要定时任务
 & $atlas sync --config atlas.yaml
 ```

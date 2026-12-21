@@ -1,0 +1,36 @@
+{
+  "schema_version": "2.0.0",
+  "article_id": "1200300663261626373",
+  "author_uid": "1454195719",
+  "title": "我参与了投票​谁是最大的太阳？ 我投给了“3Blue1Brown”",
+  "url": "https://t.bilibili.com/1200300663261626373",
+  "opus_id": null,
+  "published_at": "2026-05-09T13:39:36+08:00",
+  "updated_at": "2026-05-09T13:39:36+08:00",
+  "cover_image_id": "img_3f1e15722f1e",
+  "image_count": 1,
+  "images": [
+    {
+      "image_id": "img_3f1e15722f1e",
+      "ordinal": 0,
+      "original_url": "https://i2.hdslb.com/bfs/archive/0b0a160e177dafb8952b535cb430313384aadce6.jpg",
+      "width": 1816,
+      "height": 1022,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_3f1e15722f1e.webp",
+          "width": 360,
+          "height": 203
+        },
+        "preview": {
+          "path": "media/preview/img_3f1e15722f1e.webp",
+          "width": 1440,
+          "height": 810
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    }
+  ]
+}
