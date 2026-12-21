@@ -47,7 +47,32 @@
           "source_node_id": "153"
         }
       ],
-      "lora_usages": [],
+      "lora_usages": [
+        {
+          "model_key": "lora_sha256_ddc1017313df2b92a11680bf816846d6197815f75c6afd977cbbc3b06319f035",
+          "enabled": true,
+          "stack_order": 0,
+          "strength_model": -1.49,
+          "strength_clip": 0.0,
+          "source_node_id": "278"
+        },
+        {
+          "model_key": "lora_sha256_6cdc01750bae7c05d593c068d215d8e35eaf000f163a9e00c6fa77d2bb8eb596",
+          "enabled": true,
+          "stack_order": 1,
+          "strength_model": -2.0,
+          "strength_clip": 0.0,
+          "source_node_id": "278"
+        },
+        {
+          "model_key": "lora_sha256_b6186f0dad9c393a5f0a29b8424255ebd0b33e51e260e107df2206d3f0a6d2ba",
+          "enabled": true,
+          "stack_order": 2,
+          "strength_model": 0.43,
+          "strength_clip": 0.0,
+          "source_node_id": "278"
+        }
+      ],
       "base_models": [
         {
           "kind": "checkpoint",
@@ -96,7 +121,32 @@
           "source_node_id": "153"
         }
       ],
-      "lora_usages": [],
+      "lora_usages": [
+        {
+          "model_key": "lora_sha256_ddc1017313df2b92a11680bf816846d6197815f75c6afd977cbbc3b06319f035",
+          "enabled": true,
+          "stack_order": 0,
+          "strength_model": -1.49,
+          "strength_clip": 0.0,
+          "source_node_id": "278"
+        },
+        {
+          "model_key": "lora_sha256_6cdc01750bae7c05d593c068d215d8e35eaf000f163a9e00c6fa77d2bb8eb596",
+          "enabled": true,
+          "stack_order": 1,
+          "strength_model": -2.0,
+          "strength_clip": 0.0,
+          "source_node_id": "278"
+        },
+        {
+          "model_key": "lora_sha256_b6186f0dad9c393a5f0a29b8424255ebd0b33e51e260e107df2206d3f0a6d2ba",
+          "enabled": true,
+          "stack_order": 2,
+          "strength_model": 0.43,
+          "strength_clip": 0.0,
+          "source_node_id": "278"
+        }
+      ],
       "base_models": [
         {
           "kind": "checkpoint",
@@ -145,7 +195,32 @@
           "source_node_id": "153"
         }
       ],
-      "lora_usages": [],
+      "lora_usages": [
+        {
+          "model_key": "lora_sha256_ddc1017313df2b92a11680bf816846d6197815f75c6afd977cbbc3b06319f035",
+          "enabled": true,
+          "stack_order": 0,
+          "strength_model": -1.49,
+          "strength_clip": 0.0,
+          "source_node_id": "278"
+        },
+        {
+          "model_key": "lora_sha256_6cdc01750bae7c05d593c068d215d8e35eaf000f163a9e00c6fa77d2bb8eb596",
+          "enabled": true,
+          "stack_order": 1,
+          "strength_model": -2.0,
+          "strength_clip": 0.0,
+          "source_node_id": "278"
+        },
+        {
+          "model_key": "lora_sha256_b6186f0dad9c393a5f0a29b8424255ebd0b33e51e260e107df2206d3f0a6d2ba",
+          "enabled": true,
+          "stack_order": 2,
+          "strength_model": 0.43,
+          "strength_clip": 0.0,
+          "source_node_id": "278"
+        }
+      ],
       "base_models": [
         {
           "kind": "checkpoint",
@@ -194,7 +269,32 @@
           "source_node_id": "153"
         }
       ],
-      "lora_usages": [],
+      "lora_usages": [
+        {
+          "model_key": "lora_sha256_ddc1017313df2b92a11680bf816846d6197815f75c6afd977cbbc3b06319f035",
+          "enabled": true,
+          "stack_order": 0,
+          "strength_model": -1.49,
+          "strength_clip": 0.0,
+          "source_node_id": "278"
+        },
+        {
+          "model_key": "lora_sha256_6cdc01750bae7c05d593c068d215d8e35eaf000f163a9e00c6fa77d2bb8eb596",
+          "enabled": true,
+          "stack_order": 1,
+          "strength_model": -2.0,
+          "strength_clip": 0.0,
+          "source_node_id": "278"
+        },
+        {
+          "model_key": "lora_sha256_b6186f0dad9c393a5f0a29b8424255ebd0b33e51e260e107df2206d3f0a6d2ba",
+          "enabled": true,
+          "stack_order": 2,
+          "strength_model": 0.43,
+          "strength_clip": 0.0,
+          "source_node_id": "278"
+        }
+      ],
       "base_models": [
         {
           "kind": "checkpoint",

@@ -37,7 +37,32 @@
           "source_node_id": "56"
         }
       ],
-      "lora_usages": [],
+      "lora_usages": [
+        {
+          "model_key": "lora_sha256_3fb3676168c34c7770b007a713dbadfc0ea51d494fe39b61e49cb6ea4691b71e",
+          "enabled": true,
+          "stack_order": 0,
+          "strength_model": 0.86,
+          "strength_clip": 0.6,
+          "source_node_id": "80"
+        },
+        {
+          "model_key": "lora_sha256_1aefbe978371897d2faacd42cb781a3950547e44a2a7cf6d9af962a6b515c0a4",
+          "enabled": true,
+          "stack_order": 1,
+          "strength_model": 0.85,
+          "strength_clip": 0.6,
+          "source_node_id": "80"
+        },
+        {
+          "model_key": "lora_sha256_826b1b260f41784fb16340f5f3eb548479073561200844eec2ac9c0012c7bbef",
+          "enabled": true,
+          "stack_order": 2,
+          "strength_model": 0.4,
+          "strength_clip": 0.58,
+          "source_node_id": "80"
+        }
+      ],
       "base_models": [
         {
           "kind": "text_encoder",
@@ -80,7 +105,32 @@
           "source_node_id": "56"
         }
       ],
-      "lora_usages": [],
+      "lora_usages": [
+        {
+          "model_key": "lora_sha256_3fb3676168c34c7770b007a713dbadfc0ea51d494fe39b61e49cb6ea4691b71e",
+          "enabled": true,
+          "stack_order": 0,
+          "strength_model": 0.86,
+          "strength_clip": 0.6,
+          "source_node_id": "80"
+        },
+        {
+          "model_key": "lora_sha256_1aefbe978371897d2faacd42cb781a3950547e44a2a7cf6d9af962a6b515c0a4",
+          "enabled": true,
+          "stack_order": 1,
+          "strength_model": 0.85,
+          "strength_clip": 0.6,
+          "source_node_id": "80"
+        },
+        {
+          "model_key": "lora_sha256_826b1b260f41784fb16340f5f3eb548479073561200844eec2ac9c0012c7bbef",
+          "enabled": true,
+          "stack_order": 2,
+          "strength_model": 0.4,
+          "strength_clip": 0.58,
+          "source_node_id": "80"
+        }
+      ],
       "base_models": [
         {
           "kind": "text_encoder",

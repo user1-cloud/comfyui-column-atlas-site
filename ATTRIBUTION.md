@@ -1,6 +1,6 @@
 # Attribution
 
-- Column titles, prompts, author names, images and any other original content remain the property of their respective authors on Bilibili.
+- Column titles, prompts, author names, images and any other original content remain the property of their respective authors.
 - This site indexes only public information, keeps original links (`https://www.bilibili.com/read/cv<id>`) and does not claim any additional license.
 - Original images are never stored in this repository; only sanitized thumbnails and previews are generated for display, with an external link back to the original image URL.
 - LoRA model names, filenames and CivitAI metadata are shown for identification purposes only.

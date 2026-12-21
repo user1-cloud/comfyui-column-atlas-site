@@ -37,7 +37,32 @@
           "source_node_id": "56"
         }
       ],
-      "lora_usages": [],
+      "lora_usages": [
+        {
+          "model_key": "lora_sha256_1aa1e5a2bd6222759ab59b77318a4e2a93b78ab12d795c82e4d237a2037c2c32",
+          "enabled": true,
+          "stack_order": 0,
+          "strength_model": 1.0,
+          "strength_clip": 1.0,
+          "source_node_id": "80"
+        },
+        {
+          "model_key": "lora_sha256_8cf2068c654ffc8f1e0478d251faa8c6b9f7fa1ad192f00063524202e61ba343",
+          "enabled": true,
+          "stack_order": 1,
+          "strength_model": 1.0,
+          "strength_clip": 1.0,
+          "source_node_id": "80"
+        },
+        {
+          "model_key": "lora_sha256_826b1b260f41784fb16340f5f3eb548479073561200844eec2ac9c0012c7bbef",
+          "enabled": true,
+          "stack_order": 2,
+          "strength_model": 1.0,
+          "strength_clip": 1.0,
+          "source_node_id": "80"
+        }
+      ],
       "base_models": [
         {
           "kind": "text_encoder",

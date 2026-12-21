@@ -1,6 +1,6 @@
 # Data sources
 
-This site indexes a locally stored archive of publicly published Bilibili columns about ComfyUI workflows. Every column keeps its original title, author UID, publish date and source link; titles and prompts are never translated or rewritten.
+This site indexes a locally stored archive of ComfyUI columns. Every column keeps its original title, author UID, publish date and source link; titles and prompts are never translated or rewritten.
 
 - A column is included only when at least one image contains a valid ComfyUI workflow prompt.
 - Images without workflows stay visible with the column, but they never produce prompt entries or model usage.
@@ -8,7 +8,7 @@ This site indexes a locally stored archive of publicly published Bilibili column
 
 # How data is updated
 
-Data is generated entirely on the maintainer's machine from the pre-crawled local archive. The updater does not call Bilibili APIs, does not need cookies, and does not depend on cloud fetching. After each update, data is validated against the JSON Schema, checked for referential integrity and scanned for privacy leaks before the static site is built locally.
+Data is generated entirely on the maintainer's machine from the local archive. The updater does not rely on online APIs, cookies, or cloud fetching. After each update, data is validated against the JSON Schema, checked for referential integrity and scanned for privacy leaks before the static site is built locally.
 
 Local model scan results come only from the maintainer's machine and are never overwritten as “missing” in the cloud. Newly seen models remain “not checked” until a local scan runs.
 

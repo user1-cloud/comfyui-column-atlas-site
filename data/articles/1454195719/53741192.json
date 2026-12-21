@@ -42,7 +42,24 @@
           "source_node_id": "77"
         }
       ],
-      "lora_usages": [],
+      "lora_usages": [
+        {
+          "model_key": "lora_sha256_2dedb1ae9e6704ef36413e394d0fd7bb254ad8f1afce05afb4779b189c19bbe8",
+          "enabled": true,
+          "stack_order": 0,
+          "strength_model": 0.65,
+          "strength_clip": 0.62,
+          "source_node_id": "124"
+        },
+        {
+          "model_key": "lora_sha256_3c8f6ad6eeae73403eada4c28ab079a3fc75023633c6e8013f2108e816ffa320",
+          "enabled": true,
+          "stack_order": 1,
+          "strength_model": 0.3,
+          "strength_clip": 0.3,
+          "source_node_id": "124"
+        }
+      ],
       "base_models": [
         {
           "kind": "text_encoder",
@@ -90,7 +107,24 @@
           "source_node_id": "77"
         }
       ],
-      "lora_usages": [],
+      "lora_usages": [
+        {
+          "model_key": "lora_sha256_2dedb1ae9e6704ef36413e394d0fd7bb254ad8f1afce05afb4779b189c19bbe8",
+          "enabled": true,
+          "stack_order": 0,
+          "strength_model": 0.93,
+          "strength_clip": 0.89,
+          "source_node_id": "124"
+        },
+        {
+          "model_key": "lora_sha256_44e8aff1cfd7f49ad2fdeb7f97c380665f6e9fe87311916ba9dc4e79a8f44552",
+          "enabled": true,
+          "stack_order": 1,
+          "strength_model": 0.76,
+          "strength_clip": 0.75,
+          "source_node_id": "124"
+        }
+      ],
       "base_models": [
         {
           "kind": "text_encoder",

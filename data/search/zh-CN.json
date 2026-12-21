@@ -3,6 +3,295 @@
   "locale": "zh-CN",
   "documents": [
     {
+      "id": "1454195719:53960279",
+      "type": "article",
+      "title": "【Krea2】莉莉 | 鸣潮",
+      "author": "LoginAnonymous",
+      "text": "【Krea2】莉莉 | 鸣潮 LoginAnonymous Krea2_TextFusion_Refusal_Reduction krea2_lili_v1 krea2_z3zz4-k2-5_c1-st6000 krea2_Wash1ya0-krea-2-base-epoch-10 krea2_SushiSpin-Style krea2_v67NijiOilPainting_v1 krea2_si_(wooupp)_000001000 krea2_LP-Light-v1 qwen_image_vae.safetensors krea2_turbo_int8_convrot.safetensors qwen3vl_4b_bf16.safetensors lili with black lace choker with silver accents worn normally Dynamic cinematic illustration. full-body back view from a distance.\n\nlow-angle shot,\n\nlily standing, holding out her hand, and a bird perches on it. One eye visible from her side profile. The background is a Klein blue sky.\nblack lace choker with silver accents worn normally, black pleated mini skirt with white ruffled trim worn normally, white patterned sash tied at the waist, white thigh-high s Dynamic cinematic illustration.\n\nlow-angle shot,\n\nOne girl, lili has long purple-pink gradient hair with white lily blossoms tucked in it, a soft black veil, and a black lace choker with silver accents. She wears her official black-and-white outfit. Her hair and fabric drift weightlessly in the water. She looks straight at the viewer. Gentle air bubbles float all around her, foreground softly blur",
+      "models": [
+        "Krea2_TextFusion_Refusal_Reduction",
+        "krea2_lili_v1",
+        "krea2_z3zz4-k2-5_c1-st6000",
+        "krea2_Wash1ya0-krea-2-base-epoch-10",
+        "krea2_SushiSpin-Style",
+        "krea2_v67NijiOilPainting_v1",
+        "krea2_si_(wooupp)_000001000",
+        "krea2_LP-Light-v1"
+      ],
+      "author_uid": "1454195719",
+      "article_id": "53960279",
+      "published_at": "2026-11-18T00:06:54+08:00",
+      "thumbnail_path": "media/thumb/img_67811b4e5628.webp"
+    },
+    {
+      "id": "1454195719:53741192",
+      "type": "article",
+      "title": "【Anima】一种平涂画风",
+      "author": "LoginAnonymous",
+      "text": "【Anima】一种平涂画风 LoginAnonymous anima_@si_wooupp-000060 anima_suoming_anima_v2 anima_arknights endfield_si_anima_v2 qwen_3_06b_base.safetensors qwen_image_vae.safetensors anima_rinFlanimeAnima_v14_pruned_fp16.safetensors suomingwuwa, 1girl, solo, Suoming \\(Wuthering Waves\\), dark red hair, long twintails, double bun, ahoge, blunt bangs, red eyes, lock-shaped pupils, red eyeshadow, gold hairband, gold bell hair ornament, black choker, black and red Chinese-style dress, sleeveless, gold floral embroidery, lock motifs on accessories, black capelet on shoulders, detached black sleeves, black bridal gauntlets, elbow gl worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, low quality, worst quality, blurry, bad anatomy, extra limbs, deformed, watermark, text, signature, bareness, artifacts, hands, copyrights name, jpeg_artifacts, scan_artifacts, bad hands, missing fingers, extra digit, fewer digits, artistic error, ye-pop, deviantart, logo, patreon logo, blurry si \\(arknights: endfield\\), 1girl, solo, long light green hair, black streak in hair, double buns, low twintails, ahoge, blue eyes, red eyeliner, long earrings, pointed ears, black-and-gold dragon antlers, white sleeveless dress, blue stripe accents, detached black sleeves, chest jewelry, close-up of the face, finger_to_cheek, (cheek_poking:1.5), pov, looking at viewer, blush, :t, squiggle, annoye worst quality, lo",
+      "models": [
+        "anima_@si_wooupp-000060",
+        "anima_suoming_anima_v2",
+        "anima_arknights endfield_si_anima_v2"
+      ],
+      "author_uid": "1454195719",
+      "article_id": "53741192",
+      "published_at": "2026-11-03T18:28:13+08:00",
+      "thumbnail_path": "media/thumb/img_b5f5419f8d43.webp"
+    },
+    {
+      "id": "1454195719:53725834",
+      "type": "article",
+      "title": "哔哩哔哩图床如何决定生成式图像元数据的存续",
+      "author": "LoginAnonymous",
+      "text": "哔哩哔哩图床如何决定生成式图像元数据的存续 LoginAnonymous Niji_Sweet_Spot_Krea2_v2A krea2_SushiSpin-Style krea2_si_(wooupp)_000001000 qwen_image_vae.safetensors qwen3-vl-4b-heretic.safetensors krea2_turbo_int8_convrot.safetensors Dynamic cinematic illustration.\n\npolished anime illustration, refined flat coloring, delicate intricate details, precise expressive lineart, nuanced cel shading,\n\n\nyuuka \\(blue archive\\). high-angle shot, The girl sits in an office chair, holding a pen on the desk with her right hand, with her body turned partly toward the viewer. The chair faces the desk sideways.\n\ncool tone.\nFacial shadow and li",
+      "models": [
+        "Niji_Sweet_Spot_Krea2_v2A",
+        "krea2_SushiSpin-Style",
+        "krea2_si_(wooupp)_000001000"
+      ],
+      "author_uid": "1454195719",
+      "article_id": "53725834",
+      "published_at": "2026-11-02T20:42:24+08:00",
+      "thumbnail_path": "media/thumb/img_d34eb1eadede.webp"
+    },
+    {
+      "id": "1454195719:53686738",
+      "type": "article",
+      "title": "【Krea2】工作流 + LoRA 分享",
+      "author": "LoginAnonymous",
+      "text": "【Krea2】工作流 + LoRA 分享 LoginAnonymous krea2_houtei9_style_8000 Krea2_TextFusion_Refusal_Reduction krea2_SushiSpin-Style krea2_z3zz4-k2-5_c1-st6000 krea2_si_(wooupp)_000001000 qwen_image_vae.safetensors qwen3-vl-4b-heretic.safetensors krea2_turbo_int8_convrot.safetensors Dynamic cinematic illustration, overhead shot. The girl in black T-shirt kneeling-sitting on the floor between the bookshelves in the abandoned library, holding a book, turning her head and looking up to glance at viewer. with rain falling outside the large floor-to-ceiling windows. cool tone, ultra-wide-angle lens, High contrast, film grain, depth of field, foreground slightly blurred, background",
+      "models": [
+        "krea2_houtei9_style_8000",
+        "Krea2_TextFusion_Refusal_Reduction",
+        "krea2_SushiSpin-Style",
+        "krea2_z3zz4-k2-5_c1-st6000",
+        "krea2_si_(wooupp)_000001000"
+      ],
+      "author_uid": "1454195719",
+      "article_id": "53686738",
+      "published_at": "2026-10-30T23:27:35+08:00",
+      "thumbnail_path": "media/thumb/img_cac676552764.webp"
+    },
+    {
+      "id": "1454195719:53670192",
+      "type": "article",
+      "title": "【krea2】动漫海报测试",
+      "author": "LoginAnonymous",
+      "text": "【krea2】动漫海报测试 LoginAnonymous krea2_houtei9_style_8000 Krea2_TextFusion_Refusal_Reduction krea2_SushiSpin-Style krea2_z3zz4-k2-5_c1-st6000 krea2_si_(wooupp)_000001000 qwen_image_vae.safetensors qwen3-vl-4b-heretic.safetensors krea2_turbo_int8_convrot.safetensors Dynamic cinematic illustration poster of the main protagonist group from Demon Slayer: Kimetsu no Yaiba — Tanjiro Kamado, Nezuko Kamado with bamboo bit gag in her mouth, Zenitsu Agatsuma, and Inosuke Hashibira. Nezuko clearly has a bamboo muzzle held in her mouth, bamboo bit gag visible, mouth closed around the bamboo. Tanjiro with hanafuda earrings and forehead scar, Zenitsu in yellow haori, Inos Dynamic cinematic illustration poster of the main protagonist group from Bocchi the Rock! — Hitori Gotoh (Bocchi), Nijika Ijichi, Ryo Yamada, and Ikuyo Kita of Kessoku Band. Hitori: pink long hair with eye-covering bangs, yellow-and-blue cube hair ornaments on the right side, pink tracksuit, holding a dark Yamaha Pacifica electric guitar, anxious expression. Nijika: golden-blonde side ponytail, re Dynamic cinematic illustration poster of the Shinjuku Showdown from Jujutsu Kaisen — Satoru Gojo and Ryomen Sukuna standing face-to-face in a tilted, off-axis confrontation composition.\n\nTilted camera / Dutch angle: the horizon line and ruined street plane cut diagonally across the frame, but the two figures remain on the same confrontation axis, directly facing each other, locked in direct eye ",
+      "models": [
+        "krea2_houtei9_style_8000",
+        "Krea2_TextFusion_Refusal_Reduction",
+        "krea2_SushiSpin-Style",
+        "krea2_z3zz4-k2-5_c1-st6000",
+        "krea2_si_(wooupp)_000001000"
+      ],
+      "author_uid": "1454195719",
+      "article_id": "53670192",
+      "published_at": "2026-10-29T23:36:26+08:00",
+      "thumbnail_path": "media/thumb/img_0ab36b63f76d.webp"
+    },
+    {
+      "id": "1454195719:53653209",
+      "type": "article",
+      "title": "【Krea2】-Ave Mujica-",
+      "author": "LoginAnonymous",
+      "text": "【Krea2】-Ave Mujica- LoginAnonymous krea2_houtei9_style_8000 Krea2_TextFusion_Refusal_Reduction krea2_SushiSpin-Style krea2_z3zz4-k2-5_c1-st6000 krea2_si_(wooupp)_000001000 krea2_ave mujica_uika_krea2_lora_v6 qwen_image_vae.safetensors qwen3-vl-4b-heretic.safetensors krea2_turbo_int8_convrot.safetensors A cinematic poster artwork featuring Sakiko Togawa (Oblivionis) from BanG Dream! Ave Mujica, standing on the right third of the frame, her body angled toward the empty composition space on the left. She has light blue hair partially tied into twin pigtails with black striped ribbons, sidelocks braided into thin twists that fall over her ears, and slightly upturned gold-amber eyes. She has ordinary A cinematic poster artwork featuring Mutsumi Wakaba (Mortis) from BanG Dream! Ave Mujica, standing on the left third of the frame, her body angled toward the empty negative space on the right. She has long, pale grayish-green hair that falls past her shoulders and falls over and partly covers her ears, and striking gold eyes with a quiet, almost doll-like stillness. She has ordinary human ear anat A cinematic poster artwork featuring Nyamu Yūtenji (Amoris) from *BanG Dream! Ave Mujica*, standing on the right third of the frame, her body angled toward the empty negative space on the left. She has a short, messy, muted-purple bob haircut and large, pink, slightly downturned eyes, with a characteristically curved, expressive mouth. She wears her Amoris stage attire: a black lace mask with mo",
+      "models": [
+        "krea2_houtei9_style_8000",
+        "Krea2_TextFusion_Refusal_Reduction",
+        "krea2_SushiSpin-Style",
+        "krea2_z3zz4-k2-5_c1-st6000",
+        "krea2_si_(wooupp)_000001000",
+        "krea2_ave mujica_uika_krea2_lora_v6"
+      ],
+      "author_uid": "1454195719",
+      "article_id": "53653209",
+      "published_at": "2026-10-28T23:10:10+08:00",
+      "thumbnail_path": "media/thumb/img_dbc8c012cbe8.webp"
+    },
+    {
+      "id": "1454195719:53653020",
+      "type": "article",
+      "title": "【Krea2】夜神月",
+      "author": "LoginAnonymous",
+      "text": "【Krea2】夜神月 LoginAnonymous krea2_houtei9_style_8000 Krea2_TextFusion_Refusal_Reduction krea2_SushiSpin-Style krea2_z3zz4-k2-5_c1-st6000 krea2_si_(wooupp)_000001000 qwen_image_vae.safetensors qwen3-vl-4b-heretic.safetensors krea2_turbo_int8_convrot.safetensors A cinematic poster artwork featuring Light Yagami (Kira) from Death Note, standing on the right third of the frame, his body angled toward the empty negative space on the left. He has neat side-parted brown hair, sharp narrow golden-brown eyes, and an arrogant, cold, calculating expression with a faint smirk. He wears a crisp white dress shirt, a dark tie, and an immaculate dark suit with an uprig",
+      "models": [
+        "krea2_houtei9_style_8000",
+        "Krea2_TextFusion_Refusal_Reduction",
+        "krea2_SushiSpin-Style",
+        "krea2_z3zz4-k2-5_c1-st6000",
+        "krea2_si_(wooupp)_000001000"
+      ],
+      "author_uid": "1454195719",
+      "article_id": "53653020",
+      "published_at": "2026-10-28T22:50:46+08:00",
+      "thumbnail_path": "media/thumb/img_cdeecd14ff23.webp"
+    },
+    {
+      "id": "1454195719:53645921",
+      "type": "article",
+      "title": "【Krea2】双采样测试",
+      "author": "LoginAnonymous",
+      "text": "【Krea2】双采样测试 LoginAnonymous krea2_houtei9_style_8000 Krea2_TextFusion_Refusal_Reduction krea2_SushiSpin-Style krea2_z3zz4-k2-5_c1-st6000 krea2_si_(wooupp)_000001000 qwen_image_vae.safetensors qwen3-vl-4b-heretic.safetensors krea2_turbo_int8_convrot.safetensors Dynamic cinematic illustration, Dutch angle shot, only two girls on a long steel staircase in front of a wall. Ultra-wide angle, low camera angle slightly in front of the orange-haired girl, angled toward her three-quarter front view. The orange-haired girl is in the right foreground, walking toward the right and looking right, about to exit the frame, her face and front visible to the camera, sli",
+      "models": [
+        "krea2_houtei9_style_8000",
+        "Krea2_TextFusion_Refusal_Reduction",
+        "krea2_SushiSpin-Style",
+        "krea2_z3zz4-k2-5_c1-st6000",
+        "krea2_si_(wooupp)_000001000"
+      ],
+      "author_uid": "1454195719",
+      "article_id": "53645921",
+      "published_at": "2026-10-28T14:06:02+08:00",
+      "thumbnail_path": "media/thumb/img_8264e9c3e72c.webp"
+    },
+    {
+      "id": "1454195719:53630093",
+      "type": "article",
+      "title": "【Krea2】听说大肥鱼在这里",
+      "author": "LoginAnonymous",
+      "text": "【Krea2】听说大肥鱼在这里 LoginAnonymous krea2_houtei9_style_8000 Krea2_TextFusion_Refusal_Reduction krea2_SushiSpin-Style krea2_z3zz4-k2-5_c1-st6000 krea2_si_(wooupp)_000001000 qwen3-vl-4b-heretic.safetensors krea2_turbo_int8_convrot.safetensors qwen_image_vae.safetensors Dynamic illustration. Dutch angle. A slim girl with orange hair, amber eyes, white capelet, white dress, black corset, forearm corsets, black ascot, jabot, brooch, high collar, frilled sleeves, puffy sleeves, long sleeves, orange flower on hair, black hair bow, earrings\n, In front of the DeepSeek building on a rainy evening, with word \"DeepSeek\" and DeepSeek whale logo on the building, holding an ",
+      "models": [
+        "krea2_houtei9_style_8000",
+        "Krea2_TextFusion_Refusal_Reduction",
+        "krea2_SushiSpin-Style",
+        "krea2_z3zz4-k2-5_c1-st6000",
+        "krea2_si_(wooupp)_000001000"
+      ],
+      "author_uid": "1454195719",
+      "article_id": "53630093",
+      "published_at": "2026-10-27T14:58:30+08:00",
+      "thumbnail_path": "media/thumb/img_14120b2a0b88.webp"
+    },
+    {
+      "id": "1454195719:53618285",
+      "type": "article",
+      "title": "【Krea2】与奶蛙环球旅行",
+      "author": "LoginAnonymous",
+      "text": "【Krea2】与奶蛙环球旅行 LoginAnonymous krea2_houtei9_style_8000 krea2_AddMicroDetails_Krea2_v1 krea2_SushiSpin-Style krea2_z3zz4-k2-5_c1-st6000 krea2_si_(wooupp)_000001000 krea2_Krea2_NAIWA_V2_000002250 qwen3-vl-4b-heretic.safetensors krea2_turbo_int8_convrot.safetensors qwen_image_vae.safetensors Realistic cinematic illustration, medium shot, eye-level camera, slight wide-angle lens. NAIWA standing on the stone promenade of the Bund in Shanghai, China, beside the Huangpu River, at warm dusk. NAIWA is side-on to the camera. The Lujiazui skyline across the river is softly blurred in the background, with evening city lights beginning to glow through light mist. Large aperture, shallow depth o Dynamic Dutch angle illustration, first-person POV. NAIWA walking ahead along the wet stone bridge Pont d'Iéna, wet stone promenade of Trocadéro toward the Eiffel Tower at blue-hour dusk. NAIWA is seen from behind at a three-quarter angle, head slightly turned back toward the camera with a soft inviting expression, gently pulling the viewer’s hand forward. The viewer’s hand enters from the lower f Realistic cinematic illustration, medium shot, eye-level camera, slight wide-angle lens. NAIWA laughing on the busy pedestrian plaza of Times Square in New York City, USA, at night. NAIWA is captured mid-motion with a dynamic body posture, not static. The towering Times Square billboards and skyscrapers are softly blurred in the background, with vibrant neon and evening city lights beginning to ",
+      "models": [
+        "krea2_houtei9_style_8000",
+        "krea2_AddMicroDetails_Krea2_v1",
+        "krea2_SushiSpin-Style",
+        "krea2_z3zz4-k2-5_c1-st6000",
+        "krea2_si_(wooupp)_000001000",
+        "krea2_Krea2_NAIWA_V2_000002250"
+      ],
+      "author_uid": "1454195719",
+      "article_id": "53618285",
+      "published_at": "2026-10-26T20:59:57+08:00",
+      "thumbnail_path": "media/thumb/img_fc78079ab0c5.webp"
+    },
+    {
+      "id": "1454195719:53601530",
+      "type": "article",
+      "title": "【Krea2】玄武紫峰",
+      "author": "LoginAnonymous",
+      "text": "【Krea2】玄武紫峰 LoginAnonymous krea2_houtei9_style_8000 krea2_AddMicroDetails_Krea2_v1 krea2_SushiSpin-Style krea2_z3zz4-k2-5_c1-st6000 krea2_si_(wooupp)_000001000 qwen3-vl-4b-heretic.safetensors krea2_turbo_int8_convrot.safetensors qwen_image_vae.safetensors Realistic cinematic illustration. The girl's back view standing alone on the grassy shore of Xuanwu Lake at night, facing the distant Zifeng skyscraper and the Nanjing city skyline across the water. Large aperture, shallow depth of field, blurred Zifeng and glowing bokeh lights reflecting on the lake surface in the background. Dramatic rim lighting on her silhouette, high contrast, cinematic compo",
+      "models": [
+        "krea2_houtei9_style_8000",
+        "krea2_AddMicroDetails_Krea2_v1",
+        "krea2_SushiSpin-Style",
+        "krea2_z3zz4-k2-5_c1-st6000",
+        "krea2_si_(wooupp)_000001000"
+      ],
+      "author_uid": "1454195719",
+      "article_id": "53601530",
+      "published_at": "2026-10-25T20:58:26+08:00",
+      "thumbnail_path": "media/thumb/img_b0db41cbcd7a.webp"
+    },
+    {
+      "id": "1454195719:53588902",
+      "type": "article",
+      "title": "【Krea 2】杂图分享20261024",
+      "author": "LoginAnonymous",
+      "text": "【Krea 2】杂图分享20261024 LoginAnonymous krea2_houtei9_style_8000 krea2_AddMicroDetails_Krea2_v1 krea2_SushiSpin-Style krea2_z3zz4-k2-5_c1-st6000 krea2_si_(wooupp)_000001000 qwen3-vl-4b-heretic.safetensors krea2_turbo_int8_convrot.safetensors qwen_image_vae.safetensors A dynamic illustration of a girl spinning in a sea of flowers at dusk, smiling at the viewer, dramatic rim lighting, high visual impact, rich background, wide-angle perspective. A dynamic illustration of a girl standing on the water surface in the rain, gazing upward at the viewer, high-angle shot looking down at her, expressionless face, dramatic rim lighting, high visual impact, rich background, wide-angle perspective, rain and water reflections. A dynamic illustration of a girl, sitting on a wooden bench on a misty, rainy train station platform, leaning slightly forward and looking directly at the viewer with a calm, melancholic expression, while a train passing on the left sends strong wind through her long hair. dramatic rim lighting, high visual impact, rich background, wide-angle perspective, rain and water reflections. A dynamic illustration of a girl walking forward along the river embankment by the river, only her back is visible, she turns her head to show a side profile. To her left lies the river, and high-rise buildings can be seen across the water. On her right is a large viaduct stretching onward. Low lampposts line the right side of the embankment path, emitting wa",
+      "models": [
+        "krea2_houtei9_style_8000",
+        "krea2_AddMicroDetails_Krea2_v1",
+        "krea2_SushiSpin-Style",
+        "krea2_z3zz4-k2-5_c1-st6000",
+        "krea2_si_(wooupp)_000001000"
+      ],
+      "author_uid": "1454195719",
+      "article_id": "53588902",
+      "published_at": "2026-10-24T18:50:37+08:00",
+      "thumbnail_path": "media/thumb/img_c1dc299d0323.webp"
+    },
+    {
+      "id": "1454195719:53561671",
+      "type": "article",
+      "title": "【Krea 2】执剑鲸鱼",
+      "author": "LoginAnonymous",
+      "text": "【Krea 2】执剑鲸鱼 LoginAnonymous krea2_z3zz4-k2-5_c1-st6000 krea2_si_(wooupp)_000001000 deepseek_whale_girl_outfits_krea2_character_r32_clean qwen3-vl-4b-heretic.safetensors krea2_turbo_int8_convrot.safetensors qwen_image_vae.safetensors A flat graphic poster design featuring a whale girl in a navy maid outfit. Strictly symmetrical composition, framing her as a waist-up portrait in the exact center. She has very long wavy gradient blue hair, bangs, ahoge, whale fin ears, blue eyes, white frilled maid headdress and apron. She keeps a vigil: head lowered slightly, eyes lifted to the lens. Her right hand grips the sword handle just b A flat graphic poster design featuring a whale girl in a navy maid outfit. Strictly symmetrical composition, framing her as a waist-up portrait in the exact center. She is positioned in the foreground, standing directly in front of the “DEEPSEEK” wordmark, so her body and sword occlude parts of the letters behind her. She has very long wavy gradient blue hair, bangs, ahoge, whale fin ears, blue ey",
+      "models": [
+        "krea2_z3zz4-k2-5_c1-st6000",
+        "krea2_si_(wooupp)_000001000",
+        "deepseek_whale_girl_outfits_krea2_character_r32_clean"
+      ],
+      "author_uid": "1454195719",
+      "article_id": "53561671",
+      "published_at": "2026-10-22T23:41:00+08:00",
+      "thumbnail_path": "media/thumb/img_40d8954f181a.webp"
+    },
+    {
+      "id": "1454195719:53293112",
+      "type": "article",
+      "title": "根本没有这种大肥鱼",
+      "author": "LoginAnonymous",
+      "text": "根本没有这种大肥鱼 LoginAnonymous Niji_Sweet_Spot_Krea2_v2A krea2_koukouya_sytle_c1-st3000 deepseek_whale_girl_outfits_krea2_character_r32_clean qwen3-vl-4b-heretic.safetensors krea2_turbo_mxfp8.safetensors qwen_image_vae.safetensors A high‑quality masterpiece in 3D‑to‑2D style.\nDutch‑angle shot, deepseek_whale_girl with whale fin ears and blue whale tail wearing a jacket,  cross‑legged sitting on the floor in the corner, holding a pistol in his right hand, looking at the camera. Behind her are dilapidated concrete walls. The blue whale tail presses against the wall. The tip of a whale's tail is two‑lobed. Facial lighting and ",
+      "models": [
+        "Niji_Sweet_Spot_Krea2_v2A",
+        "krea2_koukouya_sytle_c1-st3000",
+        "deepseek_whale_girl_outfits_krea2_character_r32_clean"
+      ],
+      "author_uid": "1454195719",
+      "article_id": "53293112",
+      "published_at": "2026-10-04T22:56:01+08:00",
+      "thumbnail_path": "media/thumb/img_efceaed1b8ef.webp"
+    },
+    {
+      "id": "1454195719:53151660",
+      "type": "article",
+      "title": "5060生成臭鸡炸炸炸",
+      "author": "LoginAnonymous",
+      "text": "5060生成臭鸡炸炸炸 LoginAnonymous qwen_image_2.1_vae_bf16.safetensors qwen3vl_8b_bf16.safetensors qwen_image_2.1_bf16.safetensors Realistic street photography at night. An elderly street vendor wearing a dark baseball cap and heavy dark coat stands behind a stainless steel food cart. A prominent red sign hangs on the front of the cart, with white Chinese characters arranged densely in vertical columns listing street food items Column 1 reads \"臭豆腐\", Column 2 reads \"鸡柳\", Column 3 reads \"炸火腿\", Column 4 reads \"炸恶\", and Column 5  Realistic street photography at night. An elderly street vendor wearing a dark baseball cap and heavy dark coat stands behind a stainless steel food cart. A prominent red sign hangs on the front of the cart, with white Chinese characters arranged densely in vertical columns listing street food items Column 1 reads \"臭豆腐\", Column 2 reads \"鸡柳\", Column 3 reads \"炸火腿\", Column 4 reads \"炸恶\", and Column 5 ",
+      "models": [],
+      "author_uid": "1454195719",
+      "article_id": "53151660",
+      "published_at": "2026-09-23T22:11:52+08:00",
+      "thumbnail_path": "media/thumb/img_755f093853e5.webp"
+    },
+    {
+      "id": "1454195719:53116867",
+      "type": "article",
+      "title": "Qwen Image 2.1 用5060生成的一些测试图",
+      "author": "LoginAnonymous",
+      "text": "Qwen Image 2.1 用5060生成的一些测试图 LoginAnonymous qwen_image_2.1_vae_bf16.safetensors qwen_image_2.1_bf16.safetensors qwen3vl_8b_bf16.safetensors This is a wide 3D‑rendered modern‑warfare FPS game screenshot, first‑person POV shot. In the lower‑right foreground of frame, player’s hands wearing black tactical gloves hold an M41 assault rifle, mechanical iron sights, handguard and magazine are fully detailed. The scene is ruins of an arctic military base under daytime overcast sky. Snow‑covered base streets stretch out, flanked by damaged con UI distortion, garbled text, wrong characters, broken icons, deformed hands, incorrect gun model, overexposure, high saturation, warm tone, cartoon style, oil painting, blurry image, watermark, gore, armor bar fully filled, armor bar almost empty Documentary rally‑on‑site photography, 1:1 aspect ratio, 85mm lens, shutter speed 1/125s, subtle film grain. Blue Subaru Impreza GC8 rally car as the main subject of frame, high‑speed drifting through a bend on a closed‑city‑street rally stage. Large red‑and‑white outlined number \"44\" on car side, bold uppercase white \"SUBARU\" printed on the hood, tall white rally rear wing, gold BBS rally wheels  Documentary rally‑on‑site photography, 1:1 aspect ratio, 85mm lens, shutter speed 1/125s, subtle film grain. Blue Subaru Impreza GC8 rally car as the m",
+      "models": [],
+      "author_uid": "1454195719",
+      "article_id": "53116867",
+      "published_at": "2026-09-21T20:48:43+08:00",
+      "thumbnail_path": "media/thumb/img_acf0a49ad9ef.webp"
+    },
+    {
+      "id": "1454195719:53056153",
+      "type": "article",
+      "title": "跑的一些图",
+      "author": "LoginAnonymous",
+      "text": "跑的一些图 LoginAnonymous add_saturation_XL add_contrast_XL add_brightness_XL wailllustriousSDXL_v170.safetensors CLIP-ViT-H-14-laion2B-s32B-b79K.safetensors 1girl, tactical, hair over one eye, bored tired expression, visible mouth, assault rifle, holding walkie‑talkie, rifle muzzle pointed downwards, cold toned color grading, desaturated blue violet palette, low saturation, dim ambient light, soft shadow, gloomy atmosphere, background of wall, cracked concrete walls, damaged metal fence, cold blue dusk, faint fog, desaturated background, shallow depth (z3zz:1.07), (mochizuki_kei:0.93), (kogecha_\\(cogecha\\):0.81), (dojirou:0.75), (tianliang_duohe_fangdongye:0.68), (hyde_\\(tabakko\\):0.61), (bee_\\(deadflow\\):0.5), (ningen_mame:0.4), (houkisei:0.3), (ciloranko:0.2), (ask_\\(askziye\\):0.1), (mt5_014:0.1), (sho_\\(sho_lwlw\\):0.1), (shirou_masamune:0.1), (gagaimo:0.1), (oharu_chan:0.1), (amesui:0.1), masterpiece, best quality, anime illustration, cel sh bad quality,worst quality,worst detail,sketch,censor, logo, watermark,\n, nsfw, 1girl 1girl, tactical, hair over one eye, bored tired expression, visible mouth, assault rifle, holding walkie‑talkie, rifle muzzle pointed downwards, cold toned color grading, desaturated blue violet palette, low saturation, dim ambient light, soft shadow, gloomy atmosphere, background of wall, cracked concrete walls",
+      "models": [
+        "add_saturation_XL",
+        "add_contrast_XL",
+        "add_brightness_XL"
+      ],
+      "author_uid": "1454195719",
+      "article_id": "53056153",
+      "published_at": "2026-09-17T23:21:06+08:00",
+      "thumbnail_path": "media/thumb/img_12aacf4e2901.webp"
+    },
+    {
       "id": "1454195719:52866948",
       "type": "article",
       "title": "尝试用5060生图",
@@ -18,210 +307,6 @@
       "article_id": "52866948",
       "published_at": "2026-09-06T16:19:58+08:00",
       "thumbnail_path": "media/thumb/img_6bee1d4682dc.webp"
-    },
-    {
-      "id": "1454195719:53056153",
-      "type": "article",
-      "title": "跑的一些图",
-      "author": "LoginAnonymous",
-      "text": "跑的一些图 LoginAnonymous wailllustriousSDXL_v170.safetensors CLIP-ViT-H-14-laion2B-s32B-b79K.safetensors 1girl, tactical, hair over one eye, bored tired expression, visible mouth, assault rifle, holding walkie‑talkie, rifle muzzle pointed downwards, cold toned color grading, desaturated blue violet palette, low saturation, dim ambient light, soft shadow, gloomy atmosphere, background of wall, cracked concrete walls, damaged metal fence, cold blue dusk, faint fog, desaturated background, shallow depth (z3zz:1.07), (mochizuki_kei:0.93), (kogecha_\\(cogecha\\):0.81), (dojirou:0.75), (tianliang_duohe_fangdongye:0.68), (hyde_\\(tabakko\\):0.61), (bee_\\(deadflow\\):0.5), (ningen_mame:0.4), (houkisei:0.3), (ciloranko:0.2), (ask_\\(askziye\\):0.1), (mt5_014:0.1), (sho_\\(sho_lwlw\\):0.1), (shirou_masamune:0.1), (gagaimo:0.1), (oharu_chan:0.1), (amesui:0.1), masterpiece, best quality, anime illustration, cel sh bad quality,worst quality,worst detail,sketch,censor, logo, watermark,\n, nsfw, 1girl 1girl, tactical, hair over one eye, bored tired expression, visible mouth, assault rifle, holding walkie‑talkie, rifle muzzle pointed downwards, cold toned color grading, desaturated blue violet palette, low saturation, dim ambient light, soft shadow, gloomy atmosphere, background of wall, cracked concrete walls",
-      "models": [],
-      "author_uid": "1454195719",
-      "article_id": "53056153",
-      "published_at": "2026-09-17T23:21:06+08:00",
-      "thumbnail_path": "media/thumb/img_12aacf4e2901.webp"
-    },
-    {
-      "id": "1454195719:53116867",
-      "type": "article",
-      "title": "Qwen Image 2.1 用5060生成的一些测试图",
-      "author": "LoginAnonymous",
-      "text": "Qwen Image 2.1 用5060生成的一些测试图 LoginAnonymous qwen_image_2.1_vae_bf16.safetensors qwen_image_2.1_bf16.safetensors qwen3vl_8b_bf16.safetensors This is a wide 3D‑rendered modern‑warfare FPS game screenshot, first‑person POV shot. In the lower‑right foreground of frame, player’s hands wearing black tactical gloves hold an M41 assault rifle, mechanical iron sights, handguard and magazine are fully detailed. The scene is ruins of an arctic military base under daytime overcast sky. Snow‑covered base streets stretch out, flanked by damaged con UI distortion, garbled text, wrong characters, broken icons, deformed hands, incorrect gun model, overexposure, high saturation, warm tone, cartoon style, oil painting, blurry image, watermark, gore, armor bar fully filled, armor bar almost empty Documentary rally‑on‑site photography, 1:1 aspect ratio, 85mm lens, shutter speed 1/125s, subtle film grain. Blue Subaru Impreza GC8 rally car as the main subject of frame, high‑speed drifting through a bend on a closed‑city‑street rally stage. Large red‑and‑white outlined number \"44\" on car side, bold uppercase white \"SUBARU\" printed on the hood, tall white rally rear wing, gold BBS rally wheels  Documentary rally‑on‑site photography, 1:1 aspect ratio, 85mm lens, shutter speed 1/125s, subtle film grain. Blue Subaru Impreza GC8 rally car as the m",
-      "models": [],
-      "author_uid": "1454195719",
-      "article_id": "53116867",
-      "published_at": "2026-09-21T20:48:43+08:00",
-      "thumbnail_path": "media/thumb/img_acf0a49ad9ef.webp"
-    },
-    {
-      "id": "1454195719:53151660",
-      "type": "article",
-      "title": "5060生成臭鸡炸炸炸",
-      "author": "LoginAnonymous",
-      "text": "5060生成臭鸡炸炸炸 LoginAnonymous qwen_image_2.1_vae_bf16.safetensors qwen3vl_8b_bf16.safetensors qwen_image_2.1_bf16.safetensors Realistic street photography at night. An elderly street vendor wearing a dark baseball cap and heavy dark coat stands behind a stainless steel food cart. A prominent red sign hangs on the front of the cart, with white Chinese characters arranged densely in vertical columns listing street food items Column 1 reads \"臭豆腐\", Column 2 reads \"鸡柳\", Column 3 reads \"炸火腿\", Column 4 reads \"炸恶\", and Column 5  Realistic street photography at night. An elderly street vendor wearing a dark baseball cap and heavy dark coat stands behind a stainless steel food cart. A prominent red sign hangs on the front of the cart, with white Chinese characters arranged densely in vertical columns listing street food items Column 1 reads \"臭豆腐\", Column 2 reads \"鸡柳\", Column 3 reads \"炸火腿\", Column 4 reads \"炸恶\", and Column 5 ",
-      "models": [],
-      "author_uid": "1454195719",
-      "article_id": "53151660",
-      "published_at": "2026-09-23T22:11:52+08:00",
-      "thumbnail_path": "media/thumb/img_755f093853e5.webp"
-    },
-    {
-      "id": "1454195719:53293112",
-      "type": "article",
-      "title": "根本没有这种大肥鱼",
-      "author": "LoginAnonymous",
-      "text": "根本没有这种大肥鱼 LoginAnonymous qwen3-vl-4b-heretic.safetensors krea2_turbo_mxfp8.safetensors qwen_image_vae.safetensors A high‑quality masterpiece in 3D‑to‑2D style.\nDutch‑angle shot, deepseek_whale_girl with whale fin ears and blue whale tail wearing a jacket,  cross‑legged sitting on the floor in the corner, holding a pistol in his right hand, looking at the camera. Behind her are dilapidated concrete walls. The blue whale tail presses against the wall. The tip of a whale's tail is two‑lobed. Facial lighting and ",
-      "models": [],
-      "author_uid": "1454195719",
-      "article_id": "53293112",
-      "published_at": "2026-10-04T22:56:01+08:00",
-      "thumbnail_path": "media/thumb/img_efceaed1b8ef.webp"
-    },
-    {
-      "id": "1454195719:53561671",
-      "type": "article",
-      "title": "【Krea 2】执剑鲸鱼",
-      "author": "LoginAnonymous",
-      "text": "【Krea 2】执剑鲸鱼 LoginAnonymous qwen3-vl-4b-heretic.safetensors krea2_turbo_int8_convrot.safetensors qwen_image_vae.safetensors A flat graphic poster design featuring a whale girl in a navy maid outfit. Strictly symmetrical composition, framing her as a waist-up portrait in the exact center. She has very long wavy gradient blue hair, bangs, ahoge, whale fin ears, blue eyes, white frilled maid headdress and apron. She keeps a vigil: head lowered slightly, eyes lifted to the lens. Her right hand grips the sword handle just b A flat graphic poster design featuring a whale girl in a navy maid outfit. Strictly symmetrical composition, framing her as a waist-up portrait in the exact center. She is positioned in the foreground, standing directly in front of the “DEEPSEEK” wordmark, so her body and sword occlude parts of the letters behind her. She has very long wavy gradient blue hair, bangs, ahoge, whale fin ears, blue ey",
-      "models": [],
-      "author_uid": "1454195719",
-      "article_id": "53561671",
-      "published_at": "2026-10-22T23:41:00+08:00",
-      "thumbnail_path": "media/thumb/img_40d8954f181a.webp"
-    },
-    {
-      "id": "1454195719:53588902",
-      "type": "article",
-      "title": "【Krea 2】杂图分享20261024",
-      "author": "LoginAnonymous",
-      "text": "【Krea 2】杂图分享20261024 LoginAnonymous qwen3-vl-4b-heretic.safetensors krea2_turbo_int8_convrot.safetensors qwen_image_vae.safetensors A dynamic illustration of a girl spinning in a sea of flowers at dusk, smiling at the viewer, dramatic rim lighting, high visual impact, rich background, wide-angle perspective. A dynamic illustration of a girl standing on the water surface in the rain, gazing upward at the viewer, high-angle shot looking down at her, expressionless face, dramatic rim lighting, high visual impact, rich background, wide-angle perspective, rain and water reflections. A dynamic illustration of a girl, sitting on a wooden bench on a misty, rainy train station platform, leaning slightly forward and looking directly at the viewer with a calm, melancholic expression, while a train passing on the left sends strong wind through her long hair. dramatic rim lighting, high visual impact, rich background, wide-angle perspective, rain and water reflections. A dynamic illustration of a girl walking forward along the river embankment by the river, only her back is visible, she turns her head to show a side profile. To her left lies the river, and high-rise buildings can be seen across the water. On her right is a large viaduct stretching onward. Low lampposts line the right side of the embankment path, emitting wa",
-      "models": [],
-      "author_uid": "1454195719",
-      "article_id": "53588902",
-      "published_at": "2026-10-24T18:50:37+08:00",
-      "thumbnail_path": "media/thumb/img_c1dc299d0323.webp"
-    },
-    {
-      "id": "1454195719:53601530",
-      "type": "article",
-      "title": "【Krea2】玄武紫峰",
-      "author": "LoginAnonymous",
-      "text": "【Krea2】玄武紫峰 LoginAnonymous qwen3-vl-4b-heretic.safetensors krea2_turbo_int8_convrot.safetensors qwen_image_vae.safetensors Realistic cinematic illustration. The girl's back view standing alone on the grassy shore of Xuanwu Lake at night, facing the distant Zifeng skyscraper and the Nanjing city skyline across the water. Large aperture, shallow depth of field, blurred Zifeng and glowing bokeh lights reflecting on the lake surface in the background. Dramatic rim lighting on her silhouette, high contrast, cinematic compo",
-      "models": [],
-      "author_uid": "1454195719",
-      "article_id": "53601530",
-      "published_at": "2026-10-25T20:58:26+08:00",
-      "thumbnail_path": "media/thumb/img_b0db41cbcd7a.webp"
-    },
-    {
-      "id": "1454195719:53618285",
-      "type": "article",
-      "title": "【Krea2】与奶蛙环球旅行",
-      "author": "LoginAnonymous",
-      "text": "【Krea2】与奶蛙环球旅行 LoginAnonymous qwen3-vl-4b-heretic.safetensors krea2_turbo_int8_convrot.safetensors qwen_image_vae.safetensors Realistic cinematic illustration, medium shot, eye-level camera, slight wide-angle lens. NAIWA standing on the stone promenade of the Bund in Shanghai, China, beside the Huangpu River, at warm dusk. NAIWA is side-on to the camera. The Lujiazui skyline across the river is softly blurred in the background, with evening city lights beginning to glow through light mist. Large aperture, shallow depth o Dynamic Dutch angle illustration, first-person POV. NAIWA walking ahead along the wet stone bridge Pont d'Iéna, wet stone promenade of Trocadéro toward the Eiffel Tower at blue-hour dusk. NAIWA is seen from behind at a three-quarter angle, head slightly turned back toward the camera with a soft inviting expression, gently pulling the viewer’s hand forward. The viewer’s hand enters from the lower f Realistic cinematic illustration, medium shot, eye-level camera, slight wide-angle lens. NAIWA laughing on the busy pedestrian plaza of Times Square in New York City, USA, at night. NAIWA is captured mid-motion with a dynamic body posture, not static. The towering Times Square billboards and skyscrapers are softly blurred in the background, with vibrant neon and evening city lights beginning to ",
-      "models": [],
-      "author_uid": "1454195719",
-      "article_id": "53618285",
-      "published_at": "2026-10-26T20:59:57+08:00",
-      "thumbnail_path": "media/thumb/img_fc78079ab0c5.webp"
-    },
-    {
-      "id": "1454195719:53630093",
-      "type": "article",
-      "title": "【Krea2】听说大肥鱼在这里",
-      "author": "LoginAnonymous",
-      "text": "【Krea2】听说大肥鱼在这里 LoginAnonymous qwen3-vl-4b-heretic.safetensors krea2_turbo_int8_convrot.safetensors qwen_image_vae.safetensors Dynamic illustration. Dutch angle. A slim girl with orange hair, amber eyes, white capelet, white dress, black corset, forearm corsets, black ascot, jabot, brooch, high collar, frilled sleeves, puffy sleeves, long sleeves, orange flower on hair, black hair bow, earrings\n, In front of the DeepSeek building on a rainy evening, with word \"DeepSeek\" and DeepSeek whale logo on the building, holding an ",
-      "models": [],
-      "author_uid": "1454195719",
-      "article_id": "53630093",
-      "published_at": "2026-10-27T14:58:30+08:00",
-      "thumbnail_path": "media/thumb/img_14120b2a0b88.webp"
-    },
-    {
-      "id": "1454195719:53645921",
-      "type": "article",
-      "title": "【Krea2】双采样测试",
-      "author": "LoginAnonymous",
-      "text": "【Krea2】双采样测试 LoginAnonymous qwen_image_vae.safetensors qwen3-vl-4b-heretic.safetensors krea2_turbo_int8_convrot.safetensors Dynamic cinematic illustration, Dutch angle shot, only two girls on a long steel staircase in front of a wall. Ultra-wide angle, low camera angle slightly in front of the orange-haired girl, angled toward her three-quarter front view. The orange-haired girl is in the right foreground, walking toward the right and looking right, about to exit the frame, her face and front visible to the camera, sli",
-      "models": [],
-      "author_uid": "1454195719",
-      "article_id": "53645921",
-      "published_at": "2026-10-28T14:06:02+08:00",
-      "thumbnail_path": "media/thumb/img_8264e9c3e72c.webp"
-    },
-    {
-      "id": "1454195719:53653020",
-      "type": "article",
-      "title": "【Krea2】夜神月",
-      "author": "LoginAnonymous",
-      "text": "【Krea2】夜神月 LoginAnonymous qwen_image_vae.safetensors qwen3-vl-4b-heretic.safetensors krea2_turbo_int8_convrot.safetensors A cinematic poster artwork featuring Light Yagami (Kira) from Death Note, standing on the right third of the frame, his body angled toward the empty negative space on the left. He has neat side-parted brown hair, sharp narrow golden-brown eyes, and an arrogant, cold, calculating expression with a faint smirk. He wears a crisp white dress shirt, a dark tie, and an immaculate dark suit with an uprig",
-      "models": [],
-      "author_uid": "1454195719",
-      "article_id": "53653020",
-      "published_at": "2026-10-28T22:50:46+08:00",
-      "thumbnail_path": "media/thumb/img_cdeecd14ff23.webp"
-    },
-    {
-      "id": "1454195719:53653209",
-      "type": "article",
-      "title": "【Krea2】-Ave Mujica-",
-      "author": "LoginAnonymous",
-      "text": "【Krea2】-Ave Mujica- LoginAnonymous qwen_image_vae.safetensors qwen3-vl-4b-heretic.safetensors krea2_turbo_int8_convrot.safetensors A cinematic poster artwork featuring Sakiko Togawa (Oblivionis) from BanG Dream! Ave Mujica, standing on the right third of the frame, her body angled toward the empty composition space on the left. She has light blue hair partially tied into twin pigtails with black striped ribbons, sidelocks braided into thin twists that fall over her ears, and slightly upturned gold-amber eyes. She has ordinary A cinematic poster artwork featuring Mutsumi Wakaba (Mortis) from BanG Dream! Ave Mujica, standing on the left third of the frame, her body angled toward the empty negative space on the right. She has long, pale grayish-green hair that falls past her shoulders and falls over and partly covers her ears, and striking gold eyes with a quiet, almost doll-like stillness. She has ordinary human ear anat A cinematic poster artwork featuring Nyamu Yūtenji (Amoris) from *BanG Dream! Ave Mujica*, standing on the right third of the frame, her body angled toward the empty negative space on the left. She has a short, messy, muted-purple bob haircut and large, pink, slightly downturned eyes, with a characteristically curved, expressive mouth. She wears her Amoris stage attire: a black lace mask with mo",
-      "models": [],
-      "author_uid": "1454195719",
-      "article_id": "53653209",
-      "published_at": "2026-10-28T23:10:10+08:00",
-      "thumbnail_path": "media/thumb/img_dbc8c012cbe8.webp"
-    },
-    {
-      "id": "1454195719:53670192",
-      "type": "article",
-      "title": "【krea2】动漫海报测试",
-      "author": "LoginAnonymous",
-      "text": "【krea2】动漫海报测试 LoginAnonymous qwen_image_vae.safetensors qwen3-vl-4b-heretic.safetensors krea2_turbo_int8_convrot.safetensors Dynamic cinematic illustration poster of the main protagonist group from Demon Slayer: Kimetsu no Yaiba — Tanjiro Kamado, Nezuko Kamado with bamboo bit gag in her mouth, Zenitsu Agatsuma, and Inosuke Hashibira. Nezuko clearly has a bamboo muzzle held in her mouth, bamboo bit gag visible, mouth closed around the bamboo. Tanjiro with hanafuda earrings and forehead scar, Zenitsu in yellow haori, Inos Dynamic cinematic illustration poster of the main protagonist group from Bocchi the Rock! — Hitori Gotoh (Bocchi), Nijika Ijichi, Ryo Yamada, and Ikuyo Kita of Kessoku Band. Hitori: pink long hair with eye-covering bangs, yellow-and-blue cube hair ornaments on the right side, pink tracksuit, holding a dark Yamaha Pacifica electric guitar, anxious expression. Nijika: golden-blonde side ponytail, re Dynamic cinematic illustration poster of the Shinjuku Showdown from Jujutsu Kaisen — Satoru Gojo and Ryomen Sukuna standing face-to-face in a tilted, off-axis confrontation composition.\n\nTilted camera / Dutch angle: the horizon line and ruined street plane cut diagonally across the frame, but the two figures remain on the same confrontation axis, directly facing each other, locked in direct eye ",
-      "models": [],
-      "author_uid": "1454195719",
-      "article_id": "53670192",
-      "published_at": "2026-10-29T23:36:26+08:00",
-      "thumbnail_path": "media/thumb/img_0ab36b63f76d.webp"
-    },
-    {
-      "id": "1454195719:53686738",
-      "type": "article",
-      "title": "【Krea2】工作流 + LoRA 分享",
-      "author": "LoginAnonymous",
-      "text": "【Krea2】工作流 + LoRA 分享 LoginAnonymous qwen_image_vae.safetensors qwen3-vl-4b-heretic.safetensors krea2_turbo_int8_convrot.safetensors Dynamic cinematic illustration, overhead shot. The girl in black T-shirt kneeling-sitting on the floor between the bookshelves in the abandoned library, holding a book, turning her head and looking up to glance at viewer. with rain falling outside the large floor-to-ceiling windows. cool tone, ultra-wide-angle lens, High contrast, film grain, depth of field, foreground slightly blurred, background",
-      "models": [],
-      "author_uid": "1454195719",
-      "article_id": "53686738",
-      "published_at": "2026-10-30T23:27:35+08:00",
-      "thumbnail_path": "media/thumb/img_cac676552764.webp"
-    },
-    {
-      "id": "1454195719:53725834",
-      "type": "article",
-      "title": "哔哩哔哩图床如何决定生成式图像元数据的存续",
-      "author": "LoginAnonymous",
-      "text": "哔哩哔哩图床如何决定生成式图像元数据的存续 LoginAnonymous qwen_image_vae.safetensors qwen3-vl-4b-heretic.safetensors krea2_turbo_int8_convrot.safetensors Dynamic cinematic illustration.\n\npolished anime illustration, refined flat coloring, delicate intricate details, precise expressive lineart, nuanced cel shading,\n\n\nyuuka \\(blue archive\\). high-angle shot, The girl sits in an office chair, holding a pen on the desk with her right hand, with her body turned partly toward the viewer. The chair faces the desk sideways.\n\ncool tone.\nFacial shadow and li",
-      "models": [],
-      "author_uid": "1454195719",
-      "article_id": "53725834",
-      "published_at": "2026-11-02T20:42:24+08:00",
-      "thumbnail_path": "media/thumb/img_d34eb1eadede.webp"
-    },
-    {
-      "id": "1454195719:53741192",
-      "type": "article",
-      "title": "【Anima】一种平涂画风",
-      "author": "LoginAnonymous",
-      "text": "【Anima】一种平涂画风 LoginAnonymous qwen_3_06b_base.safetensors qwen_image_vae.safetensors anima_rinFlanimeAnima_v14_pruned_fp16.safetensors suomingwuwa, 1girl, solo, Suoming \\(Wuthering Waves\\), dark red hair, long twintails, double bun, ahoge, blunt bangs, red eyes, lock-shaped pupils, red eyeshadow, gold hairband, gold bell hair ornament, black choker, black and red Chinese-style dress, sleeveless, gold floral embroidery, lock motifs on accessories, black capelet on shoulders, detached black sleeves, black bridal gauntlets, elbow gl worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, low quality, worst quality, blurry, bad anatomy, extra limbs, deformed, watermark, text, signature, bareness, artifacts, hands, copyrights name, jpeg_artifacts, scan_artifacts, bad hands, missing fingers, extra digit, fewer digits, artistic error, ye-pop, deviantart, logo, patreon logo, blurry si \\(arknights: endfield\\), 1girl, solo, long light green hair, black streak in hair, double buns, low twintails, ahoge, blue eyes, red eyeliner, long earrings, pointed ears, black-and-gold dragon antlers, white sleeveless dress, blue stripe accents, detached black sleeves, chest jewelry, close-up of the face, finger_to_cheek, (cheek_poking:1.5), pov, looking at viewer, blush, :t, squiggle, annoye worst quality, lo",
-      "models": [],
-      "author_uid": "1454195719",
-      "article_id": "53741192",
-      "published_at": "2026-11-03T18:28:13+08:00",
-      "thumbnail_path": "media/thumb/img_b5f5419f8d43.webp"
-    },
-    {
-      "id": "1454195719:53960279",
-      "type": "article",
-      "title": "【Krea2】莉莉 | 鸣潮",
-      "author": "LoginAnonymous",
-      "text": "【Krea2】莉莉 | 鸣潮 LoginAnonymous qwen_image_vae.safetensors krea2_turbo_int8_convrot.safetensors qwen3vl_4b_bf16.safetensors lili with black lace choker with silver accents worn normally Dynamic cinematic illustration. full-body back view from a distance.\n\nlow-angle shot,\n\nlily standing, holding out her hand, and a bird perches on it. One eye visible from her side profile. The background is a Klein blue sky.\nblack lace choker with silver accents worn normally, black pleated mini skirt with white ruffled trim worn normally, white patterned sash tied at the waist, white thigh-high s Dynamic cinematic illustration.\n\nlow-angle shot,\n\nOne girl, lili has long purple-pink gradient hair with white lily blossoms tucked in it, a soft black veil, and a black lace choker with silver accents. She wears her official black-and-white outfit. Her hair and fabric drift weightlessly in the water. She looks straight at the viewer. Gentle air bubbles float all around her, foreground softly blur",
-      "models": [],
-      "author_uid": "1454195719",
-      "article_id": "53960279",
-      "published_at": "2026-11-18T00:06:54+08:00",
-      "thumbnail_path": "media/thumb/img_67811b4e5628.webp"
     }
   ]
 }

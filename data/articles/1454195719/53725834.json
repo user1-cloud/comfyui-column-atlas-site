@@ -109,7 +109,32 @@
           "source_node_id": "56"
         }
       ],
-      "lora_usages": [],
+      "lora_usages": [
+        {
+          "model_key": "lora_sha256_1aa1e5a2bd6222759ab59b77318a4e2a93b78ab12d795c82e4d237a2037c2c32",
+          "enabled": true,
+          "stack_order": 0,
+          "strength_model": 0.38,
+          "strength_clip": 0.21,
+          "source_node_id": "144"
+        },
+        {
+          "model_key": "lora_sha256_46a31f9c2f8c077b57744230258e07f9f75166b6b697934e4404c66b49132c1a",
+          "enabled": true,
+          "stack_order": 1,
+          "strength_model": 0.4,
+          "strength_clip": 0.25,
+          "source_node_id": "144"
+        },
+        {
+          "model_key": "lora_sha256_1aefbe978371897d2faacd42cb781a3950547e44a2a7cf6d9af962a6b515c0a4",
+          "enabled": true,
+          "stack_order": 2,
+          "strength_model": 0.65,
+          "strength_clip": 0.27,
+          "source_node_id": "145"
+        }
+      ],
       "base_models": [
         {
           "kind": "vae",

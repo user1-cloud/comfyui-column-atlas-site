@@ -6,7 +6,7 @@
       "zh-CN",
       "en"
     ],
-    "base": "/",
+    "base": "/comfyui-column-atlas-site/",
     "title": "ComfyUI 专栏图鉴",
     "description": "A local atlas of ComfyUI workflows, prompts and LoRA usage built from a pre-crawled column archive."
   },
@@ -15,7 +15,7 @@
     "articles_excluded_without_workflow": 4,
     "images_total": 67,
     "images_failed": 0,
-    "models_total": 4,
+    "models_total": 25,
     "models_not_checked": 0
   },
   "files": {
@@ -28,24 +28,24 @@
       "en": "search/en.json"
     },
     "article_files": [
-      "articles/1454195719/52866948.json",
-      "articles/1454195719/53056153.json",
-      "articles/1454195719/53116867.json",
-      "articles/1454195719/53151660.json",
-      "articles/1454195719/53293112.json",
-      "articles/1454195719/53561671.json",
-      "articles/1454195719/53588902.json",
-      "articles/1454195719/53601530.json",
-      "articles/1454195719/53618285.json",
-      "articles/1454195719/53630093.json",
-      "articles/1454195719/53645921.json",
-      "articles/1454195719/53653020.json",
-      "articles/1454195719/53653209.json",
-      "articles/1454195719/53670192.json",
-      "articles/1454195719/53686738.json",
-      "articles/1454195719/53725834.json",
+      "articles/1454195719/53960279.json",
       "articles/1454195719/53741192.json",
-      "articles/1454195719/53960279.json"
+      "articles/1454195719/53725834.json",
+      "articles/1454195719/53686738.json",
+      "articles/1454195719/53670192.json",
+      "articles/1454195719/53653209.json",
+      "articles/1454195719/53653020.json",
+      "articles/1454195719/53645921.json",
+      "articles/1454195719/53630093.json",
+      "articles/1454195719/53618285.json",
+      "articles/1454195719/53601530.json",
+      "articles/1454195719/53588902.json",
+      "articles/1454195719/53561671.json",
+      "articles/1454195719/53293112.json",
+      "articles/1454195719/53151660.json",
+      "articles/1454195719/53116867.json",
+      "articles/1454195719/53056153.json",
+      "articles/1454195719/52866948.json"
     ]
   }
 }
