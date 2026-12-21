@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "2.0.0",
   "article_id": "53293112",
   "author_uid": "1454195719",
   "title": "根本没有这种大肥鱼",
@@ -7,7 +7,6 @@
   "published_at": "2026-10-04T22:56:01+08:00",
   "updated_at": "2026-10-04T22:56:01+08:00",
   "cover_image_id": "img_efceaed1b8ef",
-  "workflow_image_count": 1,
   "image_count": 1,
   "images": [
     {
@@ -16,8 +15,6 @@
       "original_url": "https://i0.hdslb.com/bfs/new_dyn/91a4cc825917ade1bf09b26b09dd1dfa1454195719.png",
       "width": 2368,
       "height": 1792,
-      "has_workflow": true,
-      "parse_status": "ok",
       "derivatives": {
         "thumbnail": {
           "path": "media/thumb/img_efceaed1b8ef.webp",
@@ -40,6 +37,9 @@
       "lora_usages": [
         {
           "model_key": "lora_sha256_1aa1e5a2bd6222759ab59b77318a4e2a93b78ab12d795c82e4d237a2037c2c32",
+          "marker": "Niji_Sweet_Spot_Krea2_v2A",
+          "filename": "Niji_Sweet_Spot_Krea2_v2A.safetensors",
+          "sha256": "1aa1e5a2bd6222759ab59b77318a4e2a93b78ab12d795c82e4d237a2037c2c32",
           "enabled": true,
           "stack_order": 0,
           "strength_model": 1.0,
@@ -48,6 +48,9 @@
         },
         {
           "model_key": "lora_sha256_8cf2068c654ffc8f1e0478d251faa8c6b9f7fa1ad192f00063524202e61ba343",
+          "marker": "krea2_koukouya_sytle_c1-st3000",
+          "filename": "krea2_koukouya_sytle_c1-st3000.safetensors",
+          "sha256": "8cf2068c654ffc8f1e0478d251faa8c6b9f7fa1ad192f00063524202e61ba343",
           "enabled": true,
           "stack_order": 1,
           "strength_model": 1.0,
@@ -56,6 +59,9 @@
         },
         {
           "model_key": "lora_sha256_826b1b260f41784fb16340f5f3eb548479073561200844eec2ac9c0012c7bbef",
+          "marker": "deepseek_whale_girl_outfits_krea2_character_r32_clean",
+          "filename": "deepseek_whale_girl_outfits_krea2_character_r32_clean.safetensors",
+          "sha256": "826b1b260f41784fb16340f5f3eb548479073561200844eec2ac9c0012c7bbef",
           "enabled": true,
           "stack_order": 2,
           "strength_model": 1.0,

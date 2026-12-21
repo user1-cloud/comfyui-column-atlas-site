@@ -1,21 +1,27 @@
-schema_version: "1.0.0"
+schema_version: "2.0.0"
 
 sources:
-  # Pure local mode: read the pre-crawled folder (清单.json + 专栏 folders).
-  # Set the actual path in the ignored atlas.local.yaml (or ATLAS_LOCAL_ROOT).
-  local:
-    root: ""
+  # LoginAnonymous 的 B 站账号。可被 ATLAS_UIDS / --uid 覆盖；登录 Cookie 只从环境变量 BILIBILI_COOKIE 读取。
+  bilibili:
+    uids:
+      - "1454195719"
+    request_interval_ms: 1200
+    max_retries: 3
+    cookie_env: "BILIBILI_COOKIE"
+    timeout_s: 20.0
+    page_size: 30
+    api_base: "https://api.bilibili.com"
+    web_base: "https://www.bilibili.com"
 
 paths:
   output_dir: "./data"
   media_dir: "./public/media"
-  state_dir: "./state"
   cache_dir: "./.cache"
   originals_dir: "./.originals"
   logs_dir: "./logs"
 
 models:
-  # Leave empty in CI; set in the ignored atlas.local.yaml for local runs.
+  # 仅解析层使用；真实值放在被忽略的 atlas.local.yaml。
   comfyui_root: null
   lora_dirs: []
   name_overrides: {}
@@ -27,6 +33,3 @@ media:
 
 privacy:
   forbidden_strings: []
-
-update:
-  strict_mode: false

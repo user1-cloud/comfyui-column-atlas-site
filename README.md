@@ -1,46 +1,72 @@
-# ComfyUI 专栏图鉴（纯本地版）
+# ComfyUI 专栏图鉴
 
-本站是一个纯本地的静态图鉴：从隔壁本地归档目录读取 `清单.json` 与 `专栏.md` / `正文_XX.png`，在本机完成元数据解析、模型匹配、WebP 预览图生成与静态构建。除专栏与图片的来源链接外，运行过程不访问在线接口、不需要 Cookie；不做在线 C 站匹配，页面上的 C 站搜索链接仅按模型名推算并附免责声明。
+本站由三层组成，彼此解耦：
+
+1. **采集层**（`atlas collect`）：手动运行时抓取 LoginAnonymous（UID 1454195719）B 站账号的专栏图文并下载原图到本地 `.originals/`，只更新专栏记录里的标题、时间与图片清单。
+2. **解析层**（`atlas parse column <UID/专栏ID>` / `atlas parse image <文件>`）：解析图片里的 ComfyUI 工作流，把提示词、LoRA 用量、基础模型写回对应专栏的 JSON 记录。解析报错只出现在解析层输出和本地日志中，不会写入数据库。
+3. **网页层**（`atlas publish` + `atlas build`）：只读取 `data/` 数据库，派生索引/搜索/预览图并构建静态站；页面不显示任何解析状态或错误，空字段直接显示为空。
 
 ## 配置
 
-- `atlas.yaml`：公开配置（数据输出目录、媒体尺寸、模型匹配等）。
-- `atlas.local.yaml`（已 gitignore）：本机配置，包含预爬取归档目录 `sources.local.root` 与 `models.comfyui_root`。
-- `site.config.yaml`：站点标题、语言与子路径 `base: /comfyui-column-atlas-site/`（本地预览时该路径同样可访问）。
+- `atlas.yaml`：公开配置（B 站 UID、数据输出目录、媒体尺寸等）。
+- `atlas.local.yaml`（已 gitignore）：本机配置，包含 `models.comfyui_root`（供解析层匹配本地 LoRA 文件名与 SHA256）。
+- `site.config.yaml`：站点标题、语言与子路径 `base: /comfyui-column-atlas-site/`。
 
-可用环境变量 `ATLAS_LOCAL_ROOT` 临时覆盖归档目录。
+登录 Cookie 可选，通过环境变量 `BILIBILI_COOKIE` 提供，不会写入仓库。
 
-## 本地构建
+## 常用命令
 
-模板仓库与本仓库同级（`..\comfyui-column-atlas-template`）：
+在站点仓库根目录执行（模板仓库在同级 `..\comfyui-column-atlas-template`）：
 
 ```powershell
 $atlas = "..\comfyui-column-atlas-template\.venv\Scripts\atlas.exe"
-& $atlas update --config atlas.yaml
-& $atlas validate --config atlas.yaml
-& $atlas build --config atlas.yaml --template-dir ..\comfyui-column-atlas-template
-& $atlas privacy-scan --root . --config atlas.yaml
+
+# 采集：抓取自己 B 站账号的新专栏 / 更新并下载原图
+& $atlas collect --config atlas.yaml
+
+# 解析：解析某个专栏的全部正文图并写回数据库（也可 --image 指定若干张图片按顺序对应）
+& $atlas parse column 1454195719/53151660 --config atlas.yaml
+# 解析全部专栏
+& $atlas parse all --config atlas.yaml
+
+# 发布 + 校验 + 构建 + 隐私扫描
+& $atlas all --config atlas.yaml --template-dir ..\comfyui-column-atlas-template
+
+# 手动一键：抓取并下载自己 B 站账号的专栏图文 -> 交给解析层解析 -> 发布
+# 只在本地手动运行，不放进 GitHub Actions，也不需要定时任务
+& $atlas sync --config atlas.yaml
 ```
 
-构建结果在 `dist/`，可用任意静态文件服务器本地打开，例如访问 `http://localhost:4321/comfyui-column-atlas-site/`：
+也可以直接在本机运行仓库根目录的手动脚本（效果等价于 `atlas sync` + `atlas all`）：
+
+```powershell
+.\sync.ps1
+```
+
+构建结果在 `dist/`，可本地打开，例如访问 `http://localhost:4321/comfyui-column-atlas-site/`：
 
 ```powershell
 python -m http.server 4321 --directory dist
 ```
 
+## 数据库与手工编辑
+
+- `data/articles/<uid>/<article_id>.json` 是网页数据库的唯一真源，可直接手工修改标题、提示词、LoRA 用量或基础模型，改完运行 `atlas publish` 或 `atlas all` 重新派生索引即可。
+- 字段为空时直接留空：`prompt_entries: []`、`lora_usages: []`、`base_models: []`、`derivatives: null`。
+- `data/articles.index.json`、`models.index.json`、`search/`、`manifest.json` 和 `public/media/` 由 `atlas publish` 从数据库与本地原图派生。
+
 ## 目录说明
 
 | 路径 | 用途 |
 | --- | --- |
-| `data/` | 生成的脱敏公开 JSON（本机生成，不依赖 Actions） |
-| `public/media/` | 生成的缩略图与预览图 |
-| `state/` | 增量状态 |
+| `data/` | 网页数据库与派生索引（提交） |
+| `public/media/` | 生成的 WebP 缩略图与预览图（提交） |
 | `.cache/`、`.originals/`、`logs/`、`dist/` | 本地缓存、原图、日志与构建产物（已忽略） |
 
 ## GitHub Actions
 
-仅保留 `validate.yml`（校验已提交的本地数据与构建）和 `deploy-pages.yml`（把 `dist/` 部署到 GitHub Pages）；不再包含任何抓取或定时更新任务，数据更新仍然完全在本地完成。
+仅保留 `validate.yml`（校验已提交的数据、前端测试、构建与隐私扫描）和 `deploy-pages.yml`（把 `dist/` 部署到 GitHub Pages）；不包含任何抓取、解析或定时更新任务。
 
 ## 数据与版权
 
-内容来自本地保存的 ComfyUI 专栏归档，保留文章标题、作者 UID、发布时间与原文链接。图片与专栏版权归原作者所有；原图仅保存在本地忽略目录，站点展示的是规范化生成的 WebP 缩略图与预览图。
+内容来自维护者自己的 B 站专栏与本地整理记录，保留文章标题、作者 UID、发布时间与原文链接。图片与专栏版权归原作者所有；原图仅保存在本地忽略目录，站点展示的是规范化生成的 WebP 缩略图与预览图。

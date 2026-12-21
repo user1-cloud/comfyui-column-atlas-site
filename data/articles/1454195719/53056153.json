@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "2.0.0",
   "article_id": "53056153",
   "author_uid": "1454195719",
   "title": "跑的一些图",
@@ -7,7 +7,6 @@
   "published_at": "2026-09-17T23:21:06+08:00",
   "updated_at": "2026-09-17T23:21:06+08:00",
   "cover_image_id": "img_12aacf4e2901",
-  "workflow_image_count": 4,
   "image_count": 4,
   "images": [
     {
@@ -16,8 +15,6 @@
       "original_url": "https://i0.hdslb.com/bfs/new_dyn/cddb1a4a209563b0d38a738a1d0e4d7a1454195719.png",
       "width": 1680,
       "height": 2240,
-      "has_workflow": true,
-      "parse_status": "ok",
       "derivatives": {
         "thumbnail": {
           "path": "media/thumb/img_12aacf4e2901.webp",
@@ -50,6 +47,9 @@
       "lora_usages": [
         {
           "model_key": "lora_sha256_ddc1017313df2b92a11680bf816846d6197815f75c6afd977cbbc3b06319f035",
+          "marker": "add_saturation_XL",
+          "filename": "add_saturation_XL.safetensors",
+          "sha256": "ddc1017313df2b92a11680bf816846d6197815f75c6afd977cbbc3b06319f035",
           "enabled": true,
           "stack_order": 0,
           "strength_model": -1.49,
@@ -58,6 +58,9 @@
         },
         {
           "model_key": "lora_sha256_6cdc01750bae7c05d593c068d215d8e35eaf000f163a9e00c6fa77d2bb8eb596",
+          "marker": "add_contrast_XL",
+          "filename": "add_contrast_XL.safetensors",
+          "sha256": "6cdc01750bae7c05d593c068d215d8e35eaf000f163a9e00c6fa77d2bb8eb596",
           "enabled": true,
           "stack_order": 1,
           "strength_model": -2.0,
@@ -66,6 +69,9 @@
         },
         {
           "model_key": "lora_sha256_b6186f0dad9c393a5f0a29b8424255ebd0b33e51e260e107df2206d3f0a6d2ba",
+          "marker": "add_brightness_XL",
+          "filename": "add_brightness_XL.safetensors",
+          "sha256": "b6186f0dad9c393a5f0a29b8424255ebd0b33e51e260e107df2206d3f0a6d2ba",
           "enabled": true,
           "stack_order": 2,
           "strength_model": 0.43,
@@ -90,8 +96,6 @@
       "original_url": "https://i0.hdslb.com/bfs/new_dyn/6e76a35e07a4a99d9ffb6598b7e9aa231454195719.png",
       "width": 1680,
       "height": 2240,
-      "has_workflow": true,
-      "parse_status": "ok",
       "derivatives": {
         "thumbnail": {
           "path": "media/thumb/img_a2e1898ed7d0.webp",
@@ -124,6 +128,9 @@
       "lora_usages": [
         {
           "model_key": "lora_sha256_ddc1017313df2b92a11680bf816846d6197815f75c6afd977cbbc3b06319f035",
+          "marker": "add_saturation_XL",
+          "filename": "add_saturation_XL.safetensors",
+          "sha256": "ddc1017313df2b92a11680bf816846d6197815f75c6afd977cbbc3b06319f035",
           "enabled": true,
           "stack_order": 0,
           "strength_model": -1.49,
@@ -132,6 +139,9 @@
         },
         {
           "model_key": "lora_sha256_6cdc01750bae7c05d593c068d215d8e35eaf000f163a9e00c6fa77d2bb8eb596",
+          "marker": "add_contrast_XL",
+          "filename": "add_contrast_XL.safetensors",
+          "sha256": "6cdc01750bae7c05d593c068d215d8e35eaf000f163a9e00c6fa77d2bb8eb596",
           "enabled": true,
           "stack_order": 1,
           "strength_model": -2.0,
@@ -140,6 +150,9 @@
         },
         {
           "model_key": "lora_sha256_b6186f0dad9c393a5f0a29b8424255ebd0b33e51e260e107df2206d3f0a6d2ba",
+          "marker": "add_brightness_XL",
+          "filename": "add_brightness_XL.safetensors",
+          "sha256": "b6186f0dad9c393a5f0a29b8424255ebd0b33e51e260e107df2206d3f0a6d2ba",
           "enabled": true,
           "stack_order": 2,
           "strength_model": 0.43,
@@ -164,8 +177,6 @@
       "original_url": "https://i0.hdslb.com/bfs/new_dyn/b3308948b2f4dbaf6443ade4b53ec75a1454195719.png",
       "width": 2240,
       "height": 1680,
-      "has_workflow": true,
-      "parse_status": "ok",
       "derivatives": {
         "thumbnail": {
           "path": "media/thumb/img_e8f56c451a2a.webp",
@@ -198,6 +209,9 @@
       "lora_usages": [
         {
           "model_key": "lora_sha256_ddc1017313df2b92a11680bf816846d6197815f75c6afd977cbbc3b06319f035",
+          "marker": "add_saturation_XL",
+          "filename": "add_saturation_XL.safetensors",
+          "sha256": "ddc1017313df2b92a11680bf816846d6197815f75c6afd977cbbc3b06319f035",
           "enabled": true,
           "stack_order": 0,
           "strength_model": -1.49,
@@ -206,6 +220,9 @@
         },
         {
           "model_key": "lora_sha256_6cdc01750bae7c05d593c068d215d8e35eaf000f163a9e00c6fa77d2bb8eb596",
+          "marker": "add_contrast_XL",
+          "filename": "add_contrast_XL.safetensors",
+          "sha256": "6cdc01750bae7c05d593c068d215d8e35eaf000f163a9e00c6fa77d2bb8eb596",
           "enabled": true,
           "stack_order": 1,
           "strength_model": -2.0,
@@ -214,6 +231,9 @@
         },
         {
           "model_key": "lora_sha256_b6186f0dad9c393a5f0a29b8424255ebd0b33e51e260e107df2206d3f0a6d2ba",
+          "marker": "add_brightness_XL",
+          "filename": "add_brightness_XL.safetensors",
+          "sha256": "b6186f0dad9c393a5f0a29b8424255ebd0b33e51e260e107df2206d3f0a6d2ba",
           "enabled": true,
           "stack_order": 2,
           "strength_model": 0.43,
@@ -238,8 +258,6 @@
       "original_url": "https://i0.hdslb.com/bfs/new_dyn/d6d205454791e37746d3609258e97c6e1454195719.png",
       "width": 2424,
       "height": 1368,
-      "has_workflow": true,
-      "parse_status": "ok",
       "derivatives": {
         "thumbnail": {
           "path": "media/thumb/img_905492ad15a2.webp",
@@ -272,6 +290,9 @@
       "lora_usages": [
         {
           "model_key": "lora_sha256_ddc1017313df2b92a11680bf816846d6197815f75c6afd977cbbc3b06319f035",
+          "marker": "add_saturation_XL",
+          "filename": "add_saturation_XL.safetensors",
+          "sha256": "ddc1017313df2b92a11680bf816846d6197815f75c6afd977cbbc3b06319f035",
           "enabled": true,
           "stack_order": 0,
           "strength_model": -1.49,
@@ -280,6 +301,9 @@
         },
         {
           "model_key": "lora_sha256_6cdc01750bae7c05d593c068d215d8e35eaf000f163a9e00c6fa77d2bb8eb596",
+          "marker": "add_contrast_XL",
+          "filename": "add_contrast_XL.safetensors",
+          "sha256": "6cdc01750bae7c05d593c068d215d8e35eaf000f163a9e00c6fa77d2bb8eb596",
           "enabled": true,
           "stack_order": 1,
           "strength_model": -2.0,
@@ -288,6 +312,9 @@
         },
         {
           "model_key": "lora_sha256_b6186f0dad9c393a5f0a29b8424255ebd0b33e51e260e107df2206d3f0a6d2ba",
+          "marker": "add_brightness_XL",
+          "filename": "add_brightness_XL.safetensors",
+          "sha256": "b6186f0dad9c393a5f0a29b8424255ebd0b33e51e260e107df2206d3f0a6d2ba",
           "enabled": true,
           "stack_order": 2,
           "strength_model": 0.43,

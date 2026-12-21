@@ -1,0 +1,57 @@
+{
+  "schema_version": "2.0.0",
+  "article_id": "52545479",
+  "author_uid": "1454195719",
+  "title": "《台风无名持续发展》",
+  "url": "https://www.bilibili.com/read/cv52545479",
+  "published_at": "2026-08-21T20:15:47+08:00",
+  "updated_at": "2026-08-21T20:15:47+08:00",
+  "cover_image_id": "img_8398a864d48f",
+  "image_count": 2,
+  "images": [
+    {
+      "image_id": "img_8398a864d48f",
+      "ordinal": 0,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/a125c45bd5cd4c8a338955371436a3e71454195719.png",
+      "width": 2560,
+      "height": 1599,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_8398a864d48f.webp",
+          "width": 360,
+          "height": 225
+        },
+        "preview": {
+          "path": "media/preview/img_8398a864d48f.webp",
+          "width": 1440,
+          "height": 899
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    },
+    {
+      "image_id": "img_4b2181486211",
+      "ordinal": 1,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/1ed9dac34195fb56bc34e00cd0e358541454195719.png",
+      "width": 2560,
+      "height": 1599,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_4b2181486211.webp",
+          "width": 360,
+          "height": 225
+        },
+        "preview": {
+          "path": "media/preview/img_4b2181486211.webp",
+          "width": 1440,
+          "height": 899
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    }
+  ]
+}

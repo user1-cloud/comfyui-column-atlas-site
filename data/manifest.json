@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "2.0.0",
   "site": {
     "default_locale": "zh-CN",
     "locales": [
@@ -11,24 +11,24 @@
     "description": "A local atlas of ComfyUI workflows, prompts and LoRA usage built from a pre-crawled column archive."
   },
   "counts": {
-    "articles_published": 18,
-    "articles_excluded_without_workflow": 4,
-    "images_total": 67,
-    "images_failed": 0,
-    "models_total": 25,
-    "models_not_checked": 0
+    "articles": 22,
+    "images": 74,
+    "models": 25,
+    "authors": 1
   },
   "files": {
     "authors": "authors.json",
     "articles_index": "articles.index.json",
     "models_index": "models.index.json",
-    "report": "report.json",
     "search": {
       "zh-CN": "search/zh-CN.json",
       "en": "search/en.json"
     },
     "article_files": [
+      "articles/1454195719/54193430.json",
       "articles/1454195719/53960279.json",
+      "articles/1454195719/53925322.json",
+      "articles/1454195719/53761203.json",
       "articles/1454195719/53741192.json",
       "articles/1454195719/53725834.json",
       "articles/1454195719/53686738.json",
@@ -45,7 +45,8 @@
       "articles/1454195719/53151660.json",
       "articles/1454195719/53116867.json",
       "articles/1454195719/53056153.json",
-      "articles/1454195719/52866948.json"
+      "articles/1454195719/52866948.json",
+      "articles/1454195719/52545479.json"
     ]
   }
 }

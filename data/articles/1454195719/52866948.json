@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "2.0.0",
   "article_id": "52866948",
   "author_uid": "1454195719",
   "title": "尝试用5060生图",
@@ -7,7 +7,6 @@
   "published_at": "2026-09-06T16:19:58+08:00",
   "updated_at": "2026-09-06T16:19:58+08:00",
   "cover_image_id": "img_6bee1d4682dc",
-  "workflow_image_count": 4,
   "image_count": 4,
   "images": [
     {
@@ -16,8 +15,6 @@
       "original_url": "https://i0.hdslb.com/bfs/new_dyn/a3b3957a36e116d4e30d28f555c41b801454195719.png",
       "width": 6272,
       "height": 2688,
-      "has_workflow": true,
-      "parse_status": "ok",
       "derivatives": {
         "thumbnail": {
           "path": "media/thumb/img_6bee1d4682dc.webp",
@@ -45,6 +42,9 @@
       "lora_usages": [
         {
           "model_key": "lora_sha256_51e0ca81da158334a9c7148a1e6d38dbc70e0f3678c657a2534e764eb6a4c460",
+          "marker": "Robertlu1021_endministrator_(arknights)_v2.0_epoch_10",
+          "filename": "Robertlu1021_endministrator_(arknights)_v2.0_epoch_10.safetensors",
+          "sha256": "51e0ca81da158334a9c7148a1e6d38dbc70e0f3678c657a2534e764eb6a4c460",
           "enabled": true,
           "stack_order": 0,
           "strength_model": 0.5,
@@ -53,6 +53,9 @@
         },
         {
           "model_key": "lora_sha256_51e0ca81da158334a9c7148a1e6d38dbc70e0f3678c657a2534e764eb6a4c460",
+          "marker": "Robertlu1021_endministrator_(arknights)_v2.0_epoch_10",
+          "filename": "Robertlu1021_endministrator_(arknights)_v2.0_epoch_10.safetensors",
+          "sha256": "51e0ca81da158334a9c7148a1e6d38dbc70e0f3678c657a2534e764eb6a4c460",
           "enabled": true,
           "stack_order": 1,
           "strength_model": 0.43,
@@ -73,8 +76,6 @@
       "original_url": "https://i0.hdslb.com/bfs/new_dyn/ba263a1a505d3c73a4e3f7590266f19f1454195719.png",
       "width": 6272,
       "height": 2688,
-      "has_workflow": true,
-      "parse_status": "ok",
       "derivatives": {
         "thumbnail": {
           "path": "media/thumb/img_7891ccba74ec.webp",
@@ -102,6 +103,9 @@
       "lora_usages": [
         {
           "model_key": "lora_sha256_0e4a194eb6f7e3e6b75fe62bffeec0d3d9ae9917862712f9b0e1e8957f8920c9",
+          "marker": "Robertlu1021_perlica_(arknights)_v2.0_epoch_10",
+          "filename": "Robertlu1021_perlica_(arknights)_v2.0_epoch_10.safetensors",
+          "sha256": "0e4a194eb6f7e3e6b75fe62bffeec0d3d9ae9917862712f9b0e1e8957f8920c9",
           "enabled": true,
           "stack_order": 0,
           "strength_model": 0.5,
@@ -110,6 +114,9 @@
         },
         {
           "model_key": "lora_sha256_0e4a194eb6f7e3e6b75fe62bffeec0d3d9ae9917862712f9b0e1e8957f8920c9",
+          "marker": "Robertlu1021_perlica_(arknights)_v2.0_epoch_10",
+          "filename": "Robertlu1021_perlica_(arknights)_v2.0_epoch_10.safetensors",
+          "sha256": "0e4a194eb6f7e3e6b75fe62bffeec0d3d9ae9917862712f9b0e1e8957f8920c9",
           "enabled": true,
           "stack_order": 1,
           "strength_model": 0.43,
@@ -130,8 +137,6 @@
       "original_url": "https://i0.hdslb.com/bfs/new_dyn/02e5370ad31885200adac0df5c78efb31454195719.png",
       "width": 6272,
       "height": 2688,
-      "has_workflow": true,
-      "parse_status": "ok",
       "derivatives": {
         "thumbnail": {
           "path": "media/thumb/img_2bc5bf0b46ce.webp",
@@ -159,6 +164,9 @@
       "lora_usages": [
         {
           "model_key": "lora_sha256_e3d8e6c439cbc80e709f0818ab1b1b87954c78e261f5da941e6cef039ac01a07",
+          "marker": "Robertlu1021_Si_arknights_for_illustrious_v0_1_epoch_10",
+          "filename": "Robertlu1021_Si_arknights_for_illustrious_v0_1_epoch_10.safetensors",
+          "sha256": "e3d8e6c439cbc80e709f0818ab1b1b87954c78e261f5da941e6cef039ac01a07",
           "enabled": true,
           "stack_order": 0,
           "strength_model": 0.86,
@@ -167,6 +175,9 @@
         },
         {
           "model_key": "lora_sha256_e3d8e6c439cbc80e709f0818ab1b1b87954c78e261f5da941e6cef039ac01a07",
+          "marker": "Robertlu1021_Si_arknights_for_illustrious_v0_1_epoch_10",
+          "filename": "Robertlu1021_Si_arknights_for_illustrious_v0_1_epoch_10.safetensors",
+          "sha256": "e3d8e6c439cbc80e709f0818ab1b1b87954c78e261f5da941e6cef039ac01a07",
           "enabled": true,
           "stack_order": 1,
           "strength_model": 0.78,
@@ -187,8 +198,6 @@
       "original_url": "https://i0.hdslb.com/bfs/new_dyn/a27f9660a1cc95ebf2a45e6923eec1151454195719.png",
       "width": 6272,
       "height": 2688,
-      "has_workflow": true,
-      "parse_status": "ok",
       "derivatives": {
         "thumbnail": {
           "path": "media/thumb/img_4910c1d1df70.webp",
@@ -216,6 +225,9 @@
       "lora_usages": [
         {
           "model_key": "lora_sha256_15571cf06273d2c252fac75afe55d09707b860b2b42c59d1973d06598e00b26c",
+          "marker": "typhoeus_illustrious_v1",
+          "filename": "typhoeus_illustrious_v1.safetensors",
+          "sha256": "15571cf06273d2c252fac75afe55d09707b860b2b42c59d1973d06598e00b26c",
           "enabled": true,
           "stack_order": 0,
           "strength_model": 0.94,
@@ -224,6 +236,9 @@
         },
         {
           "model_key": "lora_sha256_15571cf06273d2c252fac75afe55d09707b860b2b42c59d1973d06598e00b26c",
+          "marker": "typhoeus_illustrious_v1",
+          "filename": "typhoeus_illustrious_v1.safetensors",
+          "sha256": "15571cf06273d2c252fac75afe55d09707b860b2b42c59d1973d06598e00b26c",
           "enabled": true,
           "stack_order": 1,
           "strength_model": 0.88,

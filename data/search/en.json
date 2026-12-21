@@ -1,7 +1,19 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "2.0.0",
   "locale": "en",
   "documents": [
+    {
+      "id": "1454195719:54193430",
+      "type": "article",
+      "title": "后续内容更新计划",
+      "author": "LoginAnonymous",
+      "text": "后续内容更新计划 LoginAnonymous",
+      "models": [],
+      "author_uid": "1454195719",
+      "article_id": "54193430",
+      "published_at": "2026-12-02T18:46:41+08:00",
+      "thumbnail_path": "media/thumb/img_d17ccf49bc71.webp"
+    },
     {
       "id": "1454195719:53960279",
       "type": "article",
@@ -22,6 +34,30 @@
       "article_id": "53960279",
       "published_at": "2026-11-18T00:06:54+08:00",
       "thumbnail_path": "media/thumb/img_67811b4e5628.webp"
+    },
+    {
+      "id": "1454195719:53925322",
+      "type": "article",
+      "title": "声明",
+      "author": "LoginAnonymous",
+      "text": "声明 LoginAnonymous",
+      "models": [],
+      "author_uid": "1454195719",
+      "article_id": "53925322",
+      "published_at": "2026-11-15T22:01:55+08:00",
+      "thumbnail_path": "media/thumb/img_6cf1747d2dee.webp"
+    },
+    {
+      "id": "1454195719:53761203",
+      "type": "article",
+      "title": "【豆包可用】涂鸦风",
+      "author": "LoginAnonymous",
+      "text": "【豆包可用】涂鸦风 LoginAnonymous",
+      "models": [],
+      "author_uid": "1454195719",
+      "article_id": "53761203",
+      "published_at": "2026-11-04T23:54:43+08:00",
+      "thumbnail_path": "media/thumb/img_af75dd32574e.webp"
     },
     {
       "id": "1454195719:53741192",
@@ -307,6 +343,18 @@
       "article_id": "52866948",
       "published_at": "2026-09-06T16:19:58+08:00",
       "thumbnail_path": "media/thumb/img_6bee1d4682dc.webp"
+    },
+    {
+      "id": "1454195719:52545479",
+      "type": "article",
+      "title": "《台风无名持续发展》",
+      "author": "LoginAnonymous",
+      "text": "《台风无名持续发展》 LoginAnonymous",
+      "models": [],
+      "author_uid": "1454195719",
+      "article_id": "52545479",
+      "published_at": "2026-08-21T20:15:47+08:00",
+      "thumbnail_path": "media/thumb/img_8398a864d48f.webp"
     }
   ]
 }

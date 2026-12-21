@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "2.0.0",
   "article_id": "53725834",
   "author_uid": "1454195719",
   "title": "哔哩哔哩图床如何决定生成式图像元数据的存续",
@@ -7,7 +7,6 @@
   "published_at": "2026-11-02T20:42:24+08:00",
   "updated_at": "2026-11-02T20:42:24+08:00",
   "cover_image_id": "img_d34eb1eadede",
-  "workflow_image_count": 1,
   "image_count": 4,
   "images": [
     {
@@ -16,8 +15,6 @@
       "original_url": "https://i0.hdslb.com/bfs/new_dyn/a7a790be8526352e365d37349c7712da1454195719.png",
       "width": 2000,
       "height": 1000,
-      "has_workflow": false,
-      "parse_status": "no_workflow",
       "derivatives": {
         "thumbnail": {
           "path": "media/thumb/img_d34eb1eadede.webp",
@@ -40,8 +37,6 @@
       "original_url": "https://i0.hdslb.com/bfs/new_dyn/184d77b516bb499384e001b491e95c191454195719.png",
       "width": 2000,
       "height": 1080,
-      "has_workflow": false,
-      "parse_status": "no_workflow",
       "derivatives": {
         "thumbnail": {
           "path": "media/thumb/img_714a70a234e3.webp",
@@ -64,8 +59,6 @@
       "original_url": "https://i0.hdslb.com/bfs/new_dyn/1e2b1bdef4403285276e260b993384921454195719.png",
       "width": 2000,
       "height": 800,
-      "has_workflow": false,
-      "parse_status": "no_workflow",
       "derivatives": {
         "thumbnail": {
           "path": "media/thumb/img_9b4bd9186299.webp",
@@ -88,8 +81,6 @@
       "original_url": "https://i0.hdslb.com/bfs/new_dyn/705f56e4579d578c9bd5ef8f6f69574f1454195719.png",
       "width": 2688,
       "height": 1520,
-      "has_workflow": true,
-      "parse_status": "ok",
       "derivatives": {
         "thumbnail": {
           "path": "media/thumb/img_38df52ceaf3f.webp",
@@ -112,6 +103,9 @@
       "lora_usages": [
         {
           "model_key": "lora_sha256_1aa1e5a2bd6222759ab59b77318a4e2a93b78ab12d795c82e4d237a2037c2c32",
+          "marker": "Niji_Sweet_Spot_Krea2_v2A",
+          "filename": "Niji_Sweet_Spot_Krea2_v2A.safetensors",
+          "sha256": "1aa1e5a2bd6222759ab59b77318a4e2a93b78ab12d795c82e4d237a2037c2c32",
           "enabled": true,
           "stack_order": 0,
           "strength_model": 0.38,
@@ -120,6 +114,9 @@
         },
         {
           "model_key": "lora_sha256_46a31f9c2f8c077b57744230258e07f9f75166b6b697934e4404c66b49132c1a",
+          "marker": "krea2_SushiSpin-Style",
+          "filename": "krea2_SushiSpin-Style.safetensors",
+          "sha256": "46a31f9c2f8c077b57744230258e07f9f75166b6b697934e4404c66b49132c1a",
           "enabled": true,
           "stack_order": 1,
           "strength_model": 0.4,
@@ -128,6 +125,9 @@
         },
         {
           "model_key": "lora_sha256_1aefbe978371897d2faacd42cb781a3950547e44a2a7cf6d9af962a6b515c0a4",
+          "marker": "krea2_si_(wooupp)_000001000",
+          "filename": "krea2_si_(wooupp)_000001000.safetensors",
+          "sha256": "1aefbe978371897d2faacd42cb781a3950547e44a2a7cf6d9af962a6b515c0a4",
           "enabled": true,
           "stack_order": 2,
           "strength_model": 0.65,

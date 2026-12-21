@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "2.0.0",
   "article_id": "53741192",
   "author_uid": "1454195719",
   "title": "【Anima】一种平涂画风",
@@ -7,7 +7,6 @@
   "published_at": "2026-11-03T18:28:13+08:00",
   "updated_at": "2026-11-03T18:28:13+08:00",
   "cover_image_id": "img_b5f5419f8d43",
-  "workflow_image_count": 2,
   "image_count": 2,
   "images": [
     {
@@ -16,8 +15,6 @@
       "original_url": "https://i0.hdslb.com/bfs/new_dyn/e75ac2df0cdf2df6d45a362308ef4a891454195719.png",
       "width": 1760,
       "height": 2368,
-      "has_workflow": true,
-      "parse_status": "ok",
       "derivatives": {
         "thumbnail": {
           "path": "media/thumb/img_b5f5419f8d43.webp",
@@ -45,6 +42,9 @@
       "lora_usages": [
         {
           "model_key": "lora_sha256_2dedb1ae9e6704ef36413e394d0fd7bb254ad8f1afce05afb4779b189c19bbe8",
+          "marker": "anima_@si_wooupp-000060",
+          "filename": "anima_@si_wooupp-000060.safetensors",
+          "sha256": "2dedb1ae9e6704ef36413e394d0fd7bb254ad8f1afce05afb4779b189c19bbe8",
           "enabled": true,
           "stack_order": 0,
           "strength_model": 0.65,
@@ -53,6 +53,9 @@
         },
         {
           "model_key": "lora_sha256_3c8f6ad6eeae73403eada4c28ab079a3fc75023633c6e8013f2108e816ffa320",
+          "marker": "anima_suoming_anima_v2",
+          "filename": "anima_suoming_anima_v2.safetensors",
+          "sha256": "3c8f6ad6eeae73403eada4c28ab079a3fc75023633c6e8013f2108e816ffa320",
           "enabled": true,
           "stack_order": 1,
           "strength_model": 0.3,
@@ -81,8 +84,6 @@
       "original_url": "https://i0.hdslb.com/bfs/new_dyn/ce737759768486180ea2dfd0d0b46c5b1454195719.png",
       "width": 1760,
       "height": 2368,
-      "has_workflow": true,
-      "parse_status": "ok",
       "derivatives": {
         "thumbnail": {
           "path": "media/thumb/img_1e68e6882504.webp",
@@ -110,6 +111,9 @@
       "lora_usages": [
         {
           "model_key": "lora_sha256_2dedb1ae9e6704ef36413e394d0fd7bb254ad8f1afce05afb4779b189c19bbe8",
+          "marker": "anima_@si_wooupp-000060",
+          "filename": "anima_@si_wooupp-000060.safetensors",
+          "sha256": "2dedb1ae9e6704ef36413e394d0fd7bb254ad8f1afce05afb4779b189c19bbe8",
           "enabled": true,
           "stack_order": 0,
           "strength_model": 0.93,
@@ -118,6 +122,9 @@
         },
         {
           "model_key": "lora_sha256_44e8aff1cfd7f49ad2fdeb7f97c380665f6e9fe87311916ba9dc4e79a8f44552",
+          "marker": "anima_arknights endfield_si_anima_v2",
+          "filename": "anima_arknights endfield_si_anima_v2.safetensors",
+          "sha256": "44e8aff1cfd7f49ad2fdeb7f97c380665f6e9fe87311916ba9dc4e79a8f44552",
           "enabled": true,
           "stack_order": 1,
           "strength_model": 0.76,

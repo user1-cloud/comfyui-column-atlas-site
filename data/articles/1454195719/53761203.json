@@ -1,0 +1,79 @@
+{
+  "schema_version": "2.0.0",
+  "article_id": "53761203",
+  "author_uid": "1454195719",
+  "title": "【豆包可用】涂鸦风",
+  "url": "https://www.bilibili.com/read/cv53761203",
+  "published_at": "2026-11-04T23:54:43+08:00",
+  "updated_at": "2026-11-04T23:54:43+08:00",
+  "cover_image_id": "img_af75dd32574e",
+  "image_count": 3,
+  "images": [
+    {
+      "image_id": "img_af75dd32574e",
+      "ordinal": 0,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/fa4740d1f2939391ccf80613804ed4c51454195719.png",
+      "width": 1376,
+      "height": 1856,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_af75dd32574e.webp",
+          "width": 360,
+          "height": 486
+        },
+        "preview": {
+          "path": "media/preview/img_af75dd32574e.webp",
+          "width": 1376,
+          "height": 1856
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    },
+    {
+      "image_id": "img_5d8ec61c0bf2",
+      "ordinal": 1,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/337a90697dc8b3797262dab0d69d46861454195719.png",
+      "width": 1376,
+      "height": 1856,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_5d8ec61c0bf2.webp",
+          "width": 360,
+          "height": 486
+        },
+        "preview": {
+          "path": "media/preview/img_5d8ec61c0bf2.webp",
+          "width": 1376,
+          "height": 1856
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    },
+    {
+      "image_id": "img_b6cce0e41962",
+      "ordinal": 2,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/c396bdabbfe030c57881dedd59c1b3471454195719.png",
+      "width": 1280,
+      "height": 1920,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_b6cce0e41962.webp",
+          "width": 360,
+          "height": 540
+        },
+        "preview": {
+          "path": "media/preview/img_b6cce0e41962.webp",
+          "width": 1280,
+          "height": 1920
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    }
+  ]
+}

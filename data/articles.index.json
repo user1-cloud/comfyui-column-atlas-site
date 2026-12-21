@@ -1,15 +1,34 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "2.0.0",
   "articles": [
+    {
+      "article_id": "54193430",
+      "author_uid": "1454195719",
+      "title": "后续内容更新计划",
+      "url": "https://www.bilibili.com/read/cv54193430",
+      "published_at": "2026-12-02T18:46:41+08:00",
+      "updated_at": "2026-12-02T18:46:41+08:00",
+      "cover_image_id": "img_d17ccf49bc71",
+      "image_count": 1,
+      "thumbnail": {
+        "path": "media/thumb/img_d17ccf49bc71.webp",
+        "width": 360,
+        "height": 202
+      },
+      "preview": {
+        "path": "media/preview/img_d17ccf49bc71.webp",
+        "width": 1440,
+        "height": 810
+      }
+    },
     {
       "article_id": "53960279",
       "author_uid": "1454195719",
       "title": "【Krea2】莉莉 | 鸣潮",
       "url": "https://www.bilibili.com/read/cv53960279",
       "published_at": "2026-11-18T00:06:54+08:00",
-      "updated_at": "2026-11-18T00:06:54+08:00",
+      "updated_at": "2026-11-18T00:14:39+08:00",
       "cover_image_id": "img_67811b4e5628",
-      "workflow_image_count": 3,
       "image_count": 3,
       "thumbnail": {
         "path": "media/thumb/img_67811b4e5628.webp",
@@ -23,6 +42,46 @@
       }
     },
     {
+      "article_id": "53925322",
+      "author_uid": "1454195719",
+      "title": "声明",
+      "url": "https://www.bilibili.com/read/cv53925322",
+      "published_at": "2026-11-15T22:01:55+08:00",
+      "updated_at": "2026-11-15T22:01:55+08:00",
+      "cover_image_id": "img_6cf1747d2dee",
+      "image_count": 1,
+      "thumbnail": {
+        "path": "media/thumb/img_6cf1747d2dee.webp",
+        "width": 360,
+        "height": 106
+      },
+      "preview": {
+        "path": "media/preview/img_6cf1747d2dee.webp",
+        "width": 1071,
+        "height": 315
+      }
+    },
+    {
+      "article_id": "53761203",
+      "author_uid": "1454195719",
+      "title": "【豆包可用】涂鸦风",
+      "url": "https://www.bilibili.com/read/cv53761203",
+      "published_at": "2026-11-04T23:54:43+08:00",
+      "updated_at": "2026-11-04T23:54:43+08:00",
+      "cover_image_id": "img_af75dd32574e",
+      "image_count": 3,
+      "thumbnail": {
+        "path": "media/thumb/img_af75dd32574e.webp",
+        "width": 360,
+        "height": 486
+      },
+      "preview": {
+        "path": "media/preview/img_af75dd32574e.webp",
+        "width": 1376,
+        "height": 1856
+      }
+    },
+    {
       "article_id": "53741192",
       "author_uid": "1454195719",
       "title": "【Anima】一种平涂画风",
@@ -30,7 +89,6 @@
       "published_at": "2026-11-03T18:28:13+08:00",
       "updated_at": "2026-11-03T18:28:13+08:00",
       "cover_image_id": "img_b5f5419f8d43",
-      "workflow_image_count": 2,
       "image_count": 2,
       "thumbnail": {
         "path": "media/thumb/img_b5f5419f8d43.webp",
@@ -51,7 +109,6 @@
       "published_at": "2026-11-02T20:42:24+08:00",
       "updated_at": "2026-11-02T20:42:24+08:00",
       "cover_image_id": "img_d34eb1eadede",
-      "workflow_image_count": 1,
       "image_count": 4,
       "thumbnail": {
         "path": "media/thumb/img_d34eb1eadede.webp",
@@ -72,7 +129,6 @@
       "published_at": "2026-10-30T23:27:35+08:00",
       "updated_at": "2026-10-30T23:27:35+08:00",
       "cover_image_id": "img_cac676552764",
-      "workflow_image_count": 1,
       "image_count": 1,
       "thumbnail": {
         "path": "media/thumb/img_cac676552764.webp",
@@ -93,7 +149,6 @@
       "published_at": "2026-10-29T23:36:26+08:00",
       "updated_at": "2026-10-29T23:36:26+08:00",
       "cover_image_id": "img_0ab36b63f76d",
-      "workflow_image_count": 8,
       "image_count": 8,
       "thumbnail": {
         "path": "media/thumb/img_0ab36b63f76d.webp",
@@ -112,9 +167,8 @@
       "title": "【Krea2】-Ave Mujica-",
       "url": "https://www.bilibili.com/read/cv53653209",
       "published_at": "2026-10-28T23:10:10+08:00",
-      "updated_at": "2026-10-28T23:10:10+08:00",
+      "updated_at": "2026-10-29T00:08:01+08:00",
       "cover_image_id": "img_dbc8c012cbe8",
-      "workflow_image_count": 5,
       "image_count": 5,
       "thumbnail": {
         "path": "media/thumb/img_dbc8c012cbe8.webp",
@@ -135,7 +189,6 @@
       "published_at": "2026-10-28T22:50:46+08:00",
       "updated_at": "2026-10-28T22:50:46+08:00",
       "cover_image_id": "img_cdeecd14ff23",
-      "workflow_image_count": 1,
       "image_count": 1,
       "thumbnail": {
         "path": "media/thumb/img_cdeecd14ff23.webp",
@@ -156,7 +209,6 @@
       "published_at": "2026-10-28T14:06:02+08:00",
       "updated_at": "2026-10-28T14:06:02+08:00",
       "cover_image_id": "img_8264e9c3e72c",
-      "workflow_image_count": 1,
       "image_count": 1,
       "thumbnail": {
         "path": "media/thumb/img_8264e9c3e72c.webp",
@@ -177,7 +229,6 @@
       "published_at": "2026-10-27T14:58:30+08:00",
       "updated_at": "2026-10-27T14:58:30+08:00",
       "cover_image_id": "img_14120b2a0b88",
-      "workflow_image_count": 1,
       "image_count": 1,
       "thumbnail": {
         "path": "media/thumb/img_14120b2a0b88.webp",
@@ -198,7 +249,6 @@
       "published_at": "2026-10-26T20:59:57+08:00",
       "updated_at": "2026-10-26T20:59:57+08:00",
       "cover_image_id": "img_fc78079ab0c5",
-      "workflow_image_count": 8,
       "image_count": 8,
       "thumbnail": {
         "path": "media/thumb/img_fc78079ab0c5.webp",
@@ -217,9 +267,8 @@
       "title": "【Krea2】玄武紫峰",
       "url": "https://www.bilibili.com/read/cv53601530",
       "published_at": "2026-10-25T20:58:26+08:00",
-      "updated_at": "2026-10-25T20:58:26+08:00",
+      "updated_at": "2026-10-25T21:11:02+08:00",
       "cover_image_id": "img_b0db41cbcd7a",
-      "workflow_image_count": 1,
       "image_count": 1,
       "thumbnail": {
         "path": "media/thumb/img_b0db41cbcd7a.webp",
@@ -240,7 +289,6 @@
       "published_at": "2026-10-24T18:50:37+08:00",
       "updated_at": "2026-10-24T18:50:37+08:00",
       "cover_image_id": "img_c1dc299d0323",
-      "workflow_image_count": 16,
       "image_count": 16,
       "thumbnail": {
         "path": "media/thumb/img_c1dc299d0323.webp",
@@ -261,7 +309,6 @@
       "published_at": "2026-10-22T23:41:00+08:00",
       "updated_at": "2026-10-22T23:41:00+08:00",
       "cover_image_id": "img_40d8954f181a",
-      "workflow_image_count": 2,
       "image_count": 2,
       "thumbnail": {
         "path": "media/thumb/img_40d8954f181a.webp",
@@ -282,7 +329,6 @@
       "published_at": "2026-10-04T22:56:01+08:00",
       "updated_at": "2026-10-04T22:56:01+08:00",
       "cover_image_id": "img_efceaed1b8ef",
-      "workflow_image_count": 1,
       "image_count": 1,
       "thumbnail": {
         "path": "media/thumb/img_efceaed1b8ef.webp",
@@ -303,7 +349,6 @@
       "published_at": "2026-09-23T22:11:52+08:00",
       "updated_at": "2026-09-23T22:11:52+08:00",
       "cover_image_id": "img_755f093853e5",
-      "workflow_image_count": 1,
       "image_count": 1,
       "thumbnail": {
         "path": "media/thumb/img_755f093853e5.webp",
@@ -322,9 +367,8 @@
       "title": "Qwen Image 2.1 用5060生成的一些测试图",
       "url": "https://www.bilibili.com/read/cv53116867",
       "published_at": "2026-09-21T20:48:43+08:00",
-      "updated_at": "2026-09-21T20:48:43+08:00",
+      "updated_at": "2026-09-21T22:11:05+08:00",
       "cover_image_id": "img_acf0a49ad9ef",
-      "workflow_image_count": 4,
       "image_count": 4,
       "thumbnail": {
         "path": "media/thumb/img_acf0a49ad9ef.webp",
@@ -345,7 +389,6 @@
       "published_at": "2026-09-17T23:21:06+08:00",
       "updated_at": "2026-09-17T23:21:06+08:00",
       "cover_image_id": "img_12aacf4e2901",
-      "workflow_image_count": 4,
       "image_count": 4,
       "thumbnail": {
         "path": "media/thumb/img_12aacf4e2901.webp",
@@ -366,7 +409,6 @@
       "published_at": "2026-09-06T16:19:58+08:00",
       "updated_at": "2026-09-06T16:19:58+08:00",
       "cover_image_id": "img_6bee1d4682dc",
-      "workflow_image_count": 4,
       "image_count": 4,
       "thumbnail": {
         "path": "media/thumb/img_6bee1d4682dc.webp",
@@ -377,6 +419,26 @@
         "path": "media/preview/img_6bee1d4682dc.webp",
         "width": 1440,
         "height": 617
+      }
+    },
+    {
+      "article_id": "52545479",
+      "author_uid": "1454195719",
+      "title": "《台风无名持续发展》",
+      "url": "https://www.bilibili.com/read/cv52545479",
+      "published_at": "2026-08-21T20:15:47+08:00",
+      "updated_at": "2026-08-21T20:15:47+08:00",
+      "cover_image_id": "img_8398a864d48f",
+      "image_count": 2,
+      "thumbnail": {
+        "path": "media/thumb/img_8398a864d48f.webp",
+        "width": 360,
+        "height": 225
+      },
+      "preview": {
+        "path": "media/preview/img_8398a864d48f.webp",
+        "width": 1440,
+        "height": 899
       }
     }
   ]

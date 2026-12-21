@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "2.0.0",
   "article_id": "53151660",
   "author_uid": "1454195719",
   "title": "5060生成臭鸡炸炸炸",
@@ -7,7 +7,6 @@
   "published_at": "2026-09-23T22:11:52+08:00",
   "updated_at": "2026-09-23T22:11:52+08:00",
   "cover_image_id": "img_755f093853e5",
-  "workflow_image_count": 1,
   "image_count": 1,
   "images": [
     {
@@ -16,8 +15,6 @@
       "original_url": "https://i0.hdslb.com/bfs/new_dyn/5b33a244bb366c8f254ffc9e76caffe31454195719.png",
       "width": 1760,
       "height": 2368,
-      "has_workflow": true,
-      "parse_status": "ok",
       "derivatives": {
         "thumbnail": {
           "path": "media/thumb/img_755f093853e5.webp",

@@ -1,13 +1,12 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "2.0.0",
   "article_id": "53653209",
   "author_uid": "1454195719",
   "title": "【Krea2】-Ave Mujica-",
   "url": "https://www.bilibili.com/read/cv53653209",
   "published_at": "2026-10-28T23:10:10+08:00",
-  "updated_at": "2026-10-28T23:10:10+08:00",
+  "updated_at": "2026-10-29T00:08:01+08:00",
   "cover_image_id": "img_dbc8c012cbe8",
-  "workflow_image_count": 5,
   "image_count": 5,
   "images": [
     {
@@ -16,8 +15,6 @@
       "original_url": "https://i0.hdslb.com/bfs/new_dyn/8e0b1375a68498dc61dda1417c953f011454195719.png",
       "width": 2720,
       "height": 1536,
-      "has_workflow": true,
-      "parse_status": "ok",
       "derivatives": {
         "thumbnail": {
           "path": "media/thumb/img_dbc8c012cbe8.webp",
@@ -40,6 +37,9 @@
       "lora_usages": [
         {
           "model_key": "lora_sha256_b5774f56af839908374408de3b28b45c88b6b92a1befb94edb12a37e4316ed80",
+          "marker": "krea2_houtei9_style_8000",
+          "filename": "krea2_houtei9_style_8000.safetensors",
+          "sha256": "b5774f56af839908374408de3b28b45c88b6b92a1befb94edb12a37e4316ed80",
           "enabled": true,
           "stack_order": 0,
           "strength_model": 0.63,
@@ -48,6 +48,9 @@
         },
         {
           "model_key": "lora_sha256_84ec722ddab93f6489c5315bca25de5dd1a7b7ec5045a3c4ce2f97f62e54e8e6",
+          "marker": "Krea2_TextFusion_Refusal_Reduction",
+          "filename": "Krea2_TextFusion_Refusal_Reduction.safetensors",
+          "sha256": "84ec722ddab93f6489c5315bca25de5dd1a7b7ec5045a3c4ce2f97f62e54e8e6",
           "enabled": true,
           "stack_order": 1,
           "strength_model": 1.0,
@@ -56,6 +59,9 @@
         },
         {
           "model_key": "lora_sha256_46a31f9c2f8c077b57744230258e07f9f75166b6b697934e4404c66b49132c1a",
+          "marker": "krea2_SushiSpin-Style",
+          "filename": "krea2_SushiSpin-Style.safetensors",
+          "sha256": "46a31f9c2f8c077b57744230258e07f9f75166b6b697934e4404c66b49132c1a",
           "enabled": true,
           "stack_order": 2,
           "strength_model": 0.5,
@@ -64,6 +70,9 @@
         },
         {
           "model_key": "lora_sha256_3fb3676168c34c7770b007a713dbadfc0ea51d494fe39b61e49cb6ea4691b71e",
+          "marker": "krea2_z3zz4-k2-5_c1-st6000",
+          "filename": "krea2_z3zz4-k2-5_c1-st6000.safetensors",
+          "sha256": "3fb3676168c34c7770b007a713dbadfc0ea51d494fe39b61e49cb6ea4691b71e",
           "enabled": true,
           "stack_order": 3,
           "strength_model": 0.35,
@@ -72,6 +81,9 @@
         },
         {
           "model_key": "lora_sha256_1aefbe978371897d2faacd42cb781a3950547e44a2a7cf6d9af962a6b515c0a4",
+          "marker": "krea2_si_(wooupp)_000001000",
+          "filename": "krea2_si_(wooupp)_000001000.safetensors",
+          "sha256": "1aefbe978371897d2faacd42cb781a3950547e44a2a7cf6d9af962a6b515c0a4",
           "enabled": true,
           "stack_order": 4,
           "strength_model": 0.74,
@@ -100,8 +112,6 @@
       "original_url": "https://i0.hdslb.com/bfs/new_dyn/5bed0615ced3f92acd709279f689f7751454195719.png",
       "width": 2720,
       "height": 1536,
-      "has_workflow": true,
-      "parse_status": "ok",
       "derivatives": {
         "thumbnail": {
           "path": "media/thumb/img_bd8ae1ea8c82.webp",
@@ -124,6 +134,9 @@
       "lora_usages": [
         {
           "model_key": "lora_sha256_b5774f56af839908374408de3b28b45c88b6b92a1befb94edb12a37e4316ed80",
+          "marker": "krea2_houtei9_style_8000",
+          "filename": "krea2_houtei9_style_8000.safetensors",
+          "sha256": "b5774f56af839908374408de3b28b45c88b6b92a1befb94edb12a37e4316ed80",
           "enabled": true,
           "stack_order": 0,
           "strength_model": 0.63,
@@ -132,6 +145,9 @@
         },
         {
           "model_key": "lora_sha256_84ec722ddab93f6489c5315bca25de5dd1a7b7ec5045a3c4ce2f97f62e54e8e6",
+          "marker": "Krea2_TextFusion_Refusal_Reduction",
+          "filename": "Krea2_TextFusion_Refusal_Reduction.safetensors",
+          "sha256": "84ec722ddab93f6489c5315bca25de5dd1a7b7ec5045a3c4ce2f97f62e54e8e6",
           "enabled": true,
           "stack_order": 1,
           "strength_model": 1.0,
@@ -140,6 +156,9 @@
         },
         {
           "model_key": "lora_sha256_46a31f9c2f8c077b57744230258e07f9f75166b6b697934e4404c66b49132c1a",
+          "marker": "krea2_SushiSpin-Style",
+          "filename": "krea2_SushiSpin-Style.safetensors",
+          "sha256": "46a31f9c2f8c077b57744230258e07f9f75166b6b697934e4404c66b49132c1a",
           "enabled": true,
           "stack_order": 2,
           "strength_model": 0.5,
@@ -148,6 +167,9 @@
         },
         {
           "model_key": "lora_sha256_3fb3676168c34c7770b007a713dbadfc0ea51d494fe39b61e49cb6ea4691b71e",
+          "marker": "krea2_z3zz4-k2-5_c1-st6000",
+          "filename": "krea2_z3zz4-k2-5_c1-st6000.safetensors",
+          "sha256": "3fb3676168c34c7770b007a713dbadfc0ea51d494fe39b61e49cb6ea4691b71e",
           "enabled": true,
           "stack_order": 3,
           "strength_model": 0.35,
@@ -156,6 +178,9 @@
         },
         {
           "model_key": "lora_sha256_1aefbe978371897d2faacd42cb781a3950547e44a2a7cf6d9af962a6b515c0a4",
+          "marker": "krea2_si_(wooupp)_000001000",
+          "filename": "krea2_si_(wooupp)_000001000.safetensors",
+          "sha256": "1aefbe978371897d2faacd42cb781a3950547e44a2a7cf6d9af962a6b515c0a4",
           "enabled": true,
           "stack_order": 4,
           "strength_model": 0.74,
@@ -184,8 +209,6 @@
       "original_url": "https://i0.hdslb.com/bfs/new_dyn/f8b3b4d84150656fe03fce38fdcbec2a1454195719.png",
       "width": 2720,
       "height": 1536,
-      "has_workflow": true,
-      "parse_status": "ok",
       "derivatives": {
         "thumbnail": {
           "path": "media/thumb/img_e134cdeea563.webp",
@@ -208,6 +231,9 @@
       "lora_usages": [
         {
           "model_key": "lora_sha256_b5774f56af839908374408de3b28b45c88b6b92a1befb94edb12a37e4316ed80",
+          "marker": "krea2_houtei9_style_8000",
+          "filename": "krea2_houtei9_style_8000.safetensors",
+          "sha256": "b5774f56af839908374408de3b28b45c88b6b92a1befb94edb12a37e4316ed80",
           "enabled": true,
           "stack_order": 0,
           "strength_model": 0.63,
@@ -216,6 +242,9 @@
         },
         {
           "model_key": "lora_sha256_84ec722ddab93f6489c5315bca25de5dd1a7b7ec5045a3c4ce2f97f62e54e8e6",
+          "marker": "Krea2_TextFusion_Refusal_Reduction",
+          "filename": "Krea2_TextFusion_Refusal_Reduction.safetensors",
+          "sha256": "84ec722ddab93f6489c5315bca25de5dd1a7b7ec5045a3c4ce2f97f62e54e8e6",
           "enabled": true,
           "stack_order": 1,
           "strength_model": 1.0,
@@ -224,6 +253,9 @@
         },
         {
           "model_key": "lora_sha256_46a31f9c2f8c077b57744230258e07f9f75166b6b697934e4404c66b49132c1a",
+          "marker": "krea2_SushiSpin-Style",
+          "filename": "krea2_SushiSpin-Style.safetensors",
+          "sha256": "46a31f9c2f8c077b57744230258e07f9f75166b6b697934e4404c66b49132c1a",
           "enabled": true,
           "stack_order": 2,
           "strength_model": 0.5,
@@ -232,6 +264,9 @@
         },
         {
           "model_key": "lora_sha256_3fb3676168c34c7770b007a713dbadfc0ea51d494fe39b61e49cb6ea4691b71e",
+          "marker": "krea2_z3zz4-k2-5_c1-st6000",
+          "filename": "krea2_z3zz4-k2-5_c1-st6000.safetensors",
+          "sha256": "3fb3676168c34c7770b007a713dbadfc0ea51d494fe39b61e49cb6ea4691b71e",
           "enabled": true,
           "stack_order": 3,
           "strength_model": 0.35,
@@ -240,6 +275,9 @@
         },
         {
           "model_key": "lora_sha256_1aefbe978371897d2faacd42cb781a3950547e44a2a7cf6d9af962a6b515c0a4",
+          "marker": "krea2_si_(wooupp)_000001000",
+          "filename": "krea2_si_(wooupp)_000001000.safetensors",
+          "sha256": "1aefbe978371897d2faacd42cb781a3950547e44a2a7cf6d9af962a6b515c0a4",
           "enabled": true,
           "stack_order": 4,
           "strength_model": 0.74,
@@ -268,8 +306,6 @@
       "original_url": "https://i0.hdslb.com/bfs/new_dyn/18427cba1ddc241056d6e94f3f2972f01454195719.png",
       "width": 2720,
       "height": 1536,
-      "has_workflow": true,
-      "parse_status": "ok",
       "derivatives": {
         "thumbnail": {
           "path": "media/thumb/img_63066ad3d16c.webp",
@@ -292,6 +328,9 @@
       "lora_usages": [
         {
           "model_key": "lora_sha256_b5774f56af839908374408de3b28b45c88b6b92a1befb94edb12a37e4316ed80",
+          "marker": "krea2_houtei9_style_8000",
+          "filename": "krea2_houtei9_style_8000.safetensors",
+          "sha256": "b5774f56af839908374408de3b28b45c88b6b92a1befb94edb12a37e4316ed80",
           "enabled": true,
           "stack_order": 0,
           "strength_model": 0.63,
@@ -300,6 +339,9 @@
         },
         {
           "model_key": "lora_sha256_84ec722ddab93f6489c5315bca25de5dd1a7b7ec5045a3c4ce2f97f62e54e8e6",
+          "marker": "Krea2_TextFusion_Refusal_Reduction",
+          "filename": "Krea2_TextFusion_Refusal_Reduction.safetensors",
+          "sha256": "84ec722ddab93f6489c5315bca25de5dd1a7b7ec5045a3c4ce2f97f62e54e8e6",
           "enabled": true,
           "stack_order": 1,
           "strength_model": 1.0,
@@ -308,6 +350,9 @@
         },
         {
           "model_key": "lora_sha256_46a31f9c2f8c077b57744230258e07f9f75166b6b697934e4404c66b49132c1a",
+          "marker": "krea2_SushiSpin-Style",
+          "filename": "krea2_SushiSpin-Style.safetensors",
+          "sha256": "46a31f9c2f8c077b57744230258e07f9f75166b6b697934e4404c66b49132c1a",
           "enabled": true,
           "stack_order": 2,
           "strength_model": 0.5,
@@ -316,6 +361,9 @@
         },
         {
           "model_key": "lora_sha256_3fb3676168c34c7770b007a713dbadfc0ea51d494fe39b61e49cb6ea4691b71e",
+          "marker": "krea2_z3zz4-k2-5_c1-st6000",
+          "filename": "krea2_z3zz4-k2-5_c1-st6000.safetensors",
+          "sha256": "3fb3676168c34c7770b007a713dbadfc0ea51d494fe39b61e49cb6ea4691b71e",
           "enabled": true,
           "stack_order": 3,
           "strength_model": 0.35,
@@ -324,6 +372,9 @@
         },
         {
           "model_key": "lora_sha256_1aefbe978371897d2faacd42cb781a3950547e44a2a7cf6d9af962a6b515c0a4",
+          "marker": "krea2_si_(wooupp)_000001000",
+          "filename": "krea2_si_(wooupp)_000001000.safetensors",
+          "sha256": "1aefbe978371897d2faacd42cb781a3950547e44a2a7cf6d9af962a6b515c0a4",
           "enabled": true,
           "stack_order": 4,
           "strength_model": 0.74,
@@ -332,6 +383,9 @@
         },
         {
           "model_key": "lora_name_krea2-ave-mujica-uika-krea2-lora-v6",
+          "marker": "krea2_ave mujica_uika_krea2_lora_v6",
+          "filename": null,
+          "sha256": null,
           "enabled": true,
           "stack_order": 5,
           "strength_model": 0.52,
@@ -360,8 +414,6 @@
       "original_url": "https://i0.hdslb.com/bfs/new_dyn/da8a6a0819d1831dcb5b674a387749ac1454195719.png",
       "width": 2720,
       "height": 1536,
-      "has_workflow": true,
-      "parse_status": "ok",
       "derivatives": {
         "thumbnail": {
           "path": "media/thumb/img_bd8750a16aca.webp",
@@ -384,6 +436,9 @@
       "lora_usages": [
         {
           "model_key": "lora_sha256_b5774f56af839908374408de3b28b45c88b6b92a1befb94edb12a37e4316ed80",
+          "marker": "krea2_houtei9_style_8000",
+          "filename": "krea2_houtei9_style_8000.safetensors",
+          "sha256": "b5774f56af839908374408de3b28b45c88b6b92a1befb94edb12a37e4316ed80",
           "enabled": true,
           "stack_order": 0,
           "strength_model": 0.63,
@@ -392,6 +447,9 @@
         },
         {
           "model_key": "lora_sha256_84ec722ddab93f6489c5315bca25de5dd1a7b7ec5045a3c4ce2f97f62e54e8e6",
+          "marker": "Krea2_TextFusion_Refusal_Reduction",
+          "filename": "Krea2_TextFusion_Refusal_Reduction.safetensors",
+          "sha256": "84ec722ddab93f6489c5315bca25de5dd1a7b7ec5045a3c4ce2f97f62e54e8e6",
           "enabled": true,
           "stack_order": 1,
           "strength_model": 1.0,
@@ -400,6 +458,9 @@
         },
         {
           "model_key": "lora_sha256_46a31f9c2f8c077b57744230258e07f9f75166b6b697934e4404c66b49132c1a",
+          "marker": "krea2_SushiSpin-Style",
+          "filename": "krea2_SushiSpin-Style.safetensors",
+          "sha256": "46a31f9c2f8c077b57744230258e07f9f75166b6b697934e4404c66b49132c1a",
           "enabled": true,
           "stack_order": 2,
           "strength_model": 0.5,
@@ -408,6 +469,9 @@
         },
         {
           "model_key": "lora_sha256_3fb3676168c34c7770b007a713dbadfc0ea51d494fe39b61e49cb6ea4691b71e",
+          "marker": "krea2_z3zz4-k2-5_c1-st6000",
+          "filename": "krea2_z3zz4-k2-5_c1-st6000.safetensors",
+          "sha256": "3fb3676168c34c7770b007a713dbadfc0ea51d494fe39b61e49cb6ea4691b71e",
           "enabled": true,
           "stack_order": 3,
           "strength_model": 0.35,
@@ -416,6 +480,9 @@
         },
         {
           "model_key": "lora_sha256_1aefbe978371897d2faacd42cb781a3950547e44a2a7cf6d9af962a6b515c0a4",
+          "marker": "krea2_si_(wooupp)_000001000",
+          "filename": "krea2_si_(wooupp)_000001000.safetensors",
+          "sha256": "1aefbe978371897d2faacd42cb781a3950547e44a2a7cf6d9af962a6b515c0a4",
           "enabled": true,
           "stack_order": 4,
           "strength_model": 0.74,

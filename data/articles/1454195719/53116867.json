@@ -1,13 +1,12 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "2.0.0",
   "article_id": "53116867",
   "author_uid": "1454195719",
   "title": "Qwen Image 2.1 用5060生成的一些测试图",
   "url": "https://www.bilibili.com/read/cv53116867",
   "published_at": "2026-09-21T20:48:43+08:00",
-  "updated_at": "2026-09-21T20:48:43+08:00",
+  "updated_at": "2026-09-21T22:11:05+08:00",
   "cover_image_id": "img_acf0a49ad9ef",
-  "workflow_image_count": 4,
   "image_count": 4,
   "images": [
     {
@@ -16,8 +15,6 @@
       "original_url": "https://i0.hdslb.com/bfs/new_dyn/d24f48680e7608228dd8971894b1ac1f1454195719.png",
       "width": 2720,
       "height": 1536,
-      "has_workflow": true,
-      "parse_status": "ok",
       "derivatives": {
         "thumbnail": {
           "path": "media/thumb/img_acf0a49ad9ef.webp",
@@ -64,8 +61,6 @@
       "original_url": "https://i0.hdslb.com/bfs/new_dyn/3be07ecc2c2e2438c0bc4025c2a16ddb1454195719.png",
       "width": 2048,
       "height": 2048,
-      "has_workflow": true,
-      "parse_status": "ok",
       "derivatives": {
         "thumbnail": {
           "path": "media/thumb/img_c73ad0b1b913.webp",
@@ -112,8 +107,6 @@
       "original_url": "https://i0.hdslb.com/bfs/new_dyn/9952ded125cad50a0b300b0dadc2e1c41454195719.png",
       "width": 2720,
       "height": 1536,
-      "has_workflow": true,
-      "parse_status": "ok",
       "derivatives": {
         "thumbnail": {
           "path": "media/thumb/img_e6936668ace4.webp",
@@ -160,8 +153,6 @@
       "original_url": "https://i0.hdslb.com/bfs/new_dyn/1ec76e50c118bc9e54a685aec32bea721454195719.png",
       "width": 1664,
       "height": 2496,
-      "has_workflow": true,
-      "parse_status": "ok",
       "derivatives": {
         "thumbnail": {
           "path": "media/thumb/img_097cc5dfbcdc.webp",

@@ -1,13 +1,12 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "2.0.0",
   "article_id": "53960279",
   "author_uid": "1454195719",
   "title": "【Krea2】莉莉 | 鸣潮",
   "url": "https://www.bilibili.com/read/cv53960279",
   "published_at": "2026-11-18T00:06:54+08:00",
-  "updated_at": "2026-11-18T00:06:54+08:00",
+  "updated_at": "2026-11-18T00:14:39+08:00",
   "cover_image_id": "img_67811b4e5628",
-  "workflow_image_count": 3,
   "image_count": 3,
   "images": [
     {
@@ -16,8 +15,6 @@
       "original_url": "https://i0.hdslb.com/bfs/new_dyn/627c1b336ad06b0b62b49fbea39188a31454195719.png",
       "width": 1920,
       "height": 1088,
-      "has_workflow": true,
-      "parse_status": "ok",
       "derivatives": {
         "thumbnail": {
           "path": "media/thumb/img_67811b4e5628.webp",
@@ -40,6 +37,9 @@
       "lora_usages": [
         {
           "model_key": "lora_sha256_84ec722ddab93f6489c5315bca25de5dd1a7b7ec5045a3c4ce2f97f62e54e8e6",
+          "marker": "Krea2_TextFusion_Refusal_Reduction",
+          "filename": "Krea2_TextFusion_Refusal_Reduction.safetensors",
+          "sha256": "84ec722ddab93f6489c5315bca25de5dd1a7b7ec5045a3c4ce2f97f62e54e8e6",
           "enabled": true,
           "stack_order": 0,
           "strength_model": 1.0,
@@ -48,6 +48,9 @@
         },
         {
           "model_key": "lora_sha256_af43883de00c074f500704354c696829176990258f51d0e0230a497b50fb361d",
+          "marker": "krea2_lili_v1",
+          "filename": "krea2_lili_v1.safetensors",
+          "sha256": "af43883de00c074f500704354c696829176990258f51d0e0230a497b50fb361d",
           "enabled": true,
           "stack_order": 1,
           "strength_model": 0.62,
@@ -56,6 +59,9 @@
         },
         {
           "model_key": "lora_sha256_3fb3676168c34c7770b007a713dbadfc0ea51d494fe39b61e49cb6ea4691b71e",
+          "marker": "krea2_z3zz4-k2-5_c1-st6000",
+          "filename": "krea2_z3zz4-k2-5_c1-st6000.safetensors",
+          "sha256": "3fb3676168c34c7770b007a713dbadfc0ea51d494fe39b61e49cb6ea4691b71e",
           "enabled": true,
           "stack_order": 2,
           "strength_model": 0.42,
@@ -64,6 +70,9 @@
         },
         {
           "model_key": "lora_sha256_53db93c9d1e05720e8935c6808ddb3b3da8ca256b9a6f15fe7119aff22ccdbd3",
+          "marker": "krea2_Wash1ya0-krea-2-base-epoch-10",
+          "filename": "krea2_Wash1ya0-krea-2-base-epoch-10.safetensors",
+          "sha256": "53db93c9d1e05720e8935c6808ddb3b3da8ca256b9a6f15fe7119aff22ccdbd3",
           "enabled": true,
           "stack_order": 3,
           "strength_model": 0.62,
@@ -72,6 +81,9 @@
         },
         {
           "model_key": "lora_sha256_46a31f9c2f8c077b57744230258e07f9f75166b6b697934e4404c66b49132c1a",
+          "marker": "krea2_SushiSpin-Style",
+          "filename": "krea2_SushiSpin-Style.safetensors",
+          "sha256": "46a31f9c2f8c077b57744230258e07f9f75166b6b697934e4404c66b49132c1a",
           "enabled": true,
           "stack_order": 4,
           "strength_model": 0.47,
@@ -80,6 +92,9 @@
         },
         {
           "model_key": "lora_sha256_2c3119d262a324c114c59ec3fd4e76b28373765d58149c13a84484cf6c149b08",
+          "marker": "krea2_v67NijiOilPainting_v1",
+          "filename": "krea2_v67NijiOilPainting_v1.safetensors",
+          "sha256": "2c3119d262a324c114c59ec3fd4e76b28373765d58149c13a84484cf6c149b08",
           "enabled": true,
           "stack_order": 5,
           "strength_model": 0.63,
@@ -88,6 +103,9 @@
         },
         {
           "model_key": "lora_sha256_1aefbe978371897d2faacd42cb781a3950547e44a2a7cf6d9af962a6b515c0a4",
+          "marker": "krea2_si_(wooupp)_000001000",
+          "filename": "krea2_si_(wooupp)_000001000.safetensors",
+          "sha256": "1aefbe978371897d2faacd42cb781a3950547e44a2a7cf6d9af962a6b515c0a4",
           "enabled": true,
           "stack_order": 6,
           "strength_model": 0.54,
@@ -96,6 +114,9 @@
         },
         {
           "model_key": "lora_sha256_fb2bb2bd9d9abc989e628f4340503fa6d7963663fe133b901bb3e3b17000b350",
+          "marker": "krea2_LP-Light-v1",
+          "filename": "krea2_LP-Light-v1.safetensors",
+          "sha256": "fb2bb2bd9d9abc989e628f4340503fa6d7963663fe133b901bb3e3b17000b350",
           "enabled": true,
           "stack_order": 7,
           "strength_model": 0.4,
@@ -124,8 +145,6 @@
       "original_url": "https://i0.hdslb.com/bfs/new_dyn/f29cabb3ec70c3d869ed5f250000ea5b1454195719.png",
       "width": 2720,
       "height": 1536,
-      "has_workflow": true,
-      "parse_status": "ok",
       "derivatives": {
         "thumbnail": {
           "path": "media/thumb/img_1b07407b5756.webp",
@@ -148,6 +167,9 @@
       "lora_usages": [
         {
           "model_key": "lora_sha256_84ec722ddab93f6489c5315bca25de5dd1a7b7ec5045a3c4ce2f97f62e54e8e6",
+          "marker": "Krea2_TextFusion_Refusal_Reduction",
+          "filename": "Krea2_TextFusion_Refusal_Reduction.safetensors",
+          "sha256": "84ec722ddab93f6489c5315bca25de5dd1a7b7ec5045a3c4ce2f97f62e54e8e6",
           "enabled": true,
           "stack_order": 0,
           "strength_model": 1.0,
@@ -156,6 +178,9 @@
         },
         {
           "model_key": "lora_sha256_af43883de00c074f500704354c696829176990258f51d0e0230a497b50fb361d",
+          "marker": "krea2_lili_v1",
+          "filename": "krea2_lili_v1.safetensors",
+          "sha256": "af43883de00c074f500704354c696829176990258f51d0e0230a497b50fb361d",
           "enabled": true,
           "stack_order": 1,
           "strength_model": 0.62,
@@ -164,6 +189,9 @@
         },
         {
           "model_key": "lora_sha256_3fb3676168c34c7770b007a713dbadfc0ea51d494fe39b61e49cb6ea4691b71e",
+          "marker": "krea2_z3zz4-k2-5_c1-st6000",
+          "filename": "krea2_z3zz4-k2-5_c1-st6000.safetensors",
+          "sha256": "3fb3676168c34c7770b007a713dbadfc0ea51d494fe39b61e49cb6ea4691b71e",
           "enabled": true,
           "stack_order": 2,
           "strength_model": 0.42,
@@ -172,6 +200,9 @@
         },
         {
           "model_key": "lora_sha256_53db93c9d1e05720e8935c6808ddb3b3da8ca256b9a6f15fe7119aff22ccdbd3",
+          "marker": "krea2_Wash1ya0-krea-2-base-epoch-10",
+          "filename": "krea2_Wash1ya0-krea-2-base-epoch-10.safetensors",
+          "sha256": "53db93c9d1e05720e8935c6808ddb3b3da8ca256b9a6f15fe7119aff22ccdbd3",
           "enabled": true,
           "stack_order": 3,
           "strength_model": 0.62,
@@ -180,6 +211,9 @@
         },
         {
           "model_key": "lora_sha256_46a31f9c2f8c077b57744230258e07f9f75166b6b697934e4404c66b49132c1a",
+          "marker": "krea2_SushiSpin-Style",
+          "filename": "krea2_SushiSpin-Style.safetensors",
+          "sha256": "46a31f9c2f8c077b57744230258e07f9f75166b6b697934e4404c66b49132c1a",
           "enabled": true,
           "stack_order": 4,
           "strength_model": 0.47,
@@ -188,6 +222,9 @@
         },
         {
           "model_key": "lora_sha256_2c3119d262a324c114c59ec3fd4e76b28373765d58149c13a84484cf6c149b08",
+          "marker": "krea2_v67NijiOilPainting_v1",
+          "filename": "krea2_v67NijiOilPainting_v1.safetensors",
+          "sha256": "2c3119d262a324c114c59ec3fd4e76b28373765d58149c13a84484cf6c149b08",
           "enabled": true,
           "stack_order": 5,
           "strength_model": 0.63,
@@ -196,6 +233,9 @@
         },
         {
           "model_key": "lora_sha256_1aefbe978371897d2faacd42cb781a3950547e44a2a7cf6d9af962a6b515c0a4",
+          "marker": "krea2_si_(wooupp)_000001000",
+          "filename": "krea2_si_(wooupp)_000001000.safetensors",
+          "sha256": "1aefbe978371897d2faacd42cb781a3950547e44a2a7cf6d9af962a6b515c0a4",
           "enabled": true,
           "stack_order": 6,
           "strength_model": 0.54,
@@ -204,6 +244,9 @@
         },
         {
           "model_key": "lora_sha256_fb2bb2bd9d9abc989e628f4340503fa6d7963663fe133b901bb3e3b17000b350",
+          "marker": "krea2_LP-Light-v1",
+          "filename": "krea2_LP-Light-v1.safetensors",
+          "sha256": "fb2bb2bd9d9abc989e628f4340503fa6d7963663fe133b901bb3e3b17000b350",
           "enabled": true,
           "stack_order": 7,
           "strength_model": 0.4,
@@ -232,8 +275,6 @@
       "original_url": "https://i0.hdslb.com/bfs/new_dyn/7fc6e7a6ef801b8f1000c7effcc8a1771454195719.png",
       "width": 2720,
       "height": 1536,
-      "has_workflow": true,
-      "parse_status": "ok",
       "derivatives": {
         "thumbnail": {
           "path": "media/thumb/img_0aa22553a00f.webp",
@@ -256,6 +297,9 @@
       "lora_usages": [
         {
           "model_key": "lora_sha256_84ec722ddab93f6489c5315bca25de5dd1a7b7ec5045a3c4ce2f97f62e54e8e6",
+          "marker": "Krea2_TextFusion_Refusal_Reduction",
+          "filename": "Krea2_TextFusion_Refusal_Reduction.safetensors",
+          "sha256": "84ec722ddab93f6489c5315bca25de5dd1a7b7ec5045a3c4ce2f97f62e54e8e6",
           "enabled": true,
           "stack_order": 0,
           "strength_model": 1.0,
@@ -264,6 +308,9 @@
         },
         {
           "model_key": "lora_sha256_af43883de00c074f500704354c696829176990258f51d0e0230a497b50fb361d",
+          "marker": "krea2_lili_v1",
+          "filename": "krea2_lili_v1.safetensors",
+          "sha256": "af43883de00c074f500704354c696829176990258f51d0e0230a497b50fb361d",
           "enabled": true,
           "stack_order": 1,
           "strength_model": 0.62,
@@ -272,6 +319,9 @@
         },
         {
           "model_key": "lora_sha256_3fb3676168c34c7770b007a713dbadfc0ea51d494fe39b61e49cb6ea4691b71e",
+          "marker": "krea2_z3zz4-k2-5_c1-st6000",
+          "filename": "krea2_z3zz4-k2-5_c1-st6000.safetensors",
+          "sha256": "3fb3676168c34c7770b007a713dbadfc0ea51d494fe39b61e49cb6ea4691b71e",
           "enabled": true,
           "stack_order": 2,
           "strength_model": 0.42,
@@ -280,6 +330,9 @@
         },
         {
           "model_key": "lora_sha256_53db93c9d1e05720e8935c6808ddb3b3da8ca256b9a6f15fe7119aff22ccdbd3",
+          "marker": "krea2_Wash1ya0-krea-2-base-epoch-10",
+          "filename": "krea2_Wash1ya0-krea-2-base-epoch-10.safetensors",
+          "sha256": "53db93c9d1e05720e8935c6808ddb3b3da8ca256b9a6f15fe7119aff22ccdbd3",
           "enabled": true,
           "stack_order": 3,
           "strength_model": 0.62,
@@ -288,6 +341,9 @@
         },
         {
           "model_key": "lora_sha256_46a31f9c2f8c077b57744230258e07f9f75166b6b697934e4404c66b49132c1a",
+          "marker": "krea2_SushiSpin-Style",
+          "filename": "krea2_SushiSpin-Style.safetensors",
+          "sha256": "46a31f9c2f8c077b57744230258e07f9f75166b6b697934e4404c66b49132c1a",
           "enabled": true,
           "stack_order": 4,
           "strength_model": 0.47,
@@ -296,6 +352,9 @@
         },
         {
           "model_key": "lora_sha256_2c3119d262a324c114c59ec3fd4e76b28373765d58149c13a84484cf6c149b08",
+          "marker": "krea2_v67NijiOilPainting_v1",
+          "filename": "krea2_v67NijiOilPainting_v1.safetensors",
+          "sha256": "2c3119d262a324c114c59ec3fd4e76b28373765d58149c13a84484cf6c149b08",
           "enabled": true,
           "stack_order": 5,
           "strength_model": 0.63,
@@ -304,6 +363,9 @@
         },
         {
           "model_key": "lora_sha256_1aefbe978371897d2faacd42cb781a3950547e44a2a7cf6d9af962a6b515c0a4",
+          "marker": "krea2_si_(wooupp)_000001000",
+          "filename": "krea2_si_(wooupp)_000001000.safetensors",
+          "sha256": "1aefbe978371897d2faacd42cb781a3950547e44a2a7cf6d9af962a6b515c0a4",
           "enabled": true,
           "stack_order": 6,
           "strength_model": 0.54,
@@ -312,6 +374,9 @@
         },
         {
           "model_key": "lora_sha256_fb2bb2bd9d9abc989e628f4340503fa6d7963663fe133b901bb3e3b17000b350",
+          "marker": "krea2_LP-Light-v1",
+          "filename": "krea2_LP-Light-v1.safetensors",
+          "sha256": "fb2bb2bd9d9abc989e628f4340503fa6d7963663fe133b901bb3e3b17000b350",
           "enabled": true,
           "stack_order": 7,
           "strength_model": 0.4,
