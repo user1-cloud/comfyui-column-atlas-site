@@ -522,9 +522,6 @@
   },
   "models": {
     "add-brightness-xl": {
-      "civitai": null,
-      "civitai_checked_at": null,
-      "civitai_status": "not_checked",
       "local_filename": "add_brightness_XL.safetensors",
       "local_status": "present",
       "marker": "add_brightness_XL",
@@ -532,9 +529,6 @@
       "sha256": "b6186f0dad9c393a5f0a29b8424255ebd0b33e51e260e107df2206d3f0a6d2ba"
     },
     "add-contrast-xl": {
-      "civitai": null,
-      "civitai_checked_at": null,
-      "civitai_status": "not_checked",
       "local_filename": "add_contrast_XL.safetensors",
       "local_status": "present",
       "marker": "add_contrast_XL",
@@ -542,9 +536,6 @@
       "sha256": "6cdc01750bae7c05d593c068d215d8e35eaf000f163a9e00c6fa77d2bb8eb596"
     },
     "add-saturation-xl": {
-      "civitai": null,
-      "civitai_checked_at": null,
-      "civitai_status": "not_checked",
       "local_filename": "add_saturation_XL.safetensors",
       "local_status": "present",
       "marker": "add_saturation_XL",
@@ -552,9 +543,6 @@
       "sha256": "ddc1017313df2b92a11680bf816846d6197815f75c6afd977cbbc3b06319f035"
     },
     "anima-@si-wooupp-000060": {
-      "civitai": null,
-      "civitai_checked_at": null,
-      "civitai_status": "not_checked",
       "local_filename": "anima_@si_wooupp-000060.safetensors",
       "local_status": "present",
       "marker": "anima_@si_wooupp-000060",
@@ -562,9 +550,6 @@
       "sha256": "2dedb1ae9e6704ef36413e394d0fd7bb254ad8f1afce05afb4779b189c19bbe8"
     },
     "anima-arknights-endfield-si-anima-v2": {
-      "civitai": null,
-      "civitai_checked_at": null,
-      "civitai_status": "not_checked",
       "local_filename": "anima_arknights endfield_si_anima_v2.safetensors",
       "local_status": "present",
       "marker": "anima_arknights endfield_si_anima_v2",
@@ -572,9 +557,6 @@
       "sha256": "44e8aff1cfd7f49ad2fdeb7f97c380665f6e9fe87311916ba9dc4e79a8f44552"
     },
     "anima-suoming-anima-v2": {
-      "civitai": null,
-      "civitai_checked_at": null,
-      "civitai_status": "not_checked",
       "local_filename": "anima_suoming_anima_v2.safetensors",
       "local_status": "present",
       "marker": "anima_suoming_anima_v2",
@@ -582,9 +564,6 @@
       "sha256": "3c8f6ad6eeae73403eada4c28ab079a3fc75023633c6e8013f2108e816ffa320"
     },
     "deepseek-whale-girl-outfits-krea2-character-r32-clean": {
-      "civitai": null,
-      "civitai_checked_at": null,
-      "civitai_status": "not_checked",
       "local_filename": "deepseek_whale_girl_outfits_krea2_character_r32_clean.safetensors",
       "local_status": "present",
       "marker": "deepseek_whale_girl_outfits_krea2_character_r32_clean",
@@ -592,9 +571,6 @@
       "sha256": "826b1b260f41784fb16340f5f3eb548479073561200844eec2ac9c0012c7bbef"
     },
     "krea2-addmicrodetails-krea2-v1": {
-      "civitai": null,
-      "civitai_checked_at": null,
-      "civitai_status": "not_checked",
       "local_filename": "krea2_AddMicroDetails_Krea2_v1.safetensors",
       "local_status": "present",
       "marker": "krea2_AddMicroDetails_Krea2_v1",
@@ -602,9 +578,6 @@
       "sha256": "db152aa1132cdfb60753b3b9c54c43a8024b09d651f5bae20146f2febc918b88"
     },
     "krea2-ave-mujica-uika-krea2-lora-v6": {
-      "civitai": null,
-      "civitai_checked_at": null,
-      "civitai_status": "not_checked",
       "local_filename": null,
       "local_status": "missing",
       "marker": "krea2_ave mujica_uika_krea2_lora_v6",
@@ -612,9 +585,6 @@
       "sha256": null
     },
     "krea2-houtei9-style-8000": {
-      "civitai": null,
-      "civitai_checked_at": null,
-      "civitai_status": "not_checked",
       "local_filename": "krea2_houtei9_style_8000.safetensors",
       "local_status": "present",
       "marker": "krea2_houtei9_style_8000",
@@ -622,9 +592,6 @@
       "sha256": "b5774f56af839908374408de3b28b45c88b6b92a1befb94edb12a37e4316ed80"
     },
     "krea2-koukouya-sytle-c1-st3000": {
-      "civitai": null,
-      "civitai_checked_at": null,
-      "civitai_status": "not_checked",
       "local_filename": "krea2_koukouya_sytle_c1-st3000.safetensors",
       "local_status": "present",
       "marker": "krea2_koukouya_sytle_c1-st3000",
@@ -632,9 +599,6 @@
       "sha256": "8cf2068c654ffc8f1e0478d251faa8c6b9f7fa1ad192f00063524202e61ba343"
     },
     "krea2-krea2-naiwa-v2-000002250": {
-      "civitai": null,
-      "civitai_checked_at": null,
-      "civitai_status": "not_checked",
       "local_filename": "krea2_Krea2_NAIWA_V2_000002250.safetensors",
       "local_status": "present",
       "marker": "krea2_Krea2_NAIWA_V2_000002250",
@@ -642,9 +606,6 @@
       "sha256": "7baba38fb0daa8d71c3d269655ceb3f5f8e3f795fa3fb264d1218790f12a246e"
     },
     "krea2-lili-v1": {
-      "civitai": null,
-      "civitai_checked_at": null,
-      "civitai_status": "not_checked",
       "local_filename": "krea2_lili_v1.safetensors",
       "local_status": "present",
       "marker": "krea2_lili_v1",
@@ -652,9 +613,6 @@
       "sha256": "af43883de00c074f500704354c696829176990258f51d0e0230a497b50fb361d"
     },
     "krea2-lp-light-v1": {
-      "civitai": null,
-      "civitai_checked_at": null,
-      "civitai_status": "not_checked",
       "local_filename": "krea2_LP-Light-v1.safetensors",
       "local_status": "present",
       "marker": "krea2_LP-Light-v1",
@@ -662,9 +620,6 @@
       "sha256": "fb2bb2bd9d9abc989e628f4340503fa6d7963663fe133b901bb3e3b17000b350"
     },
     "krea2-si-(wooupp)-000001000": {
-      "civitai": null,
-      "civitai_checked_at": null,
-      "civitai_status": "not_checked",
       "local_filename": "krea2_si_(wooupp)_000001000.safetensors",
       "local_status": "present",
       "marker": "krea2_si_(wooupp)_000001000",
@@ -672,9 +627,6 @@
       "sha256": "1aefbe978371897d2faacd42cb781a3950547e44a2a7cf6d9af962a6b515c0a4"
     },
     "krea2-sushispin-style": {
-      "civitai": null,
-      "civitai_checked_at": null,
-      "civitai_status": "not_checked",
       "local_filename": "krea2_SushiSpin-Style.safetensors",
       "local_status": "present",
       "marker": "krea2_SushiSpin-Style",
@@ -682,9 +634,6 @@
       "sha256": "46a31f9c2f8c077b57744230258e07f9f75166b6b697934e4404c66b49132c1a"
     },
     "krea2-textfusion-refusal-reduction": {
-      "civitai": null,
-      "civitai_checked_at": null,
-      "civitai_status": "not_checked",
       "local_filename": "Krea2_TextFusion_Refusal_Reduction.safetensors",
       "local_status": "present",
       "marker": "Krea2_TextFusion_Refusal_Reduction",
@@ -692,9 +641,6 @@
       "sha256": "84ec722ddab93f6489c5315bca25de5dd1a7b7ec5045a3c4ce2f97f62e54e8e6"
     },
     "krea2-v67nijioilpainting-v1": {
-      "civitai": null,
-      "civitai_checked_at": null,
-      "civitai_status": "not_checked",
       "local_filename": "krea2_v67NijiOilPainting_v1.safetensors",
       "local_status": "present",
       "marker": "krea2_v67NijiOilPainting_v1",
@@ -702,9 +648,6 @@
       "sha256": "2c3119d262a324c114c59ec3fd4e76b28373765d58149c13a84484cf6c149b08"
     },
     "krea2-wash1ya0-krea-2-base-epoch-10": {
-      "civitai": null,
-      "civitai_checked_at": null,
-      "civitai_status": "not_checked",
       "local_filename": "krea2_Wash1ya0-krea-2-base-epoch-10.safetensors",
       "local_status": "present",
       "marker": "krea2_Wash1ya0-krea-2-base-epoch-10",
@@ -712,9 +655,6 @@
       "sha256": "53db93c9d1e05720e8935c6808ddb3b3da8ca256b9a6f15fe7119aff22ccdbd3"
     },
     "krea2-z3zz4-k2-5-c1-st6000": {
-      "civitai": null,
-      "civitai_checked_at": null,
-      "civitai_status": "not_checked",
       "local_filename": "krea2_z3zz4-k2-5_c1-st6000.safetensors",
       "local_status": "present",
       "marker": "krea2_z3zz4-k2-5_c1-st6000",
@@ -722,9 +662,6 @@
       "sha256": "3fb3676168c34c7770b007a713dbadfc0ea51d494fe39b61e49cb6ea4691b71e"
     },
     "niji-sweet-spot-krea2-v2a": {
-      "civitai": null,
-      "civitai_checked_at": null,
-      "civitai_status": "not_checked",
       "local_filename": "Niji_Sweet_Spot_Krea2_v2A.safetensors",
       "local_status": "present",
       "marker": "Niji_Sweet_Spot_Krea2_v2A",
@@ -732,9 +669,6 @@
       "sha256": "1aa1e5a2bd6222759ab59b77318a4e2a93b78ab12d795c82e4d237a2037c2c32"
     },
     "robertlu1021-endministrator-(arknights)-v2.0-epoch-10": {
-      "civitai": null,
-      "civitai_checked_at": null,
-      "civitai_status": "not_checked",
       "local_filename": "Robertlu1021_endministrator_(arknights)_v2.0_epoch_10.safetensors",
       "local_status": "present",
       "marker": "Robertlu1021_endministrator_(arknights)_v2.0_epoch_10",
@@ -742,9 +676,6 @@
       "sha256": "51e0ca81da158334a9c7148a1e6d38dbc70e0f3678c657a2534e764eb6a4c460"
     },
     "robertlu1021-perlica-(arknights)-v2.0-epoch-10": {
-      "civitai": null,
-      "civitai_checked_at": null,
-      "civitai_status": "not_checked",
       "local_filename": "Robertlu1021_perlica_(arknights)_v2.0_epoch_10.safetensors",
       "local_status": "present",
       "marker": "Robertlu1021_perlica_(arknights)_v2.0_epoch_10",
@@ -752,9 +683,6 @@
       "sha256": "0e4a194eb6f7e3e6b75fe62bffeec0d3d9ae9917862712f9b0e1e8957f8920c9"
     },
     "robertlu1021-si-arknights-for-illustrious-v0-1-epoch-10": {
-      "civitai": null,
-      "civitai_checked_at": null,
-      "civitai_status": "not_checked",
       "local_filename": "Robertlu1021_Si_arknights_for_illustrious_v0_1_epoch_10.safetensors",
       "local_status": "present",
       "marker": "Robertlu1021_Si_arknights_for_illustrious_v0_1_epoch_10",
@@ -762,9 +690,6 @@
       "sha256": "e3d8e6c439cbc80e709f0818ab1b1b87954c78e261f5da941e6cef039ac01a07"
     },
     "typhoeus-illustrious-v1": {
-      "civitai": null,
-      "civitai_checked_at": null,
-      "civitai_status": "not_checked",
       "local_filename": "typhoeus_illustrious_v1.safetensors",
       "local_status": "present",
       "marker": "typhoeus_illustrious_v1",

@@ -18,9 +18,6 @@ models:
   # Leave empty in CI; set in the ignored atlas.local.yaml for local runs.
   comfyui_root: null
   lora_dirs: []
-  civitai_base_url: ""
-  civitai_token_env: "CIVITAI_TOKEN"
-  civitai_negative_ttl_days: 7
   name_overrides: {}
 
 media:
@@ -33,4 +30,3 @@ privacy:
 
 update:
   strict_mode: false
-  civitai_query_enabled: false
