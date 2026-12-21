@@ -1,0 +1,83 @@
+{
+  "schema_version": "2.0.0",
+  "article_id": "1267880040966651957",
+  "author_uid": "1454195719",
+  "title": "【Moss】本子生成测试",
+  "url": "https://www.bilibili.com/opus/1267880040966651957",
+  "opus_id": "1267880040966651957",
+  "published_at": "2026-11-07T16:22:06+08:00",
+  "updated_at": "2026-11-07T16:22:06+08:00",
+  "cover_image_id": "img_69adb3d9966e",
+  "image_count": 1,
+  "images": [
+    {
+      "image_id": "img_69adb3d9966e",
+      "ordinal": 0,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/ba508afc532d4916d95fe970f533cdf71454195719.png",
+      "width": 1248,
+      "height": 1680,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_69adb3d9966e.webp",
+          "width": 360,
+          "height": 485
+        },
+        "preview": {
+          "path": "media/preview/img_69adb3d9966e.webp",
+          "width": 1248,
+          "height": 1680
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "A full page of comic panels, all set inside Si's room. The entire page is told from a first-person POV, as if the reader is standing inside the room and looking at Si.\n\nComic layout: Panel 1 top-left; large Panel 2 occupies the central area; small Panel 3 sits on the right, directly under Panel 2; full-width Panel 4 runs along the very bottom edge of the page, below Panel 3. Panels do not overlap, separated by clean white gutters, solid thin black panel borders.\n\nSoft warm indoor ambient lighting, consistent room background across all panels: simple wooden desk, warm desk lamp, scattered documents and files on desk, quiet dorm room atmosphere. Si remains seated on the same chair at the same desk for every panel. She never stands up, never leaves her seat, and never turns her entire body away from the desk. She only turns her head and a small part of her upper torso toward the POV.\n\nSi has pale mint-green hair with dark green and teal streaks that gradients into darker teal at the tips, styled in two low side buns with two very long loose tails reaching her calves, long side locks framing her face, and blunt bangs with a dark green center streak. She has blue irises with orange-red lower rims, dark blue ring-shaped pupils containing white four-pointed star highlights, teal upper eyelashes, and red eyeliner at the outer corners. Her body features pointed elf-like ears, two branched dark grey and black horns with glowing yellow inner sections on her head, pale grey-blue cloud-like markings on her lower arms, and a long thick reptilian tail covered in black and dark teal scales with gold vein-like markings near the tip. She wears a gold geometric hairpin across her bangs, black hair ribbons with white markings around her buns, and gold L-shaped clips at the back of her head. Around her neck, she wears a high black collar with a white upturned rim, gold clasps, a front cutout, and a gold ornament with a green tassel hanging down her bare back. Her main garment is a sleeveless, backless white mini dress that gradients into pale green and grey pleated layers at the hem, featuring a keyhole chest cutout, four silver square buttons, and two blue vertical straps with gold cross-shaped pendants on the front, while a blue bow and a dark grey mechanical ornament sit above her tail at the lower back. Beneath the skirt, blue underwear and a grey-blue strap with a silver ring on her right thigh are visible. On her arms, she wears detached, floor-length wide sleeves with black uppers, gold cross ornaments, dark grey horn-like shoulder protrusions, and yellow braided cords; the long panels have white inner linings with grey geometric patterns, dark teal outer surfaces with white mountain motifs and gold-trimmed borders with yellow and black cord details, a long yellow-and-white gradient streamer with a green square jade-like ornament on the left sleeve, and a gold rod-like piece on the right sleeve. Her hands are covered by dark grey-blue gloves with a yellow beaded bracelet and a blue tassel on the left wrist, and her legs are clad in knee-high light-to-dark blue gradient socks with white triangle patterns, paired with black ankle boots featuring gold cross-shaped front buckles and gold ankle cuffs, alongside a black and gold mechanical device with glowing green strips attached to the tip of her tail.\n\nConsistent character design of Si across every panel, shy, nervous subtle body language, faint blush.\n\nPanel 1, top left, medium shot:\nFirst-person POV near the doorway. A hand visible at the edge of frame, resting lightly on the door frame. Inside the room, Si sits on a chair at a desk with her back to the POV. Desk lamp is turned on, papers spread all over the desk. Her branched horns twitch slightly when she hears someone approaching, her shoulders tense a little.\n\nPanel 2, center, larger panel, upper body shot:\nFirst-person POV, Si remains seated on the chair and turns her head back toward the POV. She looks surprised at first, her branched horns lift slightly, cheeks faintly flushed, her gaze flickers briefly away before returning to the POV. Speech bubble next to her:「你怎么过来了？」\n\nPanel 3, right side, below panel 2, small panel, close-up shot of Si's face:\nHer cheeks are pink, her eyes dart aside for a split second before coming back to look forward. Small speech bubble:「是有什么事吗？」\n\nPanel 4, bottom edge of page, wide horizontal full-width panel, medium shot:\nPOV has moved closer. Si is still sitting on the same chair at the desk. She sits up slightly while remaining seated, adjusts her weight gently on the chair, one hand fidgets quietly at the hem of her dress, her other hand rests near her lap or on the edge of the desk, she does not hold eye contact steadily. Speech bubble:「如果累了，可以在这里坐一会。」\n\nStyle: clean digital comic art, Arknights illustration style, soft cel shading, clean line art, readable layout, text speech bubbles integrated naturally, single comic page, no extra characters, coherent lighting, consistent background and character proportions for all panels\n",
+          "source_node_id": "31"
+        },
+        {
+          "role": "negative",
+          "text": "worst quality, bad anatomy, watermark, jpeg artifact，low quality, normal quality, bad composition, jpeg artifact, blurry, out of focus, grainy, noisy, oversaturated, low contrast, cropped, cross-eyed, deformed, inaccurate limb, extra digit, fewer digits, mutated hands, malformed limbs, bad hands, missing fingers, extra fingers, fused fingers, unnatural pose, wrong anatomy",
+          "source_node_id": "38"
+        }
+      ],
+      "lora_usages": [
+        {
+          "model_key": "lora_sha256_c78f0a2e5d09473e4a46d0cbf0e6d2f6a5e35aa9e890a4495e6134b3b093bbd0",
+          "marker": "moss_muqiu(凩秋)_moss",
+          "filename": "moss_muqiu(凩秋)_moss.safetensors",
+          "sha256": "c78f0a2e5d09473e4a46d0cbf0e6d2f6a5e35aa9e890a4495e6134b3b093bbd0",
+          "enabled": true,
+          "stack_order": 0,
+          "strength_model": 1.0,
+          "strength_clip": 1.0,
+          "source_node_id": "44"
+        },
+        {
+          "model_key": "lora_sha256_6044c41b6a65b9c38bdac45edd3f63f966312b2ef1c71bd66a589b7bdc460997",
+          "marker": "moss_arknights endfield_si_mossbase_r32_muon_e20_20261027_e19",
+          "filename": "moss_arknights endfield_si_mossbase_r32_muon_e20_20261027_e19.safetensors",
+          "sha256": "6044c41b6a65b9c38bdac45edd3f63f966312b2ef1c71bd66a589b7bdc460997",
+          "enabled": true,
+          "stack_order": 1,
+          "strength_model": 1.0,
+          "strength_clip": 1.0,
+          "source_node_id": "44"
+        }
+      ],
+      "base_models": [
+        {
+          "kind": "unet",
+          "name": "moss_image_sft_int8_convrot.safetensors"
+        },
+        {
+          "kind": "text_encoder",
+          "name": "qwen3.5_9b_int8_convrot.safetensors"
+        },
+        {
+          "kind": "vae",
+          "name": "flux2-vae_small.safetensors"
+        }
+      ]
+    }
+  ]
+}

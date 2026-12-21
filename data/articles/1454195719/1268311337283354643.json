@@ -1,0 +1,36 @@
+{
+  "schema_version": "2.0.0",
+  "article_id": "1268311337283354643",
+  "author_uid": "1454195719",
+  "title": "Krea 2",
+  "url": "https://www.bilibili.com/opus/1268311337283354643",
+  "opus_id": "1268311337283354643",
+  "published_at": "2026-11-08T20:15:45+08:00",
+  "updated_at": "2026-11-08T20:15:45+08:00",
+  "cover_image_id": "img_a55c88dae455",
+  "image_count": 1,
+  "images": [
+    {
+      "image_id": "img_a55c88dae455",
+      "ordinal": 0,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/cb31a5a803c1735947e3d2257f4759231454195719.png",
+      "width": 1536,
+      "height": 2720,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_a55c88dae455.webp",
+          "width": 360,
+          "height": 638
+        },
+        "preview": {
+          "path": "media/preview/img_a55c88dae455.webp",
+          "width": 1440,
+          "height": 2550
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    }
+  ]
+}

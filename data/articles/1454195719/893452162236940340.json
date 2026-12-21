@@ -1,0 +1,36 @@
+{
+  "schema_version": "2.0.0",
+  "article_id": "893452162236940340",
+  "author_uid": "1454195719",
+  "title": "LoginAnonymous的动态",
+  "url": "https://www.bilibili.com/opus/893452162236940340",
+  "opus_id": "893452162236940340",
+  "published_at": "2024-02-02T16:10:42+08:00",
+  "updated_at": "2024-02-02T16:10:42+08:00",
+  "cover_image_id": "img_ee81650430dc",
+  "image_count": 1,
+  "images": [
+    {
+      "image_id": "img_ee81650430dc",
+      "ordinal": 0,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/0873106584090849ce2888d62d021bfc1454195719.png",
+      "width": 2337,
+      "height": 1080,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_ee81650430dc.webp",
+          "width": 360,
+          "height": 166
+        },
+        "preview": {
+          "path": "media/preview/img_ee81650430dc.webp",
+          "width": 1440,
+          "height": 665
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    }
+  ]
+}

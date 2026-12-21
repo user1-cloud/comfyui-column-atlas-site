@@ -1,0 +1,36 @@
+{
+  "schema_version": "2.0.0",
+  "article_id": "1267223082728161284",
+  "author_uid": "1454195719",
+  "title": "随便更张图",
+  "url": "https://www.bilibili.com/opus/1267223082728161284",
+  "opus_id": "1267223082728161284",
+  "published_at": "2026-11-05T21:52:46+08:00",
+  "updated_at": "2026-11-05T21:52:46+08:00",
+  "cover_image_id": "img_6904b34dc5a9",
+  "image_count": 1,
+  "images": [
+    {
+      "image_id": "img_6904b34dc5a9",
+      "ordinal": 0,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/2aa6c393dfd1319e26a58f55c5ddb7ec1454195719.png",
+      "width": 1024,
+      "height": 1024,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_6904b34dc5a9.webp",
+          "width": 360,
+          "height": 360
+        },
+        "preview": {
+          "path": "media/preview/img_6904b34dc5a9.webp",
+          "width": 1024,
+          "height": 1024
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    }
+  ]
+}

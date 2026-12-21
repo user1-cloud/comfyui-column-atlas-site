@@ -1,0 +1,111 @@
+{
+  "schema_version": "2.0.0",
+  "article_id": "1272767911320092672",
+  "author_uid": "1454195719",
+  "title": "更一张莉莉",
+  "url": "https://www.bilibili.com/opus/1272767911320092672",
+  "opus_id": "1272767911320092672",
+  "published_at": "2026-11-20T20:29:32+08:00",
+  "updated_at": "2026-11-20T20:29:32+08:00",
+  "cover_image_id": "img_dd6180a172b1",
+  "image_count": 1,
+  "images": [
+    {
+      "image_id": "img_dd6180a172b1",
+      "ordinal": 0,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/219706c66069d162c2947ebc7ee19e6b1454195719.png",
+      "width": 2368,
+      "height": 1760,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_dd6180a172b1.webp",
+          "width": 360,
+          "height": 268
+        },
+        "preview": {
+          "path": "media/preview/img_dd6180a172b1.webp",
+          "width": 1440,
+          "height": 1070
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "vrchat cinematic illustration.\n\nextremely low-angle shot,\n\nA close-up, 3/4 view portrait focusing on the face of Lili, who is wearing a black lace hood and a white floral headpiece, looking up against a background of Klein blue sky.\n\ncool tone. cold wind. backlight.\n\nultra-wide-angle lens, High contrast, depth of field, dramatic lighting, high visual impact, hard-line art style, clean lineart, dreamy light and shadow in thick painting style. \n",
+          "source_node_id": "56"
+        }
+      ],
+      "lora_usages": [
+        {
+          "model_key": "lora_sha256_f820092bf616e517b748dff1ae127478badba672b0a416b9bed501553881848d",
+          "marker": "krea2_Voqid",
+          "filename": "krea2_Voqid.safetensors",
+          "sha256": "f820092bf616e517b748dff1ae127478badba672b0a416b9bed501553881848d",
+          "enabled": true,
+          "stack_order": 0,
+          "strength_model": 0.26,
+          "strength_clip": 0.31,
+          "source_node_id": "189"
+        },
+        {
+          "model_key": "lora_sha256_84ec722ddab93f6489c5315bca25de5dd1a7b7ec5045a3c4ce2f97f62e54e8e6",
+          "marker": "Krea2_TextFusion_Refusal_Reduction",
+          "filename": "Krea2_TextFusion_Refusal_Reduction.safetensors",
+          "sha256": "84ec722ddab93f6489c5315bca25de5dd1a7b7ec5045a3c4ce2f97f62e54e8e6",
+          "enabled": true,
+          "stack_order": 1,
+          "strength_model": 1.0,
+          "strength_clip": 1.0,
+          "source_node_id": "189"
+        },
+        {
+          "model_key": "lora_sha256_7c3133d17fd3b2858ecd71cc351d14d4e908e2e147a86a5c6dd9bf10895f79c5",
+          "marker": "krea2_vrchat_v2.5",
+          "filename": "krea2_vrchat_v2.5.safetensors",
+          "sha256": "7c3133d17fd3b2858ecd71cc351d14d4e908e2e147a86a5c6dd9bf10895f79c5",
+          "enabled": true,
+          "stack_order": 2,
+          "strength_model": 0.95,
+          "strength_clip": 0.57,
+          "source_node_id": "190"
+        },
+        {
+          "model_key": "lora_sha256_af43883de00c074f500704354c696829176990258f51d0e0230a497b50fb361d",
+          "marker": "krea2_lili_v1",
+          "filename": "krea2_lili_v1.safetensors",
+          "sha256": "af43883de00c074f500704354c696829176990258f51d0e0230a497b50fb361d",
+          "enabled": true,
+          "stack_order": 3,
+          "strength_model": 0.54,
+          "strength_clip": 0.46,
+          "source_node_id": "190"
+        },
+        {
+          "model_key": "lora_sha256_0ab6bc02feecb918fc3554ff86aaa7b88ac01b060322ac283f96ae4c8bfaf2e0",
+          "marker": "krea2_Yoneyama_Mai_Krea2",
+          "filename": "krea2_Yoneyama_Mai_Krea2.safetensors",
+          "sha256": "0ab6bc02feecb918fc3554ff86aaa7b88ac01b060322ac283f96ae4c8bfaf2e0",
+          "enabled": true,
+          "stack_order": 4,
+          "strength_model": 0.2,
+          "strength_clip": 0.15,
+          "source_node_id": "190"
+        }
+      ],
+      "base_models": [
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "krea2_turbo_int8_convrot.safetensors"
+        },
+        {
+          "kind": "text_encoder",
+          "name": "qwen3vl_4b_bf16.safetensors"
+        }
+      ]
+    }
+  ]
+}

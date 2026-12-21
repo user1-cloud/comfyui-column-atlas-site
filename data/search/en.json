@@ -3,6 +3,27 @@
   "locale": "en",
   "documents": [
     {
+      "id": "1454195719:1283233659998961688",
+      "type": "article",
+      "title": "【Krea 2】侦探",
+      "author": "LoginAnonymous",
+      "text": "【Krea 2】侦探 LoginAnonymous Krea2_TextFusion_Refusal_Reduction krea2_wuning_Krea3000（雾宁 侦探） krea2_z3zz4-k2-5_c1-st6000 krea2_Wash1ya0-krea-2-base-epoch-10 krea2_SushiSpin-Style krea2_v67NijiOilPainting_v1 krea2_si_(wooupp)_000001000 krea2_LP-Light-v1 qwen_image_vae.safetensors krea2_turbo_int8_convrot.safetensors qwen3vl_4b_bf16.safetensors An illustration in a clearly hand-drawn style, with linework that feels slightly messy and organic rather than perfectly clean or mechanical. The contours break in places, and the strokes are a little loose and uneven, with occasional overlaps, small wobbles, and minor sketch-like deviations, while the forms remain readable and intentional. Strong directional linework and dense cross-hatching buil An illustration in a clearly hand-drawn style, with linework that feels slightly messy and organic rather than perfectly clean or mechanical. The contours break in places, and the strokes are a little loose and uneven, with occasional overlaps, small wobbles, and minor sketch-like deviations, while the forms remain readable and intentional. Strong directional linework and dense cross-hatching buil An illustration in a clearly hand-drawn style, with linework that feels slightly messy and organic rather than perfectly clean or mechanical. The contours break in places, and the strokes are a little loose and uneven, with occasional overlaps, small wobbles, and minor sketch-like deviations, while the forms remain readable and intentional. Strong directional linework and dense cross-hatching bu",
+      "models": [
+        "Krea2_TextFusion_Refusal_Reduction",
+        "krea2_wuning_Krea3000（雾宁 侦探）",
+        "krea2_z3zz4-k2-5_c1-st6000",
+        "krea2_Wash1ya0-krea-2-base-epoch-10",
+        "krea2_SushiSpin-Style",
+        "krea2_v67NijiOilPainting_v1",
+        "krea2_si_(wooupp)_000001000",
+        "krea2_LP-Light-v1"
+      ],
+      "author_uid": "1454195719",
+      "article_id": "1283233659998961688",
+      "published_at": "2026-12-19T01:21:59+08:00",
+      "thumbnail_path": "media/thumb/img_1f89f02f23d1.webp"
+    },
+    {
       "id": "1454195719:54193430",
       "type": "article",
       "title": "后续内容更新计划",
@@ -13,6 +34,42 @@
       "article_id": "54193430",
       "published_at": "2026-12-02T18:46:41+08:00",
       "thumbnail_path": "media/thumb/img_d17ccf49bc71.webp"
+    },
+    {
+      "id": "1454195719:1273161141290270728",
+      "type": "article",
+      "title": "【Krea 2】一张老飞宇",
+      "author": "LoginAnonymous",
+      "text": "【Krea 2】一张老飞宇 LoginAnonymous krea2_Voqid Krea2_TextFusion_Refusal_Reduction krea2_vrchat_v2.5 deepseek_whale_girl_outfits_krea2_character_r32_clean krea2_Yoneyama_Mai_Krea2 qwen_image_vae.safetensors krea2_turbo_int8_convrot.safetensors qwen3vl_4b_bf16.safetensors vrchat cinematic illustration.\n\nclose-up of the face of deepseek_whale_girl, deepseek_maid_outfit. strong rim light from the upper left, deep readable shadows on the right side, shallow depth of field, dramatic lighting, high visual impact. detailed background.\n\nexpressionless, blush,\n\nClearly hand-drawn illustration style, linework feels slightly messy and organic rather than perfectly clean or m",
+      "models": [
+        "krea2_Voqid",
+        "Krea2_TextFusion_Refusal_Reduction",
+        "krea2_vrchat_v2.5",
+        "deepseek_whale_girl_outfits_krea2_character_r32_clean",
+        "krea2_Yoneyama_Mai_Krea2"
+      ],
+      "author_uid": "1454195719",
+      "article_id": "1273161141290270728",
+      "published_at": "2026-11-21T21:55:28+08:00",
+      "thumbnail_path": "media/thumb/img_a6b3c9fe11fc.webp"
+    },
+    {
+      "id": "1454195719:1272767911320092672",
+      "type": "article",
+      "title": "更一张莉莉",
+      "author": "LoginAnonymous",
+      "text": "更一张莉莉 LoginAnonymous krea2_Voqid Krea2_TextFusion_Refusal_Reduction krea2_vrchat_v2.5 krea2_lili_v1 krea2_Yoneyama_Mai_Krea2 qwen_image_vae.safetensors krea2_turbo_int8_convrot.safetensors qwen3vl_4b_bf16.safetensors vrchat cinematic illustration.\n\nextremely low-angle shot,\n\nA close-up, 3/4 view portrait focusing on the face of Lili, who is wearing a black lace hood and a white floral headpiece, looking up against a background of Klein blue sky.\n\ncool tone. cold wind. backlight.\n\nultra-wide-angle lens, High contrast, depth of field, dramatic lighting, high visual impact, hard-line art style, clean lineart, dre",
+      "models": [
+        "krea2_Voqid",
+        "Krea2_TextFusion_Refusal_Reduction",
+        "krea2_vrchat_v2.5",
+        "krea2_lili_v1",
+        "krea2_Yoneyama_Mai_Krea2"
+      ],
+      "author_uid": "1454195719",
+      "article_id": "1272767911320092672",
+      "published_at": "2026-11-20T20:29:32+08:00",
+      "thumbnail_path": "media/thumb/img_dd6180a172b1.webp"
     },
     {
       "id": "1454195719:53960279",
@@ -46,6 +103,83 @@
       "article_id": "53925322",
       "published_at": "2026-11-15T22:01:55+08:00",
       "thumbnail_path": "media/thumb/img_6cf1747d2dee.webp"
+    },
+    {
+      "id": "1454195719:1268311337283354643",
+      "type": "article",
+      "title": "Krea 2",
+      "author": "LoginAnonymous",
+      "text": "Krea 2 LoginAnonymous",
+      "models": [],
+      "author_uid": "1454195719",
+      "article_id": "1268311337283354643",
+      "published_at": "2026-11-08T20:15:45+08:00",
+      "thumbnail_path": "media/thumb/img_a55c88dae455.webp"
+    },
+    {
+      "id": "1454195719:1267880040966651957",
+      "type": "article",
+      "title": "【Moss】本子生成测试",
+      "author": "LoginAnonymous",
+      "text": "【Moss】本子生成测试 LoginAnonymous moss_muqiu(凩秋)_moss moss_arknights endfield_si_mossbase_r32_muon_e20_20261027_e19 moss_image_sft_int8_convrot.safetensors qwen3.5_9b_int8_convrot.safetensors flux2-vae_small.safetensors A full page of comic panels, all set inside Si's room. The entire page is told from a first-person POV, as if the reader is standing inside the room and looking at Si.\n\nComic layout: Panel 1 top-left; large Panel 2 occupies the central area; small Panel 3 sits on the right, directly under Panel 2; full-width Panel 4 runs along the very bottom edge of the page, below Panel 3. Panels do not overlap, worst quality, bad anatomy, watermark, jpeg artifact，low quality, normal quality, bad composition, jpeg artifact, blurry, out of focus, grainy, noisy, oversaturated, low contrast, cropped, cross-eyed, deformed, inaccurate limb, extra digit, fewer digits, mutated hands, malformed limbs, bad hands, missing fingers, extra fingers, fused fingers, unnatural pose, wrong anatomy",
+      "models": [
+        "moss_muqiu(凩秋)_moss",
+        "moss_arknights endfield_si_mossbase_r32_muon_e20_20261027_e19"
+      ],
+      "author_uid": "1454195719",
+      "article_id": "1267880040966651957",
+      "published_at": "2026-11-07T16:22:06+08:00",
+      "thumbnail_path": "media/thumb/img_69adb3d9966e.webp"
+    },
+    {
+      "id": "1454195719:1267847755640864773",
+      "type": "article",
+      "title": "丰川祥子",
+      "author": "LoginAnonymous",
+      "text": "丰川祥子 LoginAnonymous",
+      "models": [],
+      "author_uid": "1454195719",
+      "article_id": "1267847755640864773",
+      "published_at": "2026-11-07T14:16:49+08:00",
+      "thumbnail_path": "media/thumb/img_a5511c94cee1.webp"
+    },
+    {
+      "id": "1454195719:1267637151929991171",
+      "type": "article",
+      "title": "【Anima】珂莱塔",
+      "author": "LoginAnonymous",
+      "text": "【Anima】珂莱塔 LoginAnonymous anima_@si_wooupp-000060 qwen_3_06b_base.safetensors qwen_image_vae.safetensors anima_rinFlanimeAnima_v14_pruned_fp16.safetensors 1girl, carlotta \\(wuthering waves\\), solo, close-up, portrait, face focus, smiling,\ngrey hair, long hair, parted bangs, ahoge,\naqua eyes, two-toned eyes, detailed eyes, eyelashes,\npink hairband, pink bow, ribbon, earrings, jewelry,\nabstract background, abstract composition, geometric shapes,\nshattered glass effect, crystal shards, light particles, refraction,\nethereal, dreamlike, opalescent, iride blurry, jpeg artifacts, bad anatomy, extra limbs, watermark, text, signature, copyrights name, jpeg_artifacts, scan_artifacts, bad hands, missing fingers, extra digit, fewer digits, artistic error, ye-pop, deviantart, logo, patreon logo",
+      "models": [
+        "anima_@si_wooupp-000060"
+      ],
+      "author_uid": "1454195719",
+      "article_id": "1267637151929991171",
+      "published_at": "2026-11-07T00:39:34+08:00",
+      "thumbnail_path": "media/thumb/img_6415a07e6de9.webp"
+    },
+    {
+      "id": "1454195719:1267231861623488521",
+      "type": "article",
+      "title": "蔚蓝档案",
+      "author": "LoginAnonymous",
+      "text": "蔚蓝档案 LoginAnonymous",
+      "models": [],
+      "author_uid": "1454195719",
+      "article_id": "1267231861623488521",
+      "published_at": "2026-11-05T22:26:50+08:00",
+      "thumbnail_path": "media/thumb/img_588b8ef3942b.webp"
+    },
+    {
+      "id": "1454195719:1267223082728161284",
+      "type": "article",
+      "title": "随便更张图",
+      "author": "LoginAnonymous",
+      "text": "随便更张图 LoginAnonymous",
+      "models": [],
+      "author_uid": "1454195719",
+      "article_id": "1267223082728161284",
+      "published_at": "2026-11-05T21:52:46+08:00",
+      "thumbnail_path": "media/thumb/img_6904b34dc5a9.webp"
     },
     {
       "id": "1454195719:53761203",
@@ -328,6 +462,18 @@
       "thumbnail_path": "media/thumb/img_12aacf4e2901.webp"
     },
     {
+      "id": "1454195719:1246699499911380997",
+      "type": "article",
+      "title": "LoginAnonymous的动态",
+      "author": "LoginAnonymous",
+      "text": "LoginAnonymous的动态 LoginAnonymous",
+      "models": [],
+      "author_uid": "1454195719",
+      "article_id": "1246699499911380997",
+      "published_at": "2026-09-11T14:30:47+08:00",
+      "thumbnail_path": "media/thumb/img_c1077f10330a.webp"
+    },
+    {
       "id": "1454195719:52866948",
       "type": "article",
       "title": "尝试用5060生图",
@@ -355,6 +501,54 @@
       "article_id": "52545479",
       "published_at": "2026-08-21T20:15:47+08:00",
       "thumbnail_path": "media/thumb/img_8398a864d48f.webp"
+    },
+    {
+      "id": "1454195719:893452162236940340",
+      "type": "article",
+      "title": "LoginAnonymous的动态",
+      "author": "LoginAnonymous",
+      "text": "LoginAnonymous的动态 LoginAnonymous",
+      "models": [],
+      "author_uid": "1454195719",
+      "article_id": "893452162236940340",
+      "published_at": "2024-02-02T16:10:42+08:00",
+      "thumbnail_path": "media/thumb/img_ee81650430dc.webp"
+    },
+    {
+      "id": "1454195719:830836095996395555",
+      "type": "article",
+      "title": "LoginAnonymous的动态",
+      "author": "LoginAnonymous",
+      "text": "LoginAnonymous的动态 LoginAnonymous",
+      "models": [],
+      "author_uid": "1454195719",
+      "article_id": "830836095996395555",
+      "published_at": "2023-08-17T22:28:23+08:00",
+      "thumbnail_path": "media/thumb/img_d80c0a528aea.webp"
+    },
+    {
+      "id": "1454195719:805593821580623880",
+      "type": "article",
+      "title": "LoginAnonymous的动态",
+      "author": "LoginAnonymous",
+      "text": "LoginAnonymous的动态 LoginAnonymous",
+      "models": [],
+      "author_uid": "1454195719",
+      "article_id": "805593821580623880",
+      "published_at": "2023-06-10T21:55:28+08:00",
+      "thumbnail_path": "media/thumb/img_b14bf6bc59c4.webp"
+    },
+    {
+      "id": "1454195719:685585434536837177",
+      "type": "article",
+      "title": "LoginAnonymous的动态",
+      "author": "LoginAnonymous",
+      "text": "LoginAnonymous的动态 LoginAnonymous",
+      "models": [],
+      "author_uid": "1454195719",
+      "article_id": "685585434536837177",
+      "published_at": "2022-07-22T12:21:38+08:00",
+      "thumbnail_path": "media/thumb/img_4e8dae38e394.webp"
     }
   ]
 }

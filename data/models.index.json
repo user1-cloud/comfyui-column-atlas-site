@@ -145,6 +145,15 @@
       "usages": [
         {
           "author_uid": "1454195719",
+          "article_id": "1267637151929991171",
+          "image_id": "img_6415a07e6de9",
+          "stack_order": 0,
+          "strength_model": 0.8,
+          "strength_clip": 0.6,
+          "source_node_id": "124"
+        },
+        {
+          "author_uid": "1454195719",
           "article_id": "53741192",
           "image_id": "img_1e68e6882504",
           "stack_order": 0,
@@ -206,6 +215,15 @@
       "filename": "deepseek_whale_girl_outfits_krea2_character_r32_clean.safetensors",
       "sha256": "826b1b260f41784fb16340f5f3eb548479073561200844eec2ac9c0012c7bbef",
       "usages": [
+        {
+          "author_uid": "1454195719",
+          "article_id": "1273161141290270728",
+          "image_id": "img_a6b3c9fe11fc",
+          "stack_order": 3,
+          "strength_model": 0.54,
+          "strength_clip": 0.46,
+          "source_node_id": "190"
+        },
         {
           "author_uid": "1454195719",
           "article_id": "53293112",
@@ -982,6 +1000,15 @@
       "usages": [
         {
           "author_uid": "1454195719",
+          "article_id": "1272767911320092672",
+          "image_id": "img_dd6180a172b1",
+          "stack_order": 3,
+          "strength_model": 0.54,
+          "strength_clip": 0.46,
+          "source_node_id": "190"
+        },
+        {
+          "author_uid": "1454195719",
           "article_id": "53960279",
           "image_id": "img_0aa22553a00f",
           "stack_order": 1,
@@ -1018,6 +1045,33 @@
       "usages": [
         {
           "author_uid": "1454195719",
+          "article_id": "1283233659998961688",
+          "image_id": "img_1f89f02f23d1",
+          "stack_order": 7,
+          "strength_model": 0.4,
+          "strength_clip": 0.4,
+          "source_node_id": "177"
+        },
+        {
+          "author_uid": "1454195719",
+          "article_id": "1283233659998961688",
+          "image_id": "img_56dc5c5db0fd",
+          "stack_order": 7,
+          "strength_model": 0.4,
+          "strength_clip": 0.4,
+          "source_node_id": "177"
+        },
+        {
+          "author_uid": "1454195719",
+          "article_id": "1283233659998961688",
+          "image_id": "img_5a2ae10eb4aa",
+          "stack_order": 7,
+          "strength_model": 0.4,
+          "strength_clip": 0.4,
+          "source_node_id": "177"
+        },
+        {
+          "author_uid": "1454195719",
           "article_id": "53960279",
           "image_id": "img_0aa22553a00f",
           "stack_order": 7,
@@ -1052,6 +1106,33 @@
       "filename": "krea2_si_(wooupp)_000001000.safetensors",
       "sha256": "1aefbe978371897d2faacd42cb781a3950547e44a2a7cf6d9af962a6b515c0a4",
       "usages": [
+        {
+          "author_uid": "1454195719",
+          "article_id": "1283233659998961688",
+          "image_id": "img_1f89f02f23d1",
+          "stack_order": 6,
+          "strength_model": 0.54,
+          "strength_clip": 0.46,
+          "source_node_id": "177"
+        },
+        {
+          "author_uid": "1454195719",
+          "article_id": "1283233659998961688",
+          "image_id": "img_56dc5c5db0fd",
+          "stack_order": 6,
+          "strength_model": 0.54,
+          "strength_clip": 0.46,
+          "source_node_id": "177"
+        },
+        {
+          "author_uid": "1454195719",
+          "article_id": "1283233659998961688",
+          "image_id": "img_5a2ae10eb4aa",
+          "stack_order": 6,
+          "strength_model": 0.54,
+          "strength_clip": 0.46,
+          "source_node_id": "177"
+        },
         {
           "author_uid": "1454195719",
           "article_id": "53561671",
@@ -1495,6 +1576,33 @@
       "usages": [
         {
           "author_uid": "1454195719",
+          "article_id": "1283233659998961688",
+          "image_id": "img_1f89f02f23d1",
+          "stack_order": 4,
+          "strength_model": 0.47,
+          "strength_clip": 0.31,
+          "source_node_id": "178"
+        },
+        {
+          "author_uid": "1454195719",
+          "article_id": "1283233659998961688",
+          "image_id": "img_56dc5c5db0fd",
+          "stack_order": 4,
+          "strength_model": 0.47,
+          "strength_clip": 0.31,
+          "source_node_id": "178"
+        },
+        {
+          "author_uid": "1454195719",
+          "article_id": "1283233659998961688",
+          "image_id": "img_5a2ae10eb4aa",
+          "stack_order": 4,
+          "strength_model": 0.47,
+          "strength_clip": 0.31,
+          "source_node_id": "178"
+        },
+        {
+          "author_uid": "1454195719",
           "article_id": "53588902",
           "image_id": "img_26ee9809fd4a",
           "stack_order": 2,
@@ -1918,6 +2026,51 @@
       "usages": [
         {
           "author_uid": "1454195719",
+          "article_id": "1272767911320092672",
+          "image_id": "img_dd6180a172b1",
+          "stack_order": 1,
+          "strength_model": 1.0,
+          "strength_clip": 1.0,
+          "source_node_id": "189"
+        },
+        {
+          "author_uid": "1454195719",
+          "article_id": "1273161141290270728",
+          "image_id": "img_a6b3c9fe11fc",
+          "stack_order": 1,
+          "strength_model": 1.0,
+          "strength_clip": 1.0,
+          "source_node_id": "189"
+        },
+        {
+          "author_uid": "1454195719",
+          "article_id": "1283233659998961688",
+          "image_id": "img_1f89f02f23d1",
+          "stack_order": 0,
+          "strength_model": 1.0,
+          "strength_clip": 1.0,
+          "source_node_id": "179"
+        },
+        {
+          "author_uid": "1454195719",
+          "article_id": "1283233659998961688",
+          "image_id": "img_56dc5c5db0fd",
+          "stack_order": 0,
+          "strength_model": 1.0,
+          "strength_clip": 1.0,
+          "source_node_id": "179"
+        },
+        {
+          "author_uid": "1454195719",
+          "article_id": "1283233659998961688",
+          "image_id": "img_5a2ae10eb4aa",
+          "stack_order": 0,
+          "strength_model": 1.0,
+          "strength_clip": 1.0,
+          "source_node_id": "179"
+        },
+        {
+          "author_uid": "1454195719",
           "article_id": "53630093",
           "image_id": "img_14120b2a0b88",
           "stack_order": 1,
@@ -2107,6 +2260,33 @@
       "usages": [
         {
           "author_uid": "1454195719",
+          "article_id": "1283233659998961688",
+          "image_id": "img_1f89f02f23d1",
+          "stack_order": 5,
+          "strength_model": 0.63,
+          "strength_clip": 0.57,
+          "source_node_id": "177"
+        },
+        {
+          "author_uid": "1454195719",
+          "article_id": "1283233659998961688",
+          "image_id": "img_56dc5c5db0fd",
+          "stack_order": 5,
+          "strength_model": 0.63,
+          "strength_clip": 0.57,
+          "source_node_id": "177"
+        },
+        {
+          "author_uid": "1454195719",
+          "article_id": "1283233659998961688",
+          "image_id": "img_5a2ae10eb4aa",
+          "stack_order": 5,
+          "strength_model": 0.63,
+          "strength_clip": 0.57,
+          "source_node_id": "177"
+        },
+        {
+          "author_uid": "1454195719",
           "article_id": "53960279",
           "image_id": "img_0aa22553a00f",
           "stack_order": 5,
@@ -2131,6 +2311,60 @@
           "strength_model": 0.63,
           "strength_clip": 0.57,
           "source_node_id": "173"
+        }
+      ]
+    },
+    {
+      "model_key": "lora_sha256_f820092bf616e517b748dff1ae127478badba672b0a416b9bed501553881848d",
+      "kind": "lora",
+      "marker": "krea2_Voqid",
+      "filename": "krea2_Voqid.safetensors",
+      "sha256": "f820092bf616e517b748dff1ae127478badba672b0a416b9bed501553881848d",
+      "usages": [
+        {
+          "author_uid": "1454195719",
+          "article_id": "1272767911320092672",
+          "image_id": "img_dd6180a172b1",
+          "stack_order": 0,
+          "strength_model": 0.26,
+          "strength_clip": 0.31,
+          "source_node_id": "189"
+        },
+        {
+          "author_uid": "1454195719",
+          "article_id": "1273161141290270728",
+          "image_id": "img_a6b3c9fe11fc",
+          "stack_order": 0,
+          "strength_model": 0.26,
+          "strength_clip": 0.31,
+          "source_node_id": "189"
+        }
+      ]
+    },
+    {
+      "model_key": "lora_sha256_7c3133d17fd3b2858ecd71cc351d14d4e908e2e147a86a5c6dd9bf10895f79c5",
+      "kind": "lora",
+      "marker": "krea2_vrchat_v2.5",
+      "filename": "krea2_vrchat_v2.5.safetensors",
+      "sha256": "7c3133d17fd3b2858ecd71cc351d14d4e908e2e147a86a5c6dd9bf10895f79c5",
+      "usages": [
+        {
+          "author_uid": "1454195719",
+          "article_id": "1272767911320092672",
+          "image_id": "img_dd6180a172b1",
+          "stack_order": 2,
+          "strength_model": 0.95,
+          "strength_clip": 0.57,
+          "source_node_id": "190"
+        },
+        {
+          "author_uid": "1454195719",
+          "article_id": "1273161141290270728",
+          "image_id": "img_a6b3c9fe11fc",
+          "stack_order": 2,
+          "strength_model": 0.95,
+          "strength_clip": 0.57,
+          "source_node_id": "190"
         }
       ]
     },
@@ -2143,6 +2377,33 @@
       "usages": [
         {
           "author_uid": "1454195719",
+          "article_id": "1283233659998961688",
+          "image_id": "img_1f89f02f23d1",
+          "stack_order": 3,
+          "strength_model": 0.45,
+          "strength_clip": 0.45,
+          "source_node_id": "178"
+        },
+        {
+          "author_uid": "1454195719",
+          "article_id": "1283233659998961688",
+          "image_id": "img_56dc5c5db0fd",
+          "stack_order": 3,
+          "strength_model": 0.45,
+          "strength_clip": 0.45,
+          "source_node_id": "178"
+        },
+        {
+          "author_uid": "1454195719",
+          "article_id": "1283233659998961688",
+          "image_id": "img_5a2ae10eb4aa",
+          "stack_order": 3,
+          "strength_model": 0.45,
+          "strength_clip": 0.45,
+          "source_node_id": "178"
+        },
+        {
+          "author_uid": "1454195719",
           "article_id": "53960279",
           "image_id": "img_0aa22553a00f",
           "stack_order": 3,
@@ -2171,12 +2432,102 @@
       ]
     },
     {
+      "model_key": "lora_sha256_2d0dffb1542193c89f7d9f65d8ef4abba7cd6f41c06b37bed29857bdfaa426a6",
+      "kind": "lora",
+      "marker": "krea2_wuning_Krea3000（雾宁 侦探）",
+      "filename": "krea2_wuning_Krea3000（雾宁 侦探）.safetensors",
+      "sha256": "2d0dffb1542193c89f7d9f65d8ef4abba7cd6f41c06b37bed29857bdfaa426a6",
+      "usages": [
+        {
+          "author_uid": "1454195719",
+          "article_id": "1283233659998961688",
+          "image_id": "img_1f89f02f23d1",
+          "stack_order": 1,
+          "strength_model": 0.62,
+          "strength_clip": 0.68,
+          "source_node_id": "179"
+        },
+        {
+          "author_uid": "1454195719",
+          "article_id": "1283233659998961688",
+          "image_id": "img_56dc5c5db0fd",
+          "stack_order": 1,
+          "strength_model": 0.62,
+          "strength_clip": 0.68,
+          "source_node_id": "179"
+        },
+        {
+          "author_uid": "1454195719",
+          "article_id": "1283233659998961688",
+          "image_id": "img_5a2ae10eb4aa",
+          "stack_order": 1,
+          "strength_model": 0.62,
+          "strength_clip": 0.68,
+          "source_node_id": "179"
+        }
+      ]
+    },
+    {
+      "model_key": "lora_sha256_0ab6bc02feecb918fc3554ff86aaa7b88ac01b060322ac283f96ae4c8bfaf2e0",
+      "kind": "lora",
+      "marker": "krea2_Yoneyama_Mai_Krea2",
+      "filename": "krea2_Yoneyama_Mai_Krea2.safetensors",
+      "sha256": "0ab6bc02feecb918fc3554ff86aaa7b88ac01b060322ac283f96ae4c8bfaf2e0",
+      "usages": [
+        {
+          "author_uid": "1454195719",
+          "article_id": "1272767911320092672",
+          "image_id": "img_dd6180a172b1",
+          "stack_order": 4,
+          "strength_model": 0.2,
+          "strength_clip": 0.15,
+          "source_node_id": "190"
+        },
+        {
+          "author_uid": "1454195719",
+          "article_id": "1273161141290270728",
+          "image_id": "img_a6b3c9fe11fc",
+          "stack_order": 4,
+          "strength_model": 0.2,
+          "strength_clip": 0.15,
+          "source_node_id": "190"
+        }
+      ]
+    },
+    {
       "model_key": "lora_sha256_3fb3676168c34c7770b007a713dbadfc0ea51d494fe39b61e49cb6ea4691b71e",
       "kind": "lora",
       "marker": "krea2_z3zz4-k2-5_c1-st6000",
       "filename": "krea2_z3zz4-k2-5_c1-st6000.safetensors",
       "sha256": "3fb3676168c34c7770b007a713dbadfc0ea51d494fe39b61e49cb6ea4691b71e",
       "usages": [
+        {
+          "author_uid": "1454195719",
+          "article_id": "1283233659998961688",
+          "image_id": "img_1f89f02f23d1",
+          "stack_order": 2,
+          "strength_model": 0.42,
+          "strength_clip": 0.31,
+          "source_node_id": "178"
+        },
+        {
+          "author_uid": "1454195719",
+          "article_id": "1283233659998961688",
+          "image_id": "img_56dc5c5db0fd",
+          "stack_order": 2,
+          "strength_model": 0.42,
+          "strength_clip": 0.31,
+          "source_node_id": "178"
+        },
+        {
+          "author_uid": "1454195719",
+          "article_id": "1283233659998961688",
+          "image_id": "img_5a2ae10eb4aa",
+          "stack_order": 2,
+          "strength_model": 0.42,
+          "strength_clip": 0.31,
+          "source_node_id": "178"
+        },
         {
           "author_uid": "1454195719",
           "article_id": "53561671",
@@ -2599,6 +2950,42 @@
           "strength_model": 0.42,
           "strength_clip": 0.31,
           "source_node_id": "172"
+        }
+      ]
+    },
+    {
+      "model_key": "lora_sha256_6044c41b6a65b9c38bdac45edd3f63f966312b2ef1c71bd66a589b7bdc460997",
+      "kind": "lora",
+      "marker": "moss_arknights endfield_si_mossbase_r32_muon_e20_20261027_e19",
+      "filename": "moss_arknights endfield_si_mossbase_r32_muon_e20_20261027_e19.safetensors",
+      "sha256": "6044c41b6a65b9c38bdac45edd3f63f966312b2ef1c71bd66a589b7bdc460997",
+      "usages": [
+        {
+          "author_uid": "1454195719",
+          "article_id": "1267880040966651957",
+          "image_id": "img_69adb3d9966e",
+          "stack_order": 1,
+          "strength_model": 1.0,
+          "strength_clip": 1.0,
+          "source_node_id": "44"
+        }
+      ]
+    },
+    {
+      "model_key": "lora_sha256_c78f0a2e5d09473e4a46d0cbf0e6d2f6a5e35aa9e890a4495e6134b3b093bbd0",
+      "kind": "lora",
+      "marker": "moss_muqiu(凩秋)_moss",
+      "filename": "moss_muqiu(凩秋)_moss.safetensors",
+      "sha256": "c78f0a2e5d09473e4a46d0cbf0e6d2f6a5e35aa9e890a4495e6134b3b093bbd0",
+      "usages": [
+        {
+          "author_uid": "1454195719",
+          "article_id": "1267880040966651957",
+          "image_id": "img_69adb3d9966e",
+          "stack_order": 0,
+          "strength_model": 1.0,
+          "strength_clip": 1.0,
+          "source_node_id": "44"
         }
       ]
     },

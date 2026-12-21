@@ -1,0 +1,133 @@
+{
+  "schema_version": "2.0.0",
+  "article_id": "1273161141290270728",
+  "author_uid": "1454195719",
+  "title": "【Krea 2】一张老飞宇",
+  "url": "https://www.bilibili.com/opus/1273161141290270728",
+  "opus_id": "1273161141290270728",
+  "published_at": "2026-11-21T21:55:28+08:00",
+  "updated_at": "2026-11-21T21:55:28+08:00",
+  "cover_image_id": "img_a6b3c9fe11fc",
+  "image_count": 2,
+  "images": [
+    {
+      "image_id": "img_a6b3c9fe11fc",
+      "ordinal": 0,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/b0b541bb0099fb51184368fb3aeda0231454195719.png",
+      "width": 1760,
+      "height": 2368,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_a6b3c9fe11fc.webp",
+          "width": 360,
+          "height": 484
+        },
+        "preview": {
+          "path": "media/preview/img_a6b3c9fe11fc.webp",
+          "width": 1440,
+          "height": 1937
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "vrchat cinematic illustration.\n\nclose-up of the face of deepseek_whale_girl, deepseek_maid_outfit. strong rim light from the upper left, deep readable shadows on the right side, shallow depth of field, dramatic lighting, high visual impact. detailed background.\n\nexpressionless, blush,\n\nClearly hand-drawn illustration style, linework feels slightly messy and organic rather than perfectly clean or mechanical, contours break in places, strokes are loose and uneven with occasional overlaps, small wobbles, and minor sketch-like deviations, while the forms remain readable and intentional. Strong directional linework and dense cross-hatching build shadow and texture, high-contrast rendering. Lighting and shadows transition through smooth gradients and soft shading, so the cross-hatching blends into gradual light-to-dark modeling instead of flat hard-edged shading. Hand-drawn illustration aesthetic with slightly unruly, lively linework combined with smooth gradient lighting and shadow transitions.\n\nHarsh directional light, bright highlights, deep readable shadows, soft edge at the light-shadow boundary, extremely high contrast, film grain, depth of field, dramatic lighting, high visual impact, dynamic composition.",
+          "source_node_id": "56"
+        }
+      ],
+      "lora_usages": [
+        {
+          "model_key": "lora_sha256_f820092bf616e517b748dff1ae127478badba672b0a416b9bed501553881848d",
+          "marker": "krea2_Voqid",
+          "filename": "krea2_Voqid.safetensors",
+          "sha256": "f820092bf616e517b748dff1ae127478badba672b0a416b9bed501553881848d",
+          "enabled": true,
+          "stack_order": 0,
+          "strength_model": 0.26,
+          "strength_clip": 0.31,
+          "source_node_id": "189"
+        },
+        {
+          "model_key": "lora_sha256_84ec722ddab93f6489c5315bca25de5dd1a7b7ec5045a3c4ce2f97f62e54e8e6",
+          "marker": "Krea2_TextFusion_Refusal_Reduction",
+          "filename": "Krea2_TextFusion_Refusal_Reduction.safetensors",
+          "sha256": "84ec722ddab93f6489c5315bca25de5dd1a7b7ec5045a3c4ce2f97f62e54e8e6",
+          "enabled": true,
+          "stack_order": 1,
+          "strength_model": 1.0,
+          "strength_clip": 1.0,
+          "source_node_id": "189"
+        },
+        {
+          "model_key": "lora_sha256_7c3133d17fd3b2858ecd71cc351d14d4e908e2e147a86a5c6dd9bf10895f79c5",
+          "marker": "krea2_vrchat_v2.5",
+          "filename": "krea2_vrchat_v2.5.safetensors",
+          "sha256": "7c3133d17fd3b2858ecd71cc351d14d4e908e2e147a86a5c6dd9bf10895f79c5",
+          "enabled": true,
+          "stack_order": 2,
+          "strength_model": 0.95,
+          "strength_clip": 0.57,
+          "source_node_id": "190"
+        },
+        {
+          "model_key": "lora_sha256_826b1b260f41784fb16340f5f3eb548479073561200844eec2ac9c0012c7bbef",
+          "marker": "deepseek_whale_girl_outfits_krea2_character_r32_clean",
+          "filename": "deepseek_whale_girl_outfits_krea2_character_r32_clean.safetensors",
+          "sha256": "826b1b260f41784fb16340f5f3eb548479073561200844eec2ac9c0012c7bbef",
+          "enabled": true,
+          "stack_order": 3,
+          "strength_model": 0.54,
+          "strength_clip": 0.46,
+          "source_node_id": "190"
+        },
+        {
+          "model_key": "lora_sha256_0ab6bc02feecb918fc3554ff86aaa7b88ac01b060322ac283f96ae4c8bfaf2e0",
+          "marker": "krea2_Yoneyama_Mai_Krea2",
+          "filename": "krea2_Yoneyama_Mai_Krea2.safetensors",
+          "sha256": "0ab6bc02feecb918fc3554ff86aaa7b88ac01b060322ac283f96ae4c8bfaf2e0",
+          "enabled": true,
+          "stack_order": 4,
+          "strength_model": 0.2,
+          "strength_clip": 0.15,
+          "source_node_id": "190"
+        }
+      ],
+      "base_models": [
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "krea2_turbo_int8_convrot.safetensors"
+        },
+        {
+          "kind": "text_encoder",
+          "name": "qwen3vl_4b_bf16.safetensors"
+        }
+      ]
+    },
+    {
+      "image_id": "img_1e84aad53711",
+      "ordinal": 1,
+      "original_url": "https://i0.hdslb.com/bfs/app/86c7c4c323cf3e563f8abaf55de212308e3661b4.png",
+      "width": 592,
+      "height": 9,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_1e84aad53711.webp",
+          "width": 360,
+          "height": 5
+        },
+        "preview": {
+          "path": "media/preview/img_1e84aad53711.webp",
+          "width": 592,
+          "height": 9
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    }
+  ]
+}

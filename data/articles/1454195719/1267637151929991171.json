@@ -1,0 +1,72 @@
+{
+  "schema_version": "2.0.0",
+  "article_id": "1267637151929991171",
+  "author_uid": "1454195719",
+  "title": "【Anima】珂莱塔",
+  "url": "https://www.bilibili.com/opus/1267637151929991171",
+  "opus_id": "1267637151929991171",
+  "published_at": "2026-11-07T00:39:34+08:00",
+  "updated_at": "2026-11-07T00:39:34+08:00",
+  "cover_image_id": "img_6415a07e6de9",
+  "image_count": 1,
+  "images": [
+    {
+      "image_id": "img_6415a07e6de9",
+      "ordinal": 0,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/b864aabe188bd03c6e846abc830df9851454195719.png",
+      "width": 3520,
+      "height": 4736,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_6415a07e6de9.webp",
+          "width": 360,
+          "height": 484
+        },
+        "preview": {
+          "path": "media/preview/img_6415a07e6de9.webp",
+          "width": 1440,
+          "height": 1937
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "1girl, carlotta \\(wuthering waves\\), solo, close-up, portrait, face focus, smiling,\ngrey hair, long hair, parted bangs, ahoge,\naqua eyes, two-toned eyes, detailed eyes, eyelashes,\npink hairband, pink bow, ribbon, earrings, jewelry,\nabstract background, abstract composition, geometric shapes,\nshattered glass effect, crystal shards, light particles, refraction,\nethereal, dreamlike, opalescent, iridescent,\nbacklighting, rim light, soft glow, lens flare, chiaroscuro,\ncolor splash, monochrome background with color accent,\nasymmetrical composition, negative space, ornamental frame, art nouveau@si_wooupp",
+          "source_node_id": "79"
+        },
+        {
+          "role": "negative",
+          "text": "blurry, jpeg artifacts, bad anatomy, extra limbs, watermark, text, signature, copyrights name, jpeg_artifacts, scan_artifacts, bad hands, missing fingers, extra digit, fewer digits, artistic error, ye-pop, deviantart, logo, patreon logo",
+          "source_node_id": "77"
+        }
+      ],
+      "lora_usages": [
+        {
+          "model_key": "lora_sha256_2dedb1ae9e6704ef36413e394d0fd7bb254ad8f1afce05afb4779b189c19bbe8",
+          "marker": "anima_@si_wooupp-000060",
+          "filename": "anima_@si_wooupp-000060.safetensors",
+          "sha256": "2dedb1ae9e6704ef36413e394d0fd7bb254ad8f1afce05afb4779b189c19bbe8",
+          "enabled": true,
+          "stack_order": 0,
+          "strength_model": 0.8,
+          "strength_clip": 0.6,
+          "source_node_id": "124"
+        }
+      ],
+      "base_models": [
+        {
+          "kind": "text_encoder",
+          "name": "qwen_3_06b_base.safetensors"
+        },
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "anima_rinFlanimeAnima_v14_pruned_fp16.safetensors"
+        }
+      ]
+    }
+  ]
+}

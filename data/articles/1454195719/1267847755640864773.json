@@ -1,0 +1,36 @@
+{
+  "schema_version": "2.0.0",
+  "article_id": "1267847755640864773",
+  "author_uid": "1454195719",
+  "title": "丰川祥子",
+  "url": "https://www.bilibili.com/opus/1267847755640864773",
+  "opus_id": "1267847755640864773",
+  "published_at": "2026-11-07T14:16:49+08:00",
+  "updated_at": "2026-11-07T14:16:49+08:00",
+  "cover_image_id": "img_a5511c94cee1",
+  "image_count": 1,
+  "images": [
+    {
+      "image_id": "img_a5511c94cee1",
+      "ordinal": 0,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/795944b7b809169a2e46d63436b15d5d1454195719.png",
+      "width": 2560,
+      "height": 1440,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_a5511c94cee1.webp",
+          "width": 360,
+          "height": 202
+        },
+        "preview": {
+          "path": "media/preview/img_a5511c94cee1.webp",
+          "width": 1440,
+          "height": 810
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    }
+  ]
+}

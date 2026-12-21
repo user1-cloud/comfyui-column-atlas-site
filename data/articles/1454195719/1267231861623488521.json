@@ -1,0 +1,190 @@
+{
+  "schema_version": "2.0.0",
+  "article_id": "1267231861623488521",
+  "author_uid": "1454195719",
+  "title": "蔚蓝档案",
+  "url": "https://www.bilibili.com/opus/1267231861623488521",
+  "opus_id": "1267231861623488521",
+  "published_at": "2026-11-05T22:26:50+08:00",
+  "updated_at": "2026-11-05T22:26:50+08:00",
+  "cover_image_id": "img_588b8ef3942b",
+  "image_count": 8,
+  "images": [
+    {
+      "image_id": "img_588b8ef3942b",
+      "ordinal": 0,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/f6d4aea450233e38e4a6be959da1e4781454195719.png",
+      "width": 896,
+      "height": 1184,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_588b8ef3942b.webp",
+          "width": 360,
+          "height": 476
+        },
+        "preview": {
+          "path": "media/preview/img_588b8ef3942b.webp",
+          "width": 896,
+          "height": 1184
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    },
+    {
+      "image_id": "img_f775e0a5133d",
+      "ordinal": 1,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/7d95c47cee18a2d900f7dd5aeb7248301454195719.png",
+      "width": 896,
+      "height": 1184,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_f775e0a5133d.webp",
+          "width": 360,
+          "height": 476
+        },
+        "preview": {
+          "path": "media/preview/img_f775e0a5133d.webp",
+          "width": 896,
+          "height": 1184
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    },
+    {
+      "image_id": "img_5a440cfadcda",
+      "ordinal": 2,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/0128085fca10e465b6de08111a6aa6e21454195719.png",
+      "width": 896,
+      "height": 1184,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_5a440cfadcda.webp",
+          "width": 360,
+          "height": 476
+        },
+        "preview": {
+          "path": "media/preview/img_5a440cfadcda.webp",
+          "width": 896,
+          "height": 1184
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    },
+    {
+      "image_id": "img_c511d8e2b33a",
+      "ordinal": 3,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/0de09535f8ac2092029b6e94474c2e471454195719.png",
+      "width": 896,
+      "height": 1184,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_c511d8e2b33a.webp",
+          "width": 360,
+          "height": 476
+        },
+        "preview": {
+          "path": "media/preview/img_c511d8e2b33a.webp",
+          "width": 896,
+          "height": 1184
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    },
+    {
+      "image_id": "img_aedad4b9545a",
+      "ordinal": 4,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/0dcd29a08ecfce4240a10315957b6d011454195719.png",
+      "width": 896,
+      "height": 1184,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_aedad4b9545a.webp",
+          "width": 360,
+          "height": 476
+        },
+        "preview": {
+          "path": "media/preview/img_aedad4b9545a.webp",
+          "width": 896,
+          "height": 1184
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    },
+    {
+      "image_id": "img_502a1e88e636",
+      "ordinal": 5,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/cb55e77cd092c52e7cc1a8a759c635f71454195719.png",
+      "width": 896,
+      "height": 1184,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_502a1e88e636.webp",
+          "width": 360,
+          "height": 476
+        },
+        "preview": {
+          "path": "media/preview/img_502a1e88e636.webp",
+          "width": 896,
+          "height": 1184
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    },
+    {
+      "image_id": "img_0de2489ff0b4",
+      "ordinal": 6,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/765dca43a5b7bb4f422da5675aa7df871454195719.png",
+      "width": 896,
+      "height": 1184,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_0de2489ff0b4.webp",
+          "width": 360,
+          "height": 476
+        },
+        "preview": {
+          "path": "media/preview/img_0de2489ff0b4.webp",
+          "width": 896,
+          "height": 1184
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    },
+    {
+      "image_id": "img_00b5ffa3ea67",
+      "ordinal": 7,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/7e906224e77f68d640993d946642d5fb1454195719.png",
+      "width": 896,
+      "height": 1184,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_00b5ffa3ea67.webp",
+          "width": 360,
+          "height": 476
+        },
+        "preview": {
+          "path": "media/preview/img_00b5ffa3ea67.webp",
+          "width": 896,
+          "height": 1184
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    }
+  ]
+}

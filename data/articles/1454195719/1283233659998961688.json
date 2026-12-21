@@ -1,0 +1,404 @@
+{
+  "schema_version": "2.0.0",
+  "article_id": "1283233659998961688",
+  "author_uid": "1454195719",
+  "title": "【Krea 2】侦探",
+  "url": "https://www.bilibili.com/opus/1283233659998961688",
+  "opus_id": "1283233659998961688",
+  "published_at": "2026-12-19T01:21:59+08:00",
+  "updated_at": "2026-12-19T01:21:59+08:00",
+  "cover_image_id": "img_1f89f02f23d1",
+  "image_count": 3,
+  "images": [
+    {
+      "image_id": "img_1f89f02f23d1",
+      "ordinal": 0,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/818d76610548eb51b7e5e319c06ad12e1454195719.png",
+      "width": 2720,
+      "height": 1536,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_1f89f02f23d1.webp",
+          "width": 360,
+          "height": 203
+        },
+        "preview": {
+          "path": "media/preview/img_1f89f02f23d1.webp",
+          "width": 1440,
+          "height": 813
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "An illustration in a clearly hand-drawn style, with linework that feels slightly messy and organic rather than perfectly clean or mechanical. The contours break in places, and the strokes are a little loose and uneven, with occasional overlaps, small wobbles, and minor sketch-like deviations, while the forms remain readable and intentional. Strong directional linework and dense cross-hatching build shadow and texture, with high-contrast rendering. The lighting and shadows transition through smooth gradients and soft shading, so the cross-hatching blends into gradual light-to-dark modeling instead of flat hard-edged shading. The overall quality is a hand-drawn illustration aesthetic with slightly unruly, lively linework combined with smooth gradient lighting and shadow transitions. harsh directional light, bright highlights, deep readable shadows, soft edge at light-shadow boundary. High contrast.\n\nA girl, wuning. low-angle shot,\n\nface focus.\n\n\ncool tone.",
+          "source_node_id": "56"
+        }
+      ],
+      "lora_usages": [
+        {
+          "model_key": "lora_sha256_84ec722ddab93f6489c5315bca25de5dd1a7b7ec5045a3c4ce2f97f62e54e8e6",
+          "marker": "Krea2_TextFusion_Refusal_Reduction",
+          "filename": "Krea2_TextFusion_Refusal_Reduction.safetensors",
+          "sha256": "84ec722ddab93f6489c5315bca25de5dd1a7b7ec5045a3c4ce2f97f62e54e8e6",
+          "enabled": true,
+          "stack_order": 0,
+          "strength_model": 1.0,
+          "strength_clip": 1.0,
+          "source_node_id": "179"
+        },
+        {
+          "model_key": "lora_sha256_2d0dffb1542193c89f7d9f65d8ef4abba7cd6f41c06b37bed29857bdfaa426a6",
+          "marker": "krea2_wuning_Krea3000（雾宁 侦探）",
+          "filename": "krea2_wuning_Krea3000（雾宁 侦探）.safetensors",
+          "sha256": "2d0dffb1542193c89f7d9f65d8ef4abba7cd6f41c06b37bed29857bdfaa426a6",
+          "enabled": true,
+          "stack_order": 1,
+          "strength_model": 0.62,
+          "strength_clip": 0.68,
+          "source_node_id": "179"
+        },
+        {
+          "model_key": "lora_sha256_3fb3676168c34c7770b007a713dbadfc0ea51d494fe39b61e49cb6ea4691b71e",
+          "marker": "krea2_z3zz4-k2-5_c1-st6000",
+          "filename": "krea2_z3zz4-k2-5_c1-st6000.safetensors",
+          "sha256": "3fb3676168c34c7770b007a713dbadfc0ea51d494fe39b61e49cb6ea4691b71e",
+          "enabled": true,
+          "stack_order": 2,
+          "strength_model": 0.42,
+          "strength_clip": 0.31,
+          "source_node_id": "178"
+        },
+        {
+          "model_key": "lora_sha256_53db93c9d1e05720e8935c6808ddb3b3da8ca256b9a6f15fe7119aff22ccdbd3",
+          "marker": "krea2_Wash1ya0-krea-2-base-epoch-10",
+          "filename": "krea2_Wash1ya0-krea-2-base-epoch-10.safetensors",
+          "sha256": "53db93c9d1e05720e8935c6808ddb3b3da8ca256b9a6f15fe7119aff22ccdbd3",
+          "enabled": true,
+          "stack_order": 3,
+          "strength_model": 0.45,
+          "strength_clip": 0.45,
+          "source_node_id": "178"
+        },
+        {
+          "model_key": "lora_sha256_46a31f9c2f8c077b57744230258e07f9f75166b6b697934e4404c66b49132c1a",
+          "marker": "krea2_SushiSpin-Style",
+          "filename": "krea2_SushiSpin-Style.safetensors",
+          "sha256": "46a31f9c2f8c077b57744230258e07f9f75166b6b697934e4404c66b49132c1a",
+          "enabled": true,
+          "stack_order": 4,
+          "strength_model": 0.47,
+          "strength_clip": 0.31,
+          "source_node_id": "178"
+        },
+        {
+          "model_key": "lora_sha256_2c3119d262a324c114c59ec3fd4e76b28373765d58149c13a84484cf6c149b08",
+          "marker": "krea2_v67NijiOilPainting_v1",
+          "filename": "krea2_v67NijiOilPainting_v1.safetensors",
+          "sha256": "2c3119d262a324c114c59ec3fd4e76b28373765d58149c13a84484cf6c149b08",
+          "enabled": true,
+          "stack_order": 5,
+          "strength_model": 0.63,
+          "strength_clip": 0.57,
+          "source_node_id": "177"
+        },
+        {
+          "model_key": "lora_sha256_1aefbe978371897d2faacd42cb781a3950547e44a2a7cf6d9af962a6b515c0a4",
+          "marker": "krea2_si_(wooupp)_000001000",
+          "filename": "krea2_si_(wooupp)_000001000.safetensors",
+          "sha256": "1aefbe978371897d2faacd42cb781a3950547e44a2a7cf6d9af962a6b515c0a4",
+          "enabled": true,
+          "stack_order": 6,
+          "strength_model": 0.54,
+          "strength_clip": 0.46,
+          "source_node_id": "177"
+        },
+        {
+          "model_key": "lora_sha256_fb2bb2bd9d9abc989e628f4340503fa6d7963663fe133b901bb3e3b17000b350",
+          "marker": "krea2_LP-Light-v1",
+          "filename": "krea2_LP-Light-v1.safetensors",
+          "sha256": "fb2bb2bd9d9abc989e628f4340503fa6d7963663fe133b901bb3e3b17000b350",
+          "enabled": true,
+          "stack_order": 7,
+          "strength_model": 0.4,
+          "strength_clip": 0.4,
+          "source_node_id": "177"
+        }
+      ],
+      "base_models": [
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "krea2_turbo_int8_convrot.safetensors"
+        },
+        {
+          "kind": "text_encoder",
+          "name": "qwen3vl_4b_bf16.safetensors"
+        }
+      ]
+    },
+    {
+      "image_id": "img_5a2ae10eb4aa",
+      "ordinal": 1,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/09854f6b26cf22975b1ce5054d0124301454195719.png",
+      "width": 2720,
+      "height": 1536,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_5a2ae10eb4aa.webp",
+          "width": 360,
+          "height": 203
+        },
+        "preview": {
+          "path": "media/preview/img_5a2ae10eb4aa.webp",
+          "width": 1440,
+          "height": 813
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "An illustration in a clearly hand-drawn style, with linework that feels slightly messy and organic rather than perfectly clean or mechanical. The contours break in places, and the strokes are a little loose and uneven, with occasional overlaps, small wobbles, and minor sketch-like deviations, while the forms remain readable and intentional. Strong directional linework and dense cross-hatching build shadow and texture, with high-contrast rendering. The lighting and shadows transition through smooth gradients and soft shading, so the cross-hatching blends into gradual light-to-dark modeling instead of flat hard-edged shading. The overall quality is a hand-drawn illustration aesthetic with slightly unruly, lively linework combined with smooth gradient lighting and shadow transitions. harsh directional light, bright highlights, deep readable shadows, soft edge at light-shadow boundary. High contrast.\n\nA girl, wuning. The girl's hand holds a transparent umbrella and looks toward the viewer. high-angle shot. British city streets in the 19th century, detailed background",
+          "source_node_id": "56"
+        }
+      ],
+      "lora_usages": [
+        {
+          "model_key": "lora_sha256_84ec722ddab93f6489c5315bca25de5dd1a7b7ec5045a3c4ce2f97f62e54e8e6",
+          "marker": "Krea2_TextFusion_Refusal_Reduction",
+          "filename": "Krea2_TextFusion_Refusal_Reduction.safetensors",
+          "sha256": "84ec722ddab93f6489c5315bca25de5dd1a7b7ec5045a3c4ce2f97f62e54e8e6",
+          "enabled": true,
+          "stack_order": 0,
+          "strength_model": 1.0,
+          "strength_clip": 1.0,
+          "source_node_id": "179"
+        },
+        {
+          "model_key": "lora_sha256_2d0dffb1542193c89f7d9f65d8ef4abba7cd6f41c06b37bed29857bdfaa426a6",
+          "marker": "krea2_wuning_Krea3000（雾宁 侦探）",
+          "filename": "krea2_wuning_Krea3000（雾宁 侦探）.safetensors",
+          "sha256": "2d0dffb1542193c89f7d9f65d8ef4abba7cd6f41c06b37bed29857bdfaa426a6",
+          "enabled": true,
+          "stack_order": 1,
+          "strength_model": 0.62,
+          "strength_clip": 0.68,
+          "source_node_id": "179"
+        },
+        {
+          "model_key": "lora_sha256_3fb3676168c34c7770b007a713dbadfc0ea51d494fe39b61e49cb6ea4691b71e",
+          "marker": "krea2_z3zz4-k2-5_c1-st6000",
+          "filename": "krea2_z3zz4-k2-5_c1-st6000.safetensors",
+          "sha256": "3fb3676168c34c7770b007a713dbadfc0ea51d494fe39b61e49cb6ea4691b71e",
+          "enabled": true,
+          "stack_order": 2,
+          "strength_model": 0.42,
+          "strength_clip": 0.31,
+          "source_node_id": "178"
+        },
+        {
+          "model_key": "lora_sha256_53db93c9d1e05720e8935c6808ddb3b3da8ca256b9a6f15fe7119aff22ccdbd3",
+          "marker": "krea2_Wash1ya0-krea-2-base-epoch-10",
+          "filename": "krea2_Wash1ya0-krea-2-base-epoch-10.safetensors",
+          "sha256": "53db93c9d1e05720e8935c6808ddb3b3da8ca256b9a6f15fe7119aff22ccdbd3",
+          "enabled": true,
+          "stack_order": 3,
+          "strength_model": 0.45,
+          "strength_clip": 0.45,
+          "source_node_id": "178"
+        },
+        {
+          "model_key": "lora_sha256_46a31f9c2f8c077b57744230258e07f9f75166b6b697934e4404c66b49132c1a",
+          "marker": "krea2_SushiSpin-Style",
+          "filename": "krea2_SushiSpin-Style.safetensors",
+          "sha256": "46a31f9c2f8c077b57744230258e07f9f75166b6b697934e4404c66b49132c1a",
+          "enabled": true,
+          "stack_order": 4,
+          "strength_model": 0.47,
+          "strength_clip": 0.31,
+          "source_node_id": "178"
+        },
+        {
+          "model_key": "lora_sha256_2c3119d262a324c114c59ec3fd4e76b28373765d58149c13a84484cf6c149b08",
+          "marker": "krea2_v67NijiOilPainting_v1",
+          "filename": "krea2_v67NijiOilPainting_v1.safetensors",
+          "sha256": "2c3119d262a324c114c59ec3fd4e76b28373765d58149c13a84484cf6c149b08",
+          "enabled": true,
+          "stack_order": 5,
+          "strength_model": 0.63,
+          "strength_clip": 0.57,
+          "source_node_id": "177"
+        },
+        {
+          "model_key": "lora_sha256_1aefbe978371897d2faacd42cb781a3950547e44a2a7cf6d9af962a6b515c0a4",
+          "marker": "krea2_si_(wooupp)_000001000",
+          "filename": "krea2_si_(wooupp)_000001000.safetensors",
+          "sha256": "1aefbe978371897d2faacd42cb781a3950547e44a2a7cf6d9af962a6b515c0a4",
+          "enabled": true,
+          "stack_order": 6,
+          "strength_model": 0.54,
+          "strength_clip": 0.46,
+          "source_node_id": "177"
+        },
+        {
+          "model_key": "lora_sha256_fb2bb2bd9d9abc989e628f4340503fa6d7963663fe133b901bb3e3b17000b350",
+          "marker": "krea2_LP-Light-v1",
+          "filename": "krea2_LP-Light-v1.safetensors",
+          "sha256": "fb2bb2bd9d9abc989e628f4340503fa6d7963663fe133b901bb3e3b17000b350",
+          "enabled": true,
+          "stack_order": 7,
+          "strength_model": 0.4,
+          "strength_clip": 0.4,
+          "source_node_id": "177"
+        }
+      ],
+      "base_models": [
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "krea2_turbo_int8_convrot.safetensors"
+        },
+        {
+          "kind": "text_encoder",
+          "name": "qwen3vl_4b_bf16.safetensors"
+        }
+      ]
+    },
+    {
+      "image_id": "img_56dc5c5db0fd",
+      "ordinal": 2,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/d32799f9d4b33cad4e565e49d4916b3b1454195719.png",
+      "width": 2720,
+      "height": 1536,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_56dc5c5db0fd.webp",
+          "width": 360,
+          "height": 203
+        },
+        "preview": {
+          "path": "media/preview/img_56dc5c5db0fd.webp",
+          "width": 1440,
+          "height": 813
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "An illustration in a clearly hand-drawn style, with linework that feels slightly messy and organic rather than perfectly clean or mechanical. The contours break in places, and the strokes are a little loose and uneven, with occasional overlaps, small wobbles, and minor sketch-like deviations, while the forms remain readable and intentional. Strong directional linework and dense cross-hatching build shadow and texture, with high-contrast rendering. The lighting and shadows transition through smooth gradients and soft shading, so the cross-hatching blends into gradual light-to-dark modeling instead of flat hard-edged shading. The overall quality is a hand-drawn illustration aesthetic with slightly unruly, lively linework combined with smooth gradient lighting and shadow transitions. harsh directional light, bright highlights, deep readable shadows, soft edge at light-shadow boundary. High contrast.\n\nwuning. blue eyes. wuning playing piano, dramatic rim lighting, high contrast, cinematic composition, high visual impact, detailed background, wide-angle perspective, barrel distortion, depth of field.",
+          "source_node_id": "56"
+        }
+      ],
+      "lora_usages": [
+        {
+          "model_key": "lora_sha256_84ec722ddab93f6489c5315bca25de5dd1a7b7ec5045a3c4ce2f97f62e54e8e6",
+          "marker": "Krea2_TextFusion_Refusal_Reduction",
+          "filename": "Krea2_TextFusion_Refusal_Reduction.safetensors",
+          "sha256": "84ec722ddab93f6489c5315bca25de5dd1a7b7ec5045a3c4ce2f97f62e54e8e6",
+          "enabled": true,
+          "stack_order": 0,
+          "strength_model": 1.0,
+          "strength_clip": 1.0,
+          "source_node_id": "179"
+        },
+        {
+          "model_key": "lora_sha256_2d0dffb1542193c89f7d9f65d8ef4abba7cd6f41c06b37bed29857bdfaa426a6",
+          "marker": "krea2_wuning_Krea3000（雾宁 侦探）",
+          "filename": "krea2_wuning_Krea3000（雾宁 侦探）.safetensors",
+          "sha256": "2d0dffb1542193c89f7d9f65d8ef4abba7cd6f41c06b37bed29857bdfaa426a6",
+          "enabled": true,
+          "stack_order": 1,
+          "strength_model": 0.62,
+          "strength_clip": 0.68,
+          "source_node_id": "179"
+        },
+        {
+          "model_key": "lora_sha256_3fb3676168c34c7770b007a713dbadfc0ea51d494fe39b61e49cb6ea4691b71e",
+          "marker": "krea2_z3zz4-k2-5_c1-st6000",
+          "filename": "krea2_z3zz4-k2-5_c1-st6000.safetensors",
+          "sha256": "3fb3676168c34c7770b007a713dbadfc0ea51d494fe39b61e49cb6ea4691b71e",
+          "enabled": true,
+          "stack_order": 2,
+          "strength_model": 0.42,
+          "strength_clip": 0.31,
+          "source_node_id": "178"
+        },
+        {
+          "model_key": "lora_sha256_53db93c9d1e05720e8935c6808ddb3b3da8ca256b9a6f15fe7119aff22ccdbd3",
+          "marker": "krea2_Wash1ya0-krea-2-base-epoch-10",
+          "filename": "krea2_Wash1ya0-krea-2-base-epoch-10.safetensors",
+          "sha256": "53db93c9d1e05720e8935c6808ddb3b3da8ca256b9a6f15fe7119aff22ccdbd3",
+          "enabled": true,
+          "stack_order": 3,
+          "strength_model": 0.45,
+          "strength_clip": 0.45,
+          "source_node_id": "178"
+        },
+        {
+          "model_key": "lora_sha256_46a31f9c2f8c077b57744230258e07f9f75166b6b697934e4404c66b49132c1a",
+          "marker": "krea2_SushiSpin-Style",
+          "filename": "krea2_SushiSpin-Style.safetensors",
+          "sha256": "46a31f9c2f8c077b57744230258e07f9f75166b6b697934e4404c66b49132c1a",
+          "enabled": true,
+          "stack_order": 4,
+          "strength_model": 0.47,
+          "strength_clip": 0.31,
+          "source_node_id": "178"
+        },
+        {
+          "model_key": "lora_sha256_2c3119d262a324c114c59ec3fd4e76b28373765d58149c13a84484cf6c149b08",
+          "marker": "krea2_v67NijiOilPainting_v1",
+          "filename": "krea2_v67NijiOilPainting_v1.safetensors",
+          "sha256": "2c3119d262a324c114c59ec3fd4e76b28373765d58149c13a84484cf6c149b08",
+          "enabled": true,
+          "stack_order": 5,
+          "strength_model": 0.63,
+          "strength_clip": 0.57,
+          "source_node_id": "177"
+        },
+        {
+          "model_key": "lora_sha256_1aefbe978371897d2faacd42cb781a3950547e44a2a7cf6d9af962a6b515c0a4",
+          "marker": "krea2_si_(wooupp)_000001000",
+          "filename": "krea2_si_(wooupp)_000001000.safetensors",
+          "sha256": "1aefbe978371897d2faacd42cb781a3950547e44a2a7cf6d9af962a6b515c0a4",
+          "enabled": true,
+          "stack_order": 6,
+          "strength_model": 0.54,
+          "strength_clip": 0.46,
+          "source_node_id": "177"
+        },
+        {
+          "model_key": "lora_sha256_fb2bb2bd9d9abc989e628f4340503fa6d7963663fe133b901bb3e3b17000b350",
+          "marker": "krea2_LP-Light-v1",
+          "filename": "krea2_LP-Light-v1.safetensors",
+          "sha256": "fb2bb2bd9d9abc989e628f4340503fa6d7963663fe133b901bb3e3b17000b350",
+          "enabled": true,
+          "stack_order": 7,
+          "strength_model": 0.4,
+          "strength_clip": 0.4,
+          "source_node_id": "177"
+        }
+      ],
+      "base_models": [
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "krea2_turbo_int8_convrot.safetensors"
+        },
+        {
+          "kind": "text_encoder",
+          "name": "qwen3vl_4b_bf16.safetensors"
+        }
+      ]
+    }
+  ]
+}
