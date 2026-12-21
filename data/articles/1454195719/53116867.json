@@ -1,0 +1,206 @@
+{
+  "schema_version": "1.0.0",
+  "article_id": "53116867",
+  "author_uid": "1454195719",
+  "title": "Qwen Image 2.1 用5060生成的一些测试图",
+  "url": "https://www.bilibili.com/read/cv53116867",
+  "published_at": "2026-09-21T20:48:43+08:00",
+  "updated_at": "2026-09-21T20:48:43+08:00",
+  "cover_image_id": "img_acf0a49ad9ef",
+  "workflow_image_count": 4,
+  "image_count": 4,
+  "images": [
+    {
+      "image_id": "img_acf0a49ad9ef",
+      "ordinal": 0,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/d24f48680e7608228dd8971894b1ac1f1454195719.png",
+      "width": 2720,
+      "height": 1536,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_acf0a49ad9ef.webp",
+          "width": 360,
+          "height": 203
+        },
+        "preview": {
+          "path": "media/preview/img_acf0a49ad9ef.webp",
+          "width": 1440,
+          "height": 813
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "This is a wide 3D‑rendered modern‑warfare FPS game screenshot, first‑person POV shot. In the lower‑right foreground of frame, player’s hands wearing black tactical gloves hold an M41 assault rifle, mechanical iron sights, handguard and magazine are fully detailed. The scene is ruins of an arctic military base under daytime overcast sky. Snow‑covered base streets stretch out, flanked by damaged concrete barracks, abandoned radar pedestals, broken metal fences, road barricades and weathered military vehicle wrecks. Ground mixes snow and muddy frozen soil, snow edges stained with dust and black oil contamination, broken concrete slabs and metal cover plates partially exposed. Distant low mountain ridges and derelict communication tower stand on background, grey overcast sky overhead, fine snow particles and thin mist floating in air. Lighting is soft diffused daylight from overcast sky, sufficient overall brightness without harsh highlights, overall cool blue‑grey low‑saturation colour palette. Real‑time game rendering, physically‑based materials: snow texture, rough concrete, corroded metal and dust textures are clearly visible for all buildings, ground and firearm. Semi‑transparent military‑style HUD interface overlaid on top layer of picture, dark‑grey semi‑transparent background panel, thin white sans‑serif font and thin‑line icons, HUD elements do not obscure main body of the rifle. Tiny solid white crosshair sits at exact centre of screen. At lower‑left area of frame is UI panel: text reads \"护甲\", number \"75\", segmented white armor progress bar, 75 percent filled, three‑quarters of bar occupied by white fill, remaining one‑quarter empty. Lower‑right weapon info panel: small M41 weapon icon on top, text label \"M41\" beside icon; second line displays number \"30\", text \"AUTO\", number \"120\"; third line has two item icons: flashbang grenade and hand grenade. Upper‑right corner features small rectangular mission hint box with text content \"前往撤离点\". All UI elements are neatly laid out with correct character content. The overall composition maintains game‑screen realism, cold desolate atmosphere of abandoned polar military site.",
+          "source_node_id": "459:452"
+        },
+        {
+          "role": "negative",
+          "text": "UI distortion, garbled text, wrong characters, broken icons, deformed hands, incorrect gun model, overexposure, high saturation, warm tone, cartoon style, oil painting, blurry image, watermark, gore, armor bar fully filled, armor bar almost empty",
+          "source_node_id": "459:452"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "vae",
+          "name": "qwen_image_2.1_vae_bf16.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "qwen_image_2.1_bf16.safetensors"
+        },
+        {
+          "kind": "text_encoder",
+          "name": "qwen3vl_8b_bf16.safetensors"
+        }
+      ]
+    },
+    {
+      "image_id": "img_c73ad0b1b913",
+      "ordinal": 1,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/3be07ecc2c2e2438c0bc4025c2a16ddb1454195719.png",
+      "width": 2048,
+      "height": 2048,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_c73ad0b1b913.webp",
+          "width": 360,
+          "height": 360
+        },
+        "preview": {
+          "path": "media/preview/img_c73ad0b1b913.webp",
+          "width": 1440,
+          "height": 1440
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "Documentary rally‑on‑site photography, 1:1 aspect ratio, 85mm lens, shutter speed 1/125s, subtle film grain. Blue Subaru Impreza GC8 rally car as the main subject of frame, high‑speed drifting through a bend on a closed‑city‑street rally stage. Large red‑and‑white outlined number \"44\" on car side, bold uppercase white \"SUBARU\" printed on the hood, tall white rally rear wing, gold BBS rally wheels with tyre wear marks, golden five‑point‑star decals decorating the car side. Asphalt city‑street bend for closed competition track, rigid crash barrier on outer curve, distant silhouette of urban buildings, no civilian vehicles. Thick milky‑white tyre‑smoke billows from drifting rear wheels, smoke trails and flows backward along ground; fine rubber debris splattered from tyres. Slight suspension compression under impact, motion blur for environment while vehicle body remains sharp. Overcast diffused natural light, cold low‑saturation tone, real‑camera dynamic range, authentic on‑site urban street rally shooting texture. Only keep the car’s original painted graphics and text, no billboards, no street signs, no pedestrians, no traffic lights.",
+          "source_node_id": "459:452"
+        },
+        {
+          "role": "negative",
+          "text": "Documentary rally‑on‑site photography, 1:1 aspect ratio, 85mm lens, shutter speed 1/125s, subtle film grain. Blue Subaru Impreza GC8 rally car as the main subject of frame, high‑speed drifting through a bend on a closed‑city‑street rally stage. Large red‑and‑white outlined number \"44\" on car side, bold uppercase white \"SUBARU\" printed on the hood, tall white rally rear wing, gold BBS rally wheels with tyre wear marks, golden five‑point‑star decals decorating the car side. Asphalt city‑street bend for closed competition track, rigid crash barrier on outer curve, distant silhouette of urban buildings, no civilian vehicles. Thick milky‑white tyre‑smoke billows from drifting rear wheels, smoke trails and flows backward along ground; fine rubber debris splattered from tyres. Slight suspension compression under impact, motion blur for environment while vehicle body remains sharp. Overcast diffused natural light, cold low‑saturation tone, real‑camera dynamic range, authentic on‑site urban street rally shooting texture. Only keep the car’s original painted graphics and text, no billboards, no street signs, no pedestrians, no traffic lights.",
+          "source_node_id": "459:452"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "vae",
+          "name": "qwen_image_2.1_vae_bf16.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "qwen_image_2.1_bf16.safetensors"
+        },
+        {
+          "kind": "text_encoder",
+          "name": "qwen3vl_8b_bf16.safetensors"
+        }
+      ]
+    },
+    {
+      "image_id": "img_e6936668ace4",
+      "ordinal": 2,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/9952ded125cad50a0b300b0dadc2e1c41454195719.png",
+      "width": 2720,
+      "height": 1536,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_e6936668ace4.webp",
+          "width": 360,
+          "height": 203
+        },
+        "preview": {
+          "path": "media/preview/img_e6936668ace4.webp",
+          "width": 1440,
+          "height": 813
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "Realistic photograph, first-person on-board subjective POV, right-hand drive car looking out through the front windshield, simulating a low-speed dashcam and passenger smartphone snapshot. Scene: a quiet residential street in Tokyo, Japan, lined with tall Somei Yoshino cherry trees in full bloom, pale pink and white flowers, branches arching over the road, dense petals, a few scattered petals slowly falling in the air. Clear light blue sky, spring morning between 9 and 10 AM, soft natural daylight, sunlight filtering through branches, creating dappled shadows on the road. Dark gray asphalt with clear white lane markings, white dashed lane dividers, and orange-yellow road box markings. Typical Tokyo residential two-way street, Japan left-hand traffic rule, right-hand drive driver perspective, own driving lane located on the left side of the image center axis, white center line located slightly right of center, oncoming lane to the right of the center line. Near the left-front intersection: red inverted triangular yield sign with white inner background and bold black Japanese text “止まれ”, below it a small white auxiliary sign with black text “前方”. At the right-side side road entrance: circular red no-entry sign with a white horizontal bar, beside it a small white sign with black text “進入禁止”. In the left distance: rectangular blue one-way sign with white text “一方通行” and a right-pointing arrow. In the right distance: yellow-and-black road narrowing warning sign, beside it a small auxiliary sign with text “道幅減少”. All traffic signs use bold sans-serif Japanese road sign font, mounted on gray metal poles, distant signs slightly softened but core text readable. An oncoming black kei car is visible far ahead in the opposite lane. Parked cars line both shoulders: left side has a light silver-gray Japanese hatchback, farther away a white van and other family vehicles; right side has a large white luxury SUV near the foreground, followed by a white sedan and more parked cars in the distance. Both sides show old multi-story apartment buildings with off-white walls, low fences, dark green bushes, gray concrete utility poles, and overhead black power lines. Road converges strongly from the bottom of the frame toward the distant center, creating deep perspective and spatial depth. Natural low-speed motion blur from the vehicle, with nearby parked cars, utility poles, road markings, and buildings showing slight horizontal and forward drag; mid-distance vehicle outlines remain relatively clear but have soft motion sensation; blur gradient from strong near foreground to clearer distance, authentic urban dashcam texture. Subtle handheld-like camera shake, minor edge distortion, faint windshield reflections, falling cherry petals, visible bark texture, building walls, and power line details. Video still quality, not a polished commercial shot. 24mm wide-angle lens, weak depth of field, rich environmental detail, restrained low saturation, soft spring atmosphere, natural realistic shadows.\n",
+          "source_node_id": "459:452"
+        },
+        {
+          "role": "negative",
+          "text": "Realistic photograph, first-person on-board subjective POV, right-hand drive car looking out through the front windshield, simulating a low-speed dashcam and passenger smartphone snapshot. Scene: a quiet residential street in Tokyo, Japan, lined with tall Somei Yoshino cherry trees in full bloom, pale pink and white flowers, branches arching over the road, dense petals, a few scattered petals slowly falling in the air. Clear light blue sky, spring morning between 9 and 10 AM, soft natural daylight, sunlight filtering through branches, creating dappled shadows on the road. Dark gray asphalt with clear white lane markings, white dashed lane dividers, and orange-yellow road box markings. Typical Tokyo residential two-way street, Japan left-hand traffic rule, right-hand drive driver perspective, own driving lane located on the left side of the image center axis, white center line located slightly right of center, oncoming lane to the right of the center line. Near the left-front intersection: red inverted triangular yield sign with white inner background and bold black Japanese text “止まれ”, below it a small white auxiliary sign with black text “前方”. At the right-side side road entrance: circular red no-entry sign with a white horizontal bar, beside it a small white sign with black text “進入禁止”. In the left distance: rectangular blue one-way sign with white text “一方通行” and a right-pointing arrow. In the right distance: yellow-and-black road narrowing warning sign, beside it a small auxiliary sign with text “道幅減少”. All traffic signs use bold sans-serif Japanese road sign font, mounted on gray metal poles, distant signs slightly softened but core text readable. An oncoming black kei car is visible far ahead in the opposite lane. Parked cars line both shoulders: left side has a light silver-gray Japanese hatchback, farther away a white van and other family vehicles; right side has a large white luxury SUV near the foreground, followed by a white sedan and more parked cars in the distance. Both sides show old multi-story apartment buildings with off-white walls, low fences, dark green bushes, gray concrete utility poles, and overhead black power lines. Road converges strongly from the bottom of the frame toward the distant center, creating deep perspective and spatial depth. Natural low-speed motion blur from the vehicle, with nearby parked cars, utility poles, road markings, and buildings showing slight horizontal and forward drag; mid-distance vehicle outlines remain relatively clear but have soft motion sensation; blur gradient from strong near foreground to clearer distance, authentic urban dashcam texture. Subtle handheld-like camera shake, minor edge distortion, faint windshield reflections, falling cherry petals, visible bark texture, building walls, and power line details. Video still quality, not a polished commercial shot. 24mm wide-angle lens, weak depth of field, rich environmental detail, restrained low saturation, soft spring atmosphere, natural realistic shadows.\n",
+          "source_node_id": "459:452"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "vae",
+          "name": "qwen_image_2.1_vae_bf16.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "qwen_image_2.1_bf16.safetensors"
+        },
+        {
+          "kind": "text_encoder",
+          "name": "qwen3vl_8b_bf16.safetensors"
+        }
+      ]
+    },
+    {
+      "image_id": "img_097cc5dfbcdc",
+      "ordinal": 3,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/1ec76e50c118bc9e54a685aec32bea721454195719.png",
+      "width": 1664,
+      "height": 2496,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_097cc5dfbcdc.webp",
+          "width": 360,
+          "height": 540
+        },
+        "preview": {
+          "path": "media/preview/img_097cc5dfbcdc.webp",
+          "width": 1440,
+          "height": 2160
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "{\"rewritten_prompt\": \"This is a vertical Soviet‑era propaganda poster, retro lithograph flat graphic art, 1940s soviet print aesthetic, coarse paper grain, slight offset‑print imperfection, subtle aged yellowed paper texture. The background palette is dominated by deep crimson red, burnt ochre, dark golden yellow and charcoal black, large flat colour blocks with minimal soft gradient, bold thick black contour lines. Across the top band of frame, a huge bold geometric sans‑serif headline centered at top reads \"ВПЕРЁД К ПОБЕДЕ\", dark golden colour, large font size, printed lithograph lettering integrated into poster surface. The central area of frame features united worker‑peasant‑red‑army group, a sturdy industrial worker on left raising hammer high with both hands, a peasant beside him holding sickle firmly, red army soldier standing on right lifting fluttering red banner. Their facial expressions are resolute and determined, gazing toward distant horizon. Foreground decoration along left and right edges consists of wheat ears and gear outlines. In far background, silhouettes of factory chimneys and collective farm fields, a large red rising sun glowing at horizon line. No secondary subtitle, no chinese characters, no extra slogans, no stray text, no watermarks or signatures appear anywhere in picture. Lighting is hard flat print illumination, strong contrast between colour blocks, no photographic shading or soft depth‑of‑field effect. The overall composition is symmetrical and imposing, heroic revolutionary mood, powerful solemn propaganda visual style.\", \"wh_ratio\": \"2:3\"}",
+          "source_node_id": "459:452"
+        },
+        {
+          "role": "negative",
+          "text": "{\"rewritten_prompt\": \"This is a vertical Soviet‑era propaganda poster, retro lithograph flat graphic art, 1940s soviet print aesthetic, coarse paper grain, slight offset‑print imperfection, subtle aged yellowed paper texture. The background palette is dominated by deep crimson red, burnt ochre, dark golden yellow and charcoal black, large flat colour blocks with minimal soft gradient, bold thick black contour lines. Across the top band of frame, a huge bold geometric sans‑serif headline centered at top reads \"ВПЕРЁД К ПОБЕДЕ\", dark golden colour, large font size, printed lithograph lettering integrated into poster surface. The central area of frame features united worker‑peasant‑red‑army group, a sturdy industrial worker on left raising hammer high with both hands, a peasant beside him holding sickle firmly, red army soldier standing on right lifting fluttering red banner. Their facial expressions are resolute and determined, gazing toward distant horizon. Foreground decoration along left and right edges consists of wheat ears and gear outlines. In far background, silhouettes of factory chimneys and collective farm fields, a large red rising sun glowing at horizon line. No secondary subtitle, no chinese characters, no extra slogans, no stray text, no watermarks or signatures appear anywhere in picture. Lighting is hard flat print illumination, strong contrast between colour blocks, no photographic shading or soft depth‑of‑field effect. The overall composition is symmetrical and imposing, heroic revolutionary mood, powerful solemn propaganda visual style.\", \"wh_ratio\": \"2:3\"}",
+          "source_node_id": "459:452"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "vae",
+          "name": "qwen_image_2.1_vae_bf16.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "qwen_image_2.1_bf16.safetensors"
+        },
+        {
+          "kind": "text_encoder",
+          "name": "qwen3vl_8b_bf16.safetensors"
+        }
+      ]
+    }
+  ]
+}

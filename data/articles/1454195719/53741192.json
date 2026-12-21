@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0.0",
+  "article_id": "53741192",
+  "author_uid": "1454195719",
+  "title": "【Anima】一种平涂画风",
+  "url": "https://www.bilibili.com/read/cv53741192",
+  "published_at": "2026-11-03T18:28:13+08:00",
+  "updated_at": "2026-11-03T18:28:13+08:00",
+  "cover_image_id": "img_b5f5419f8d43",
+  "workflow_image_count": 2,
+  "image_count": 2,
+  "images": [
+    {
+      "image_id": "img_b5f5419f8d43",
+      "ordinal": 0,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/e75ac2df0cdf2df6d45a362308ef4a891454195719.png",
+      "width": 1760,
+      "height": 2368,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_b5f5419f8d43.webp",
+          "width": 360,
+          "height": 484
+        },
+        "preview": {
+          "path": "media/preview/img_b5f5419f8d43.webp",
+          "width": 1440,
+          "height": 1937
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "suomingwuwa, 1girl, solo, Suoming \\(Wuthering Waves\\), dark red hair, long twintails, double bun, ahoge, blunt bangs, red eyes, lock-shaped pupils, red eyeshadow, gold hairband, gold bell hair ornament, black choker, black and red Chinese-style dress, sleeveless, gold floral embroidery, lock motifs on accessories, black capelet on shoulders, detached black sleeves, black bridal gauntlets, elbow gloves, black boots,\n\nlow angle, worm's-eye view, half-body shot, looking down at viewer, calm aloof expression, slight frown, holding a giant mechanical umbrella over shoulder, open umbrella canopy, metallic lock clasps, chains hanging from umbrella ribs, one hand on hip,\n\nink wash background, red ink splash, drifting mist, faint electro sparks, thunder motifs, dark crimson and black color palette, Chinese fantasy atmosphere, negative space, centered@si_wooupp, flat color, thick_outlines, newest",
+          "source_node_id": "79"
+        },
+        {
+          "role": "negative",
+          "text": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, low quality, worst quality, blurry, bad anatomy, extra limbs, deformed, watermark, text, signature, bareness, artifacts, hands, copyrights name, jpeg_artifacts, scan_artifacts, bad hands, missing fingers, extra digit, fewer digits, artistic error, ye-pop, deviantart, logo, patreon logo, blurry",
+          "source_node_id": "77"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "text_encoder",
+          "name": "qwen_3_06b_base.safetensors"
+        },
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "anima_rinFlanimeAnima_v14_pruned_fp16.safetensors"
+        }
+      ]
+    },
+    {
+      "image_id": "img_1e68e6882504",
+      "ordinal": 1,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/ce737759768486180ea2dfd0d0b46c5b1454195719.png",
+      "width": 1760,
+      "height": 2368,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_1e68e6882504.webp",
+          "width": 360,
+          "height": 484
+        },
+        "preview": {
+          "path": "media/preview/img_1e68e6882504.webp",
+          "width": 1440,
+          "height": 1937
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "si \\(arknights: endfield\\), 1girl, solo, long light green hair, black streak in hair, double buns, low twintails, ahoge, blue eyes, red eyeliner, long earrings, pointed ears, black-and-gold dragon antlers, white sleeveless dress, blue stripe accents, detached black sleeves, chest jewelry, close-up of the face, finger_to_cheek, (cheek_poking:1.5), pov, looking at viewer, blush, :t, squiggle, annoyed, v-shaped_eyebrows, crossed_arms, sweatdrop@si_wooupp, flat color, thick_outlines, newest",
+          "source_node_id": "79"
+        },
+        {
+          "role": "negative",
+          "text": "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia, low quality, worst quality, blurry, bad anatomy, extra limbs, deformed, watermark, text, signature, bareness, artifacts, hands, copyrights name, jpeg_artifacts, scan_artifacts, bad hands, missing fingers, extra digit, fewer digits, artistic error, ye-pop, deviantart, logo, patreon logo, blurry",
+          "source_node_id": "77"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "text_encoder",
+          "name": "qwen_3_06b_base.safetensors"
+        },
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "anima_rinFlanimeAnima_v14_pruned_fp16.safetensors"
+        }
+      ]
+    }
+  ]
+}

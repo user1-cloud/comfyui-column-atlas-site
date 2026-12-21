@@ -1,0 +1,210 @@
+{
+  "schema_version": "1.0.0",
+  "article_id": "53056153",
+  "author_uid": "1454195719",
+  "title": "跑的一些图",
+  "url": "https://www.bilibili.com/read/cv53056153",
+  "published_at": "2026-09-17T23:21:06+08:00",
+  "updated_at": "2026-09-17T23:21:06+08:00",
+  "cover_image_id": "img_12aacf4e2901",
+  "workflow_image_count": 4,
+  "image_count": 4,
+  "images": [
+    {
+      "image_id": "img_12aacf4e2901",
+      "ordinal": 0,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/cddb1a4a209563b0d38a738a1d0e4d7a1454195719.png",
+      "width": 1680,
+      "height": 2240,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_12aacf4e2901.webp",
+          "width": 360,
+          "height": 480
+        },
+        "preview": {
+          "path": "media/preview/img_12aacf4e2901.webp",
+          "width": 1440,
+          "height": 1920
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "1girl, tactical, hair over one eye, bored tired expression, visible mouth, assault rifle, holding walkie‑talkie, rifle muzzle pointed downwards, cold toned color grading, desaturated blue violet palette, low saturation, dim ambient light, soft shadow, gloomy atmosphere, background of wall, cracked concrete walls, damaged metal fence, cold blue dusk, faint fog, desaturated background, shallow depth of field, manga panel",
+          "source_node_id": "165"
+        },
+        {
+          "role": "positive",
+          "text": "(z3zz:1.07), (mochizuki_kei:0.93), (kogecha_\\(cogecha\\):0.81), (dojirou:0.75), (tianliang_duohe_fangdongye:0.68), (hyde_\\(tabakko\\):0.61), (bee_\\(deadflow\\):0.5), (ningen_mame:0.4), (houkisei:0.3), (ciloranko:0.2), (ask_\\(askziye\\):0.1), (mt5_014:0.1), (sho_\\(sho_lwlw\\):0.1), (shirou_masamune:0.1), (gagaimo:0.1), (oharu_chan:0.1), (amesui:0.1), masterpiece, best quality, anime illustration, cel shading, flat color, painterly_sketch, high contrast, clean_lineart, vibrant yet moody color, varied line weight",
+          "source_node_id": "304"
+        },
+        {
+          "role": "negative",
+          "text": "bad quality,worst quality,worst detail,sketch,censor, logo, watermark,\n, nsfw, 1girl",
+          "source_node_id": "153"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "checkpoint",
+          "name": "wailllustriousSDXL_v170.safetensors"
+        },
+        {
+          "kind": "text_encoder",
+          "name": "CLIP-ViT-H-14-laion2B-s32B-b79K.safetensors"
+        }
+      ]
+    },
+    {
+      "image_id": "img_a2e1898ed7d0",
+      "ordinal": 1,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/6e76a35e07a4a99d9ffb6598b7e9aa231454195719.png",
+      "width": 1680,
+      "height": 2240,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_a2e1898ed7d0.webp",
+          "width": 360,
+          "height": 480
+        },
+        "preview": {
+          "path": "media/preview/img_a2e1898ed7d0.webp",
+          "width": 1440,
+          "height": 1920
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "1girl, tactical, hair over one eye, bored tired expression, visible mouth, assault rifle, holding walkie‑talkie, rifle muzzle pointed downwards, cold toned color grading, desaturated blue violet palette, low saturation, dim ambient light, soft shadow, gloomy atmosphere, background of wall, cracked concrete walls, damaged metal fence, cold blue dusk, faint fog, desaturated background, shallow depth of field, manga panel",
+          "source_node_id": "165"
+        },
+        {
+          "role": "positive",
+          "text": "(z3zz:1.07), (mochizuki_kei:0.93), (kogecha_\\(cogecha\\):0.81), (dojirou:0.75), (tianliang_duohe_fangdongye:0.68), (hyde_\\(tabakko\\):0.61), (bee_\\(deadflow\\):0.5), (ningen_mame:0.4), (houkisei:0.3), (ciloranko:0.2), (ask_\\(askziye\\):0.1), (mt5_014:0.1), (sho_\\(sho_lwlw\\):0.1), (shirou_masamune:0.1), (gagaimo:0.1), (oharu_chan:0.1), (amesui:0.1), masterpiece, best quality, anime illustration, cel shading, flat color, painterly_sketch, high contrast, clean_lineart, vibrant yet moody color, varied line weight",
+          "source_node_id": "304"
+        },
+        {
+          "role": "negative",
+          "text": "bad quality,worst quality,worst detail,sketch,censor, logo, watermark,\n, nsfw, 1girl",
+          "source_node_id": "153"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "checkpoint",
+          "name": "wailllustriousSDXL_v170.safetensors"
+        },
+        {
+          "kind": "text_encoder",
+          "name": "CLIP-ViT-H-14-laion2B-s32B-b79K.safetensors"
+        }
+      ]
+    },
+    {
+      "image_id": "img_e8f56c451a2a",
+      "ordinal": 2,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/b3308948b2f4dbaf6443ade4b53ec75a1454195719.png",
+      "width": 2240,
+      "height": 1680,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_e8f56c451a2a.webp",
+          "width": 360,
+          "height": 270
+        },
+        "preview": {
+          "path": "media/preview/img_e8f56c451a2a.webp",
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "1girl, tactical outfit, bulletproof vest, short messy blue hair, hair over one eye, bored tired expression, visible mouth, solo, no other people, close-up portrait, head and shoulders framing, shallow depth of field, face as absolute focus, subtle three-quarter angle, looking slightly downward or forward with indifferent tired gaze, soft but directional side light cutting across one side of the face, cool blue-violet shadows, desaturated anime style, abandoned corridor background blurred, minimal visible debris, quiet gloomy atmosphere, subtle film grain, sharp details in hair and eyess",
+          "source_node_id": "165"
+        },
+        {
+          "role": "positive",
+          "text": "(artist:z3zz:1), (mochizuki_kei:0.93), (kogecha_\\(cogecha\\):0.81), (dojirou:0.75), (tianliang_duohe_fangdongye:0.68), (hyde_\\(tabakko\\):0.61), (bee_\\(deadflow\\):0.5), (ningen_mame:0.4), (houkisei:0.3), (ciloranko:0.2), (ask_\\(askziye\\):0.1), (mt5_014:0.1), (sho_\\(sho_lwlw\\):0.1), (shirou_masamune:0.1), (gagaimo:0.1), (oharu_chan:0.1), (amesui:0.1), masterpiece, best quality, anime illustration, cel shading, flat color, painterly_sketch, high contrast, clean_lineart, vibrant yet moody color, varied line weight",
+          "source_node_id": "304"
+        },
+        {
+          "role": "negative",
+          "text": "bad quality,worst quality,worst detail,sketch,censor, logo, watermark, text\n, nsfw,",
+          "source_node_id": "153"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "checkpoint",
+          "name": "wailllustriousSDXL_v170.safetensors"
+        },
+        {
+          "kind": "text_encoder",
+          "name": "CLIP-ViT-H-14-laion2B-s32B-b79K.safetensors"
+        }
+      ]
+    },
+    {
+      "image_id": "img_905492ad15a2",
+      "ordinal": 3,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/d6d205454791e37746d3609258e97c6e1454195719.png",
+      "width": 2424,
+      "height": 1368,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_905492ad15a2.webp",
+          "width": 360,
+          "height": 203
+        },
+        "preview": {
+          "path": "media/preview/img_905492ad15a2.webp",
+          "width": 1440,
+          "height": 813
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "dutch angle, 1girl, solo, blue eyes, blue hair, tactical outfit, bulletproof vest, short messy blue hair, strong chiaroscuro on the face, hair over one eye, solo character, close-up portrait, head and shoulders, aiming a handgun, pistol held in both hands at eye level, arms extended forward, intense concentration, furrowed brows, one visible sharp eye, focused along the barrel, pressed thin lips, tense jaw, cool blue-violet tone, low saturation, hard directional side lighting, blurred abandoned concrete corridor background, shallow depth of field, combat atmosphere, anime illustration, subtle film grain",
+          "source_node_id": "165"
+        },
+        {
+          "role": "positive",
+          "text": "(artist:z3zz:1), (mochizuki_kei:0.93), (kogecha_\\(cogecha\\):0.81), (dojirou:0.75), (tianliang_duohe_fangdongye:0.68), (hyde_\\(tabakko\\):0.61), (bee_\\(deadflow\\):0.5), (ningen_mame:0.4), (houkisei:0.3), (ciloranko:0.2), (ask_\\(askziye\\):0.1), (mt5_014:0.1), (sho_\\(sho_lwlw\\):0.1), (shirou_masamune:0.1), (gagaimo:0.1), (oharu_chan:0.1), (amesui:0.1), masterpiece, best quality, anime illustration, cel shading, flat color, painterly_sketch, high contrast, clean_lineart, vibrant yet moody color, varied line weight",
+          "source_node_id": "304"
+        },
+        {
+          "role": "negative",
+          "text": "bad quality,worst quality,worst detail,sketch,censor, logo, watermark, text\n, nsfw,",
+          "source_node_id": "153"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "checkpoint",
+          "name": "wailllustriousSDXL_v170.safetensors"
+        },
+        {
+          "kind": "text_encoder",
+          "name": "CLIP-ViT-H-14-laion2B-s32B-b79K.safetensors"
+        }
+      ]
+    }
+  ]
+}

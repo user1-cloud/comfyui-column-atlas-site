@@ -2,73 +2,106 @@
   "schema_version": "1.0.0",
   "models": [
     {
-      "model_key": "lora_name_film-grain-xl",
+      "model_key": "lora_sha256_51e0ca81da158334a9c7148a1e6d38dbc70e0f3678c657a2534e764eb6a4c460",
       "kind": "lora",
-      "marker": "film-grain-xl",
-      "local_filename": null,
-      "sha256": null,
-      "local_status": "not_checked",
+      "marker": "Robertlu1021_endministrator_(arknights)_v2.0_epoch_10",
+      "local_filename": "Robertlu1021_endministrator_(arknights)_v2.0_epoch_10.safetensors",
+      "sha256": "51e0ca81da158334a9c7148a1e6d38dbc70e0f3678c657a2534e764eb6a4c460",
+      "local_status": "present",
       "civitai_status": "not_checked",
       "civitai": null,
       "usages": [
         {
-          "author_uid": "900000000001",
-          "article_id": "1000001",
-          "image_id": "img_16ad41f843fd",
-          "strength_model": 0.8,
-          "strength_clip": 0.6
-        },
-        {
-          "author_uid": "900000000001",
-          "article_id": "1000001",
-          "image_id": "img_ff35e4e993da",
+          "author_uid": "1454195719",
+          "article_id": "52866948",
+          "image_id": "img_6bee1d4682dc",
           "strength_model": 0.5,
-          "strength_clip": 0.5
+          "strength_clip": 0.54
         },
         {
-          "author_uid": "900000000002",
-          "article_id": "1000002",
-          "image_id": "img_95c77601eee3",
-          "strength_model": 1.0,
-          "strength_clip": 1.0
+          "author_uid": "1454195719",
+          "article_id": "52866948",
+          "image_id": "img_6bee1d4682dc",
+          "strength_model": 0.43,
+          "strength_clip": 0.49
         }
       ]
     },
     {
-      "model_key": "lora_name_neon-lights",
+      "model_key": "lora_sha256_0e4a194eb6f7e3e6b75fe62bffeec0d3d9ae9917862712f9b0e1e8957f8920c9",
       "kind": "lora",
-      "marker": "neon-lights",
-      "local_filename": null,
-      "sha256": null,
-      "local_status": "not_checked",
+      "marker": "Robertlu1021_perlica_(arknights)_v2.0_epoch_10",
+      "local_filename": "Robertlu1021_perlica_(arknights)_v2.0_epoch_10.safetensors",
+      "sha256": "0e4a194eb6f7e3e6b75fe62bffeec0d3d9ae9917862712f9b0e1e8957f8920c9",
+      "local_status": "present",
       "civitai_status": "not_checked",
       "civitai": null,
       "usages": [
         {
-          "author_uid": "900000000001",
-          "article_id": "1000001",
-          "image_id": "img_16ad41f843fd",
-          "strength_model": 0.6,
-          "strength_clip": 0.6
+          "author_uid": "1454195719",
+          "article_id": "52866948",
+          "image_id": "img_7891ccba74ec",
+          "strength_model": 0.5,
+          "strength_clip": 0.54
+        },
+        {
+          "author_uid": "1454195719",
+          "article_id": "52866948",
+          "image_id": "img_7891ccba74ec",
+          "strength_model": 0.43,
+          "strength_clip": 0.49
         }
       ]
     },
     {
-      "model_key": "lora_name_unlisted-style",
+      "model_key": "lora_sha256_e3d8e6c439cbc80e709f0818ab1b1b87954c78e261f5da941e6cef039ac01a07",
       "kind": "lora",
-      "marker": "unlisted-style",
-      "local_filename": null,
-      "sha256": null,
-      "local_status": "not_checked",
+      "marker": "Robertlu1021_Si_arknights_for_illustrious_v0_1_epoch_10",
+      "local_filename": "Robertlu1021_Si_arknights_for_illustrious_v0_1_epoch_10.safetensors",
+      "sha256": "e3d8e6c439cbc80e709f0818ab1b1b87954c78e261f5da941e6cef039ac01a07",
+      "local_status": "present",
       "civitai_status": "not_checked",
       "civitai": null,
       "usages": [
         {
-          "author_uid": "900000000001",
-          "article_id": "1000001",
-          "image_id": "img_ff35e4e993da",
-          "strength_model": 1.0,
-          "strength_clip": 1.0
+          "author_uid": "1454195719",
+          "article_id": "52866948",
+          "image_id": "img_2bc5bf0b46ce",
+          "strength_model": 0.86,
+          "strength_clip": 0.82
+        },
+        {
+          "author_uid": "1454195719",
+          "article_id": "52866948",
+          "image_id": "img_2bc5bf0b46ce",
+          "strength_model": 0.78,
+          "strength_clip": 0.74
+        }
+      ]
+    },
+    {
+      "model_key": "lora_sha256_15571cf06273d2c252fac75afe55d09707b860b2b42c59d1973d06598e00b26c",
+      "kind": "lora",
+      "marker": "typhoeus_illustrious_v1",
+      "local_filename": "typhoeus_illustrious_v1.safetensors",
+      "sha256": "15571cf06273d2c252fac75afe55d09707b860b2b42c59d1973d06598e00b26c",
+      "local_status": "present",
+      "civitai_status": "not_checked",
+      "civitai": null,
+      "usages": [
+        {
+          "author_uid": "1454195719",
+          "article_id": "52866948",
+          "image_id": "img_4910c1d1df70",
+          "strength_model": 0.94,
+          "strength_clip": 0.9
+        },
+        {
+          "author_uid": "1454195719",
+          "article_id": "52866948",
+          "image_id": "img_4910c1d1df70",
+          "strength_model": 0.88,
+          "strength_clip": 0.85
         }
       ]
     }

@@ -1,52 +1,46 @@
-# ComfyUI 专栏图鉴
+# ComfyUI 专栏图鉴（纯本地版）
 
-A static ComfyUI column atlas generated from public Bilibili columns. Site scope, UIDs, locales and base path are read from `atlas.yaml`, `site.config.yaml` and `template.lock.json`; the generic frontend and scripts live in the template repository.
+本站是一个纯本地的静态图鉴：从隔壁预爬取的专栏归档目录读取 `清单.json` 与 `专栏.md` / `正文_XX.png`，在本机完成元数据解析、模型匹配、WebP 预览图生成与静态构建。除专栏与图片的来源链接外，运行过程不访问 B 站、不需要 Cookie、不调用任何 B 站接口，也不访问 CivitAI。
 
-- Template repository: `user1-cloud/comfyui-column-atlas-template`
-- Locked template ref: `v1.0.0`
+## 配置
 
-## Repository layout
+- `atlas.yaml`：公开配置（数据输出目录、媒体尺寸、模型匹配等）。
+- `atlas.local.yaml`（已 gitignore）：本机配置，包含预爬取归档目录 `sources.local.root` 与 `models.comfyui_root`。
+- `site.config.yaml`：站点标题、语言与子路径 `base: /comfyui-column-atlas-site/`（本地预览时该路径同样可访问）。
 
-| Path | Purpose |
-| --- | --- |
-| `atlas.yaml` | Public collection configuration: UIDs, fetch policy, output paths, media rules. |
-| `site.config.yaml` | Public site metadata: title, description, locales, base path. |
-| `template.lock.json` | Template repository and tag/commit used by Actions and local builds. |
-| `content/<locale>/about.md` | Site-level copy for each locale. |
-| `data/` | Generated, sanitized public JSON (committed). |
-| `public/media/` | Generated thumbnails and previews only (committed). |
-| `state/` | Public-safe incremental state: hashes, matches, column summaries (committed). |
-| `dist/` | Static site build output (ignored). |
+可用环境变量 `ATLAS_LOCAL_ROOT` 临时覆盖归档目录。
 
-Private files that must never be committed: `atlas.local.yaml`, `.env`, `.cache/`, `.originals/`, `logs/`, `.venv/`, `.atlas-template/`.
+## 本地构建
 
-## Updating data
-
-Local machine (from this repository):
+模板仓库与本仓库同级（`..\comfyui-column-atlas-template`）：
 
 ```powershell
-# 1. Install the locked template next to this repository (or pass --template-dir).
-# 2. Run update, validation and static build:
-atlas update --config atlas.yaml
-atlas validate --config atlas.yaml
-atlas build --config atlas.yaml --template-dir ..\comfyui-column-atlas-template
-atlas privacy-scan --root . --config atlas.yaml
+$atlas = "..\comfyui-column-atlas-template\.venv\Scripts\atlas.exe"
+& $atlas update --config atlas.yaml
+& $atlas validate --config atlas.yaml
+& $atlas build --config atlas.yaml --template-dir ..\comfyui-column-atlas-template
+& $atlas privacy-scan --root . --config atlas.yaml
 ```
 
-Optional credentials are injected through environment variables only (`BILIBILI_COOKIE`, `CIVITAI_TOKEN`); they never belong in YAML or commits. Without a cookie the updater tries public access first and degrades to cached data when Bilibili rejects the request.
+构建结果在 `dist/`，可用任意静态文件服务器本地打开，例如访问 `http://localhost:4321/comfyui-column-atlas-site/`：
+
+```powershell
+python -m http.server 4321 --directory dist
+```
+
+## 目录说明
+
+| 路径 | 用途 |
+| --- | --- |
+| `data/` | 生成的脱敏公开 JSON（本机生成，不依赖 Actions） |
+| `public/media/` | 生成的缩略图与预览图 |
+| `state/` | 增量状态 |
+| `.cache/`、`.originals/`、`logs/`、`dist/` | 本地缓存、原图、日志与构建产物（已忽略） |
 
 ## GitHub Actions
 
-- `validate.yml`: runs on pull requests with no secrets. Validates config, data schema, media, frontend tests, static build and privacy scan.
-- `update-data.yml`: manual or scheduled update. Injects optional secrets, runs update + validation + privacy scan, and commits only `data/`, `state/`, `public/media/` using the GitHub Actions bot identity.
-- `deploy-pages.yml`: builds and deploys the static site from `main` after validation. Only `dist/` is uploaded to Pages.
+仅保留 `validate.yml`（校验已提交的本地数据与构建）和 `deploy-pages.yml`（把 `dist/` 部署到 GitHub Pages）；不再包含任何抓取或定时更新任务，数据更新仍然完全在本地完成。
 
-## Data schema, privacy and troubleshooting
+## 数据与版权
 
-- Public schema files are exported by the template at `schemas/v1/`.
-- See the template's `docs/data-schema.md`, `docs/privacy.md` and `docs/deployment.md` for details.
-- A failed first build refuses to write empty data; an incremental run keeps the last valid data and reports `partial` or `degraded` in `data/report.json`.
-
-## Attribution
-
-Images and columns remain the copyright of their original authors. This repository only keeps public metadata, sanitized derivatives and links to original Bilibili columns. See `ATTRIBUTION.md` and the About page.
+内容来自预爬取的 B 站公开专栏归档，保留文章标题、作者 UID、发布时间与原文链接。图片与专栏版权归原作者所有；原图仅保存在本地忽略目录，站点展示的是规范化生成的 WebP 缩略图与预览图。

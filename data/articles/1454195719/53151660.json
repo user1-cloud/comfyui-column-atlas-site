@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "article_id": "53151660",
+  "author_uid": "1454195719",
+  "title": "5060生成臭鸡炸炸炸",
+  "url": "https://www.bilibili.com/read/cv53151660",
+  "published_at": "2026-09-23T22:11:52+08:00",
+  "updated_at": "2026-09-23T22:11:52+08:00",
+  "cover_image_id": "img_755f093853e5",
+  "workflow_image_count": 1,
+  "image_count": 1,
+  "images": [
+    {
+      "image_id": "img_755f093853e5",
+      "ordinal": 0,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/5b33a244bb366c8f254ffc9e76caffe31454195719.png",
+      "width": 1760,
+      "height": 2368,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_755f093853e5.webp",
+          "width": 360,
+          "height": 484
+        },
+        "preview": {
+          "path": "media/preview/img_755f093853e5.webp",
+          "width": 1440,
+          "height": 1937
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "Realistic street photography at night. An elderly street vendor wearing a dark baseball cap and heavy dark coat stands behind a stainless steel food cart. A prominent red sign hangs on the front of the cart, with white Chinese characters arranged densely in vertical columns listing street food items Column 1 reads \"臭豆腐\", Column 2 reads \"鸡柳\", Column 3 reads \"炸火腿\", Column 4 reads \"炸恶\", and Column 5 reads \"炸土豆片\". On the counter are a glass display case, yellow sauce jars, and paper cups. A large jug of cooking oil hangs on the right, and a QR code sign on the left. The background is a blurred night city street with car taillights and street lamps. Warm yellow street lighting, lively street atmosphere, documentary style, highly detailed. --ar 3:4 --style raw",
+          "source_node_id": "459:452"
+        },
+        {
+          "role": "negative",
+          "text": "Realistic street photography at night. An elderly street vendor wearing a dark baseball cap and heavy dark coat stands behind a stainless steel food cart. A prominent red sign hangs on the front of the cart, with white Chinese characters arranged densely in vertical columns listing street food items Column 1 reads \"臭豆腐\", Column 2 reads \"鸡柳\", Column 3 reads \"炸火腿\", Column 4 reads \"炸恶\", and Column 5 reads \"炸土豆片\". On the counter are a glass display case, yellow sauce jars, and paper cups. A large jug of cooking oil hangs on the right, and a QR code sign on the left. The background is a blurred night city street with car taillights and street lamps. Warm yellow street lighting, lively street atmosphere, documentary style, highly detailed. --ar 3:4 --style raw",
+          "source_node_id": "459:452"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "vae",
+          "name": "qwen_image_2.1_vae_bf16.safetensors"
+        },
+        {
+          "kind": "text_encoder",
+          "name": "qwen3vl_8b_bf16.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "qwen_image_2.1_bf16.safetensors"
+        }
+      ]
+    }
+  ]
+}

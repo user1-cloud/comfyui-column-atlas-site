@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0.0",
+  "article_id": "53653020",
+  "author_uid": "1454195719",
+  "title": "【Krea2】夜神月",
+  "url": "https://www.bilibili.com/read/cv53653020",
+  "published_at": "2026-10-28T22:50:46+08:00",
+  "updated_at": "2026-10-28T22:50:46+08:00",
+  "cover_image_id": "img_cdeecd14ff23",
+  "workflow_image_count": 1,
+  "image_count": 1,
+  "images": [
+    {
+      "image_id": "img_cdeecd14ff23",
+      "ordinal": 0,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/f76b92331f4ee7f4e5b77b1ff21803181454195719.png",
+      "width": 2720,
+      "height": 1536,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_cdeecd14ff23.webp",
+          "width": 360,
+          "height": 203
+        },
+        "preview": {
+          "path": "media/preview/img_cdeecd14ff23.webp",
+          "width": 1440,
+          "height": 813
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "A cinematic poster artwork featuring Light Yagami (Kira) from Death Note, standing on the right third of the frame, his body angled toward the empty negative space on the left. He has neat side-parted brown hair, sharp narrow golden-brown eyes, and an arrogant, cold, calculating expression with a faint smirk. He wears a crisp white dress shirt, a dark tie, and an immaculate dark suit with an upright, confident posture. One hand rests naturally at his side, while the other holds a black notebook gently at his waist. The black notebook cover prominently displays the white text \"Death Note\" in a clean elegant serif font. His hands are perfectly articulated human hands with realistic skin texture, normal proportions, and five distinct fingers. Half-shadow on his face, sharp rim light on his hair, collar, and the notebook edge.\n\nPoster-style composition, strong asymmetric balance. A leading line of blurred black notebook pages, scattered investigation files, and a dark pen extends from the out-of-focus foreground toward his hands and waist, pulling the eye from the bottom edge into the midground. Out-of-focus foreground framing via dark, soft-edged silhouettes of old monitor edges, stacked case files, and a single dark red apple.\n\nIn the background, a massive, asymmetrical fractured television wall dominates the left and upper area, its broken edge glowing cold blue-white, with static, distorted broadcast lines, and a dark reflected city skyline. A deep, layered environment: a dimly lit investigation archive room with stacks of case files, old CRT monitors, and a hard spotlight cutting diagonally across the frame. High contrast, heavy film grain, painterly impasto texture, crisp line art, cinematic depth of field.\n\nTEXT ELEMENTS exactly as written: the main title is massive broken fractured typography reading \"KIRA\", treated as a physical layer in the scene, with his body and forearm cutting through the letters; directly below the main title, a short subtitle reads \"I am justice\"; at the very bottom, a short tagline reads \"Death Note\". Leave clean negative space at the bottom-left corner for poster credits to be added later. No other words, no extra letters, no gibberish.",
+          "source_node_id": "56"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        },
+        {
+          "kind": "text_encoder",
+          "name": "qwen3-vl-4b-heretic.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "krea2_turbo_int8_convrot.safetensors"
+        }
+      ]
+    }
+  ]
+}

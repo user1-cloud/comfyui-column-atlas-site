@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0.0",
+  "article_id": "53645921",
+  "author_uid": "1454195719",
+  "title": "【Krea2】双采样测试",
+  "url": "https://www.bilibili.com/read/cv53645921",
+  "published_at": "2026-10-28T14:06:02+08:00",
+  "updated_at": "2026-10-28T14:06:02+08:00",
+  "cover_image_id": "img_8264e9c3e72c",
+  "workflow_image_count": 1,
+  "image_count": 1,
+  "images": [
+    {
+      "image_id": "img_8264e9c3e72c",
+      "ordinal": 0,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/516e8104f3c3922ec3e8e982e5aa56701454195719.png",
+      "width": 2720,
+      "height": 1536,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_8264e9c3e72c.webp",
+          "width": 360,
+          "height": 203
+        },
+        "preview": {
+          "path": "media/preview/img_8264e9c3e72c.webp",
+          "width": 1440,
+          "height": 813
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "Dynamic cinematic illustration, Dutch angle shot, only two girls on a long steel staircase in front of a wall. Ultra-wide angle, low camera angle slightly in front of the orange-haired girl, angled toward her three-quarter front view. The orange-haired girl is in the right foreground, walking toward the right and looking right, about to exit the frame, her face and front visible to the camera, slight motion blur on her body and hair. Her right hand grips the only strap of the bag on her right shoulder, and her left hand swings forward with motion blur. The blue-haired girl is in the left, walking away toward the upper left along the long staircase while turning her head left back to look down at the orange-haired girl; the blue-haired girl's hands are in her pockets. Sharp focus on her visible eyes in the backward glance. high contrast, facial shadow, half-shadow on faces, film grain, depth of field, foreground slightly blurred, background blurred, warm orange highlights vs cool blue shadows, dramatic lighting, low-saturation gray-brown wall and steel steps, high visual impact, dynamic diagonal composition, hard-line art style, clean lineart, Dreamy light and shadow in thick painting style, no extra people.",
+          "source_node_id": "56"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        },
+        {
+          "kind": "text_encoder",
+          "name": "qwen3-vl-4b-heretic.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "krea2_turbo_int8_convrot.safetensors"
+        }
+      ]
+    }
+  ]
+}

@@ -2,45 +2,381 @@
   "schema_version": "1.0.0",
   "articles": [
     {
-      "article_id": "1000001",
-      "author_uid": "900000000001",
-      "title": "示例专栏：城市夜景与胶片质感",
-      "url": "https://www.bilibili.com/read/cv1000001",
-      "published_at": "2000-01-01T00:00:00+08:00",
-      "updated_at": null,
-      "cover_image_id": "img_16ad41f843fd",
-      "workflow_image_count": 2,
-      "image_count": 2,
+      "article_id": "52866948",
+      "author_uid": "1454195719",
+      "title": "尝试用5060生图",
+      "url": "https://www.bilibili.com/read/cv52866948",
+      "published_at": "2026-09-06T16:19:58+08:00",
+      "updated_at": "2026-09-06T16:19:58+08:00",
+      "cover_image_id": "img_6bee1d4682dc",
+      "workflow_image_count": 4,
+      "image_count": 4,
       "thumbnail": {
-        "path": "media/thumb/img_16ad41f843fd.webp",
+        "path": "media/thumb/img_6bee1d4682dc.webp",
         "width": 360,
-        "height": 240
+        "height": 154
       },
       "preview": {
-        "path": "media/preview/img_16ad41f843fd.webp",
-        "width": 960,
-        "height": 640
+        "path": "media/preview/img_6bee1d4682dc.webp",
+        "width": 1440,
+        "height": 617
       }
     },
     {
-      "article_id": "1000002",
-      "author_uid": "900000000002",
-      "title": "示例专栏：LoRA 叠层与权重对比",
-      "url": "https://www.bilibili.com/read/cv1000002",
-      "published_at": "2000-01-02T00:00:00+08:00",
-      "updated_at": null,
-      "cover_image_id": "img_95c77601eee3",
-      "workflow_image_count": 1,
-      "image_count": 2,
+      "article_id": "53056153",
+      "author_uid": "1454195719",
+      "title": "跑的一些图",
+      "url": "https://www.bilibili.com/read/cv53056153",
+      "published_at": "2026-09-17T23:21:06+08:00",
+      "updated_at": "2026-09-17T23:21:06+08:00",
+      "cover_image_id": "img_12aacf4e2901",
+      "workflow_image_count": 4,
+      "image_count": 4,
       "thumbnail": {
-        "path": "media/thumb/img_95c77601eee3.webp",
+        "path": "media/thumb/img_12aacf4e2901.webp",
         "width": 360,
-        "height": 270
+        "height": 480
       },
       "preview": {
-        "path": "media/preview/img_95c77601eee3.webp",
-        "width": 800,
-        "height": 600
+        "path": "media/preview/img_12aacf4e2901.webp",
+        "width": 1440,
+        "height": 1920
+      }
+    },
+    {
+      "article_id": "53116867",
+      "author_uid": "1454195719",
+      "title": "Qwen Image 2.1 用5060生成的一些测试图",
+      "url": "https://www.bilibili.com/read/cv53116867",
+      "published_at": "2026-09-21T20:48:43+08:00",
+      "updated_at": "2026-09-21T20:48:43+08:00",
+      "cover_image_id": "img_acf0a49ad9ef",
+      "workflow_image_count": 4,
+      "image_count": 4,
+      "thumbnail": {
+        "path": "media/thumb/img_acf0a49ad9ef.webp",
+        "width": 360,
+        "height": 203
+      },
+      "preview": {
+        "path": "media/preview/img_acf0a49ad9ef.webp",
+        "width": 1440,
+        "height": 813
+      }
+    },
+    {
+      "article_id": "53151660",
+      "author_uid": "1454195719",
+      "title": "5060生成臭鸡炸炸炸",
+      "url": "https://www.bilibili.com/read/cv53151660",
+      "published_at": "2026-09-23T22:11:52+08:00",
+      "updated_at": "2026-09-23T22:11:52+08:00",
+      "cover_image_id": "img_755f093853e5",
+      "workflow_image_count": 1,
+      "image_count": 1,
+      "thumbnail": {
+        "path": "media/thumb/img_755f093853e5.webp",
+        "width": 360,
+        "height": 484
+      },
+      "preview": {
+        "path": "media/preview/img_755f093853e5.webp",
+        "width": 1440,
+        "height": 1937
+      }
+    },
+    {
+      "article_id": "53293112",
+      "author_uid": "1454195719",
+      "title": "根本没有这种大肥鱼",
+      "url": "https://www.bilibili.com/read/cv53293112",
+      "published_at": "2026-10-04T22:56:01+08:00",
+      "updated_at": "2026-10-04T22:56:01+08:00",
+      "cover_image_id": "img_efceaed1b8ef",
+      "workflow_image_count": 1,
+      "image_count": 1,
+      "thumbnail": {
+        "path": "media/thumb/img_efceaed1b8ef.webp",
+        "width": 360,
+        "height": 272
+      },
+      "preview": {
+        "path": "media/preview/img_efceaed1b8ef.webp",
+        "width": 1440,
+        "height": 1090
+      }
+    },
+    {
+      "article_id": "53561671",
+      "author_uid": "1454195719",
+      "title": "【Krea 2】执剑鲸鱼",
+      "url": "https://www.bilibili.com/read/cv53561671",
+      "published_at": "2026-10-22T23:41:00+08:00",
+      "updated_at": "2026-10-22T23:41:00+08:00",
+      "cover_image_id": "img_40d8954f181a",
+      "workflow_image_count": 2,
+      "image_count": 2,
+      "thumbnail": {
+        "path": "media/thumb/img_40d8954f181a.webp",
+        "width": 360,
+        "height": 203
+      },
+      "preview": {
+        "path": "media/preview/img_40d8954f181a.webp",
+        "width": 1440,
+        "height": 813
+      }
+    },
+    {
+      "article_id": "53588902",
+      "author_uid": "1454195719",
+      "title": "【Krea 2】杂图分享20261024",
+      "url": "https://www.bilibili.com/read/cv53588902",
+      "published_at": "2026-10-24T18:50:37+08:00",
+      "updated_at": "2026-10-24T18:50:37+08:00",
+      "cover_image_id": "img_c1dc299d0323",
+      "workflow_image_count": 16,
+      "image_count": 16,
+      "thumbnail": {
+        "path": "media/thumb/img_c1dc299d0323.webp",
+        "width": 360,
+        "height": 203
+      },
+      "preview": {
+        "path": "media/preview/img_c1dc299d0323.webp",
+        "width": 1440,
+        "height": 813
+      }
+    },
+    {
+      "article_id": "53601530",
+      "author_uid": "1454195719",
+      "title": "【Krea2】玄武紫峰",
+      "url": "https://www.bilibili.com/read/cv53601530",
+      "published_at": "2026-10-25T20:58:26+08:00",
+      "updated_at": "2026-10-25T20:58:26+08:00",
+      "cover_image_id": "img_b0db41cbcd7a",
+      "workflow_image_count": 1,
+      "image_count": 1,
+      "thumbnail": {
+        "path": "media/thumb/img_b0db41cbcd7a.webp",
+        "width": 360,
+        "height": 203
+      },
+      "preview": {
+        "path": "media/preview/img_b0db41cbcd7a.webp",
+        "width": 1440,
+        "height": 813
+      }
+    },
+    {
+      "article_id": "53618285",
+      "author_uid": "1454195719",
+      "title": "【Krea2】与奶蛙环球旅行",
+      "url": "https://www.bilibili.com/read/cv53618285",
+      "published_at": "2026-10-26T20:59:57+08:00",
+      "updated_at": "2026-10-26T20:59:57+08:00",
+      "cover_image_id": "img_fc78079ab0c5",
+      "workflow_image_count": 8,
+      "image_count": 8,
+      "thumbnail": {
+        "path": "media/thumb/img_fc78079ab0c5.webp",
+        "width": 360,
+        "height": 203
+      },
+      "preview": {
+        "path": "media/preview/img_fc78079ab0c5.webp",
+        "width": 1440,
+        "height": 813
+      }
+    },
+    {
+      "article_id": "53630093",
+      "author_uid": "1454195719",
+      "title": "【Krea2】听说大肥鱼在这里",
+      "url": "https://www.bilibili.com/read/cv53630093",
+      "published_at": "2026-10-27T14:58:30+08:00",
+      "updated_at": "2026-10-27T14:58:30+08:00",
+      "cover_image_id": "img_14120b2a0b88",
+      "workflow_image_count": 1,
+      "image_count": 1,
+      "thumbnail": {
+        "path": "media/thumb/img_14120b2a0b88.webp",
+        "width": 360,
+        "height": 204
+      },
+      "preview": {
+        "path": "media/preview/img_14120b2a0b88.webp",
+        "width": 1440,
+        "height": 816
+      }
+    },
+    {
+      "article_id": "53645921",
+      "author_uid": "1454195719",
+      "title": "【Krea2】双采样测试",
+      "url": "https://www.bilibili.com/read/cv53645921",
+      "published_at": "2026-10-28T14:06:02+08:00",
+      "updated_at": "2026-10-28T14:06:02+08:00",
+      "cover_image_id": "img_8264e9c3e72c",
+      "workflow_image_count": 1,
+      "image_count": 1,
+      "thumbnail": {
+        "path": "media/thumb/img_8264e9c3e72c.webp",
+        "width": 360,
+        "height": 203
+      },
+      "preview": {
+        "path": "media/preview/img_8264e9c3e72c.webp",
+        "width": 1440,
+        "height": 813
+      }
+    },
+    {
+      "article_id": "53653020",
+      "author_uid": "1454195719",
+      "title": "【Krea2】夜神月",
+      "url": "https://www.bilibili.com/read/cv53653020",
+      "published_at": "2026-10-28T22:50:46+08:00",
+      "updated_at": "2026-10-28T22:50:46+08:00",
+      "cover_image_id": "img_cdeecd14ff23",
+      "workflow_image_count": 1,
+      "image_count": 1,
+      "thumbnail": {
+        "path": "media/thumb/img_cdeecd14ff23.webp",
+        "width": 360,
+        "height": 203
+      },
+      "preview": {
+        "path": "media/preview/img_cdeecd14ff23.webp",
+        "width": 1440,
+        "height": 813
+      }
+    },
+    {
+      "article_id": "53653209",
+      "author_uid": "1454195719",
+      "title": "【Krea2】-Ave Mujica-",
+      "url": "https://www.bilibili.com/read/cv53653209",
+      "published_at": "2026-10-28T23:10:10+08:00",
+      "updated_at": "2026-10-28T23:10:10+08:00",
+      "cover_image_id": "img_dbc8c012cbe8",
+      "workflow_image_count": 5,
+      "image_count": 5,
+      "thumbnail": {
+        "path": "media/thumb/img_dbc8c012cbe8.webp",
+        "width": 360,
+        "height": 203
+      },
+      "preview": {
+        "path": "media/preview/img_dbc8c012cbe8.webp",
+        "width": 1440,
+        "height": 813
+      }
+    },
+    {
+      "article_id": "53670192",
+      "author_uid": "1454195719",
+      "title": "【krea2】动漫海报测试",
+      "url": "https://www.bilibili.com/read/cv53670192",
+      "published_at": "2026-10-29T23:36:26+08:00",
+      "updated_at": "2026-10-29T23:36:26+08:00",
+      "cover_image_id": "img_0ab36b63f76d",
+      "workflow_image_count": 8,
+      "image_count": 8,
+      "thumbnail": {
+        "path": "media/thumb/img_0ab36b63f76d.webp",
+        "width": 360,
+        "height": 204
+      },
+      "preview": {
+        "path": "media/preview/img_0ab36b63f76d.webp",
+        "width": 1440,
+        "height": 814
+      }
+    },
+    {
+      "article_id": "53686738",
+      "author_uid": "1454195719",
+      "title": "【Krea2】工作流 + LoRA 分享",
+      "url": "https://www.bilibili.com/read/cv53686738",
+      "published_at": "2026-10-30T23:27:35+08:00",
+      "updated_at": "2026-10-30T23:27:35+08:00",
+      "cover_image_id": "img_cac676552764",
+      "workflow_image_count": 1,
+      "image_count": 1,
+      "thumbnail": {
+        "path": "media/thumb/img_cac676552764.webp",
+        "width": 360,
+        "height": 204
+      },
+      "preview": {
+        "path": "media/preview/img_cac676552764.webp",
+        "width": 1440,
+        "height": 814
+      }
+    },
+    {
+      "article_id": "53725834",
+      "author_uid": "1454195719",
+      "title": "哔哩哔哩图床如何决定生成式图像元数据的存续",
+      "url": "https://www.bilibili.com/read/cv53725834",
+      "published_at": "2026-11-02T20:42:24+08:00",
+      "updated_at": "2026-11-02T20:42:24+08:00",
+      "cover_image_id": "img_d34eb1eadede",
+      "workflow_image_count": 1,
+      "image_count": 4,
+      "thumbnail": {
+        "path": "media/thumb/img_d34eb1eadede.webp",
+        "width": 360,
+        "height": 180
+      },
+      "preview": {
+        "path": "media/preview/img_d34eb1eadede.webp",
+        "width": 1440,
+        "height": 720
+      }
+    },
+    {
+      "article_id": "53741192",
+      "author_uid": "1454195719",
+      "title": "【Anima】一种平涂画风",
+      "url": "https://www.bilibili.com/read/cv53741192",
+      "published_at": "2026-11-03T18:28:13+08:00",
+      "updated_at": "2026-11-03T18:28:13+08:00",
+      "cover_image_id": "img_b5f5419f8d43",
+      "workflow_image_count": 2,
+      "image_count": 2,
+      "thumbnail": {
+        "path": "media/thumb/img_b5f5419f8d43.webp",
+        "width": 360,
+        "height": 484
+      },
+      "preview": {
+        "path": "media/preview/img_b5f5419f8d43.webp",
+        "width": 1440,
+        "height": 1937
+      }
+    },
+    {
+      "article_id": "53960279",
+      "author_uid": "1454195719",
+      "title": "【Krea2】莉莉 | 鸣潮",
+      "url": "https://www.bilibili.com/read/cv53960279",
+      "published_at": "2026-11-18T00:06:54+08:00",
+      "updated_at": "2026-11-18T00:06:54+08:00",
+      "cover_image_id": "img_67811b4e5628",
+      "workflow_image_count": 3,
+      "image_count": 3,
+      "thumbnail": {
+        "path": "media/thumb/img_67811b4e5628.webp",
+        "width": 360,
+        "height": 204
+      },
+      "preview": {
+        "path": "media/preview/img_67811b4e5628.webp",
+        "width": 1440,
+        "height": 816
       }
     }
   ]

@@ -1,0 +1,702 @@
+{
+  "schema_version": "1.0.0",
+  "article_id": "53588902",
+  "author_uid": "1454195719",
+  "title": "【Krea 2】杂图分享20261024",
+  "url": "https://www.bilibili.com/read/cv53588902",
+  "published_at": "2026-10-24T18:50:37+08:00",
+  "updated_at": "2026-10-24T18:50:37+08:00",
+  "cover_image_id": "img_c1dc299d0323",
+  "workflow_image_count": 16,
+  "image_count": 16,
+  "images": [
+    {
+      "image_id": "img_c1dc299d0323",
+      "ordinal": 0,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/ab6b424a7c80b3e59de79b72ebe0a6d81454195719.png",
+      "width": 2720,
+      "height": 1536,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_c1dc299d0323.webp",
+          "width": 360,
+          "height": 203
+        },
+        "preview": {
+          "path": "media/preview/img_c1dc299d0323.webp",
+          "width": 1440,
+          "height": 813
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "A dynamic illustration of a girl spinning in a sea of flowers at dusk, smiling at the viewer, dramatic rim lighting, high visual impact, rich background, wide-angle perspective.",
+          "source_node_id": "56"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "text_encoder",
+          "name": "qwen3-vl-4b-heretic.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "krea2_turbo_int8_convrot.safetensors"
+        },
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        }
+      ]
+    },
+    {
+      "image_id": "img_9d58f82a765b",
+      "ordinal": 1,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/f1be01518a01fd1e362319a8fa947aa61454195719.png",
+      "width": 2720,
+      "height": 1536,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_9d58f82a765b.webp",
+          "width": 360,
+          "height": 203
+        },
+        "preview": {
+          "path": "media/preview/img_9d58f82a765b.webp",
+          "width": 1440,
+          "height": 813
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "A dynamic illustration of a girl standing on the water surface in the rain, gazing upward at the viewer, high-angle shot looking down at her, expressionless face, dramatic rim lighting, high visual impact, rich background, wide-angle perspective, rain and water reflections.",
+          "source_node_id": "56"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "text_encoder",
+          "name": "qwen3-vl-4b-heretic.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "krea2_turbo_int8_convrot.safetensors"
+        },
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        }
+      ]
+    },
+    {
+      "image_id": "img_ebd8a35734cc",
+      "ordinal": 2,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/8cbe33523b7e26d7e769a5d2093b3f0d1454195719.png",
+      "width": 2720,
+      "height": 1536,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_ebd8a35734cc.webp",
+          "width": 360,
+          "height": 203
+        },
+        "preview": {
+          "path": "media/preview/img_ebd8a35734cc.webp",
+          "width": 1440,
+          "height": 813
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "A dynamic illustration of a girl, sitting on a wooden bench on a misty, rainy train station platform, leaning slightly forward and looking directly at the viewer with a calm, melancholic expression, while a train passing on the left sends strong wind through her long hair. dramatic rim lighting, high visual impact, rich background, wide-angle perspective, rain and water reflections.",
+          "source_node_id": "56"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "text_encoder",
+          "name": "qwen3-vl-4b-heretic.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "krea2_turbo_int8_convrot.safetensors"
+        },
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        }
+      ]
+    },
+    {
+      "image_id": "img_eba6140f1f35",
+      "ordinal": 3,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/d65782861b68b157226d00bab088405d1454195719.png",
+      "width": 2720,
+      "height": 1536,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_eba6140f1f35.webp",
+          "width": 360,
+          "height": 203
+        },
+        "preview": {
+          "path": "media/preview/img_eba6140f1f35.webp",
+          "width": 1440,
+          "height": 813
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "A dynamic illustration of a girl walking forward along the river embankment by the river, only her back is visible, she turns her head to show a side profile. To her left lies the river, and high-rise buildings can be seen across the water. On her right is a large viaduct stretching onward. Low lampposts line the right side of the embankment path, emitting warm ambient light. dramatic rim lighting, high visual impact, rich background, wide-angle perspective",
+          "source_node_id": "56"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "text_encoder",
+          "name": "qwen3-vl-4b-heretic.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "krea2_turbo_int8_convrot.safetensors"
+        },
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        }
+      ]
+    },
+    {
+      "image_id": "img_7c04878b4045",
+      "ordinal": 4,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/9677a9f13418a2a039b8abda8eeded341454195719.png",
+      "width": 2720,
+      "height": 1536,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_7c04878b4045.webp",
+          "width": 360,
+          "height": 203
+        },
+        "preview": {
+          "path": "media/preview/img_7c04878b4045.webp",
+          "width": 1440,
+          "height": 813
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "Dynamic cinematic digital illustration, a girl standing still in place, body facing the right side of the frame, turning her head back over her shoulder to look directly at the viewer, wide-eyed surprised expression, tears welling in her eyes, lips slightly parted, wind-blown hair and clothing. In the foreground between the camera and the girl, a few motion-blurred passersby crossing horizontally in front of her, out-of-focus dark silhouettes, layered composition with foreground pedestrians framing the girl, her face remains clear and unobstructed. Dramatic cool-blue back rim lighting with warm fill light, high contrast, deep shadows, 24mm wide-angle lens, subject on right third, rich atmospheric rainy neon street background, shallow depth of field, volumetric light, detailed tear highlights, painterly semi-realistic style, cinematic 16:9 composition, high detail",
+          "source_node_id": "56"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "text_encoder",
+          "name": "qwen3-vl-4b-heretic.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "krea2_turbo_int8_convrot.safetensors"
+        },
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        }
+      ]
+    },
+    {
+      "image_id": "img_63b622b90e5d",
+      "ordinal": 5,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/bdbae45effbec9cefd5c272faab288941454195719.png",
+      "width": 2720,
+      "height": 1536,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_63b622b90e5d.webp",
+          "width": 360,
+          "height": 203
+        },
+        "preview": {
+          "path": "media/preview/img_63b622b90e5d.webp",
+          "width": 1440,
+          "height": 813
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "A dynamic illustration of a girl camping at night, low-angle upward shot, worm’s-eye view, the girl sitting on a portable folding camping chair, cradling a cup in both hands, turning her head to look directly at the viewer, a tent beside her, starry night sky visible overhead, out-of-focus grass in the near foreground, foreground blur, shallow depth of field, dramatic rim lighting, high contrast, cinematic composition, high visual impact, rich background, wide-angle perspective.",
+          "source_node_id": "56"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "text_encoder",
+          "name": "qwen3-vl-4b-heretic.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "krea2_turbo_int8_convrot.safetensors"
+        },
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        }
+      ]
+    },
+    {
+      "image_id": "img_b5d47aee6750",
+      "ordinal": 6,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/de7a5a8f406494c871770e548b1d11351454195719.png",
+      "width": 2720,
+      "height": 1536,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_b5d47aee6750.webp",
+          "width": 360,
+          "height": 203
+        },
+        "preview": {
+          "path": "media/preview/img_b5d47aee6750.webp",
+          "width": 1440,
+          "height": 813
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "A dynamic illustration of a girl stuffing bread into her mouth, Dramatic rim lighting, high contrast, cinematic composition, dramatic rim lighting, high visual impact, rich background, wide-angle perspective.",
+          "source_node_id": "56"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "text_encoder",
+          "name": "qwen3-vl-4b-heretic.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "krea2_turbo_int8_convrot.safetensors"
+        },
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        }
+      ]
+    },
+    {
+      "image_id": "img_26ee9809fd4a",
+      "ordinal": 7,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/9405e0f424244cb0632108accea8cfe71454195719.png",
+      "width": 2720,
+      "height": 1536,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_26ee9809fd4a.webp",
+          "width": 360,
+          "height": 203
+        },
+        "preview": {
+          "path": "media/preview/img_26ee9809fd4a.webp",
+          "width": 1440,
+          "height": 813
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "A dynamic illustration of a girl drinking coffee, Dramatic rim lighting, high contrast, cinematic composition, dramatic rim lighting, high visual impact, rich background, wide-angle perspective.",
+          "source_node_id": "56"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "text_encoder",
+          "name": "qwen3-vl-4b-heretic.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "krea2_turbo_int8_convrot.safetensors"
+        },
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        }
+      ]
+    },
+    {
+      "image_id": "img_d4f1746e1688",
+      "ordinal": 8,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/5b73ccacd8040d8f7ed0b0893bdff62f1454195719.png",
+      "width": 2720,
+      "height": 1536,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_d4f1746e1688.webp",
+          "width": 360,
+          "height": 203
+        },
+        "preview": {
+          "path": "media/preview/img_d4f1746e1688.webp",
+          "width": 1440,
+          "height": 813
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "A dynamic illustration of a girl lying on bed, Dramatic rim lighting, high contrast, cinematic composition, dramatic rim lighting, high visual impact, rich background, wide-angle perspective.",
+          "source_node_id": "56"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "text_encoder",
+          "name": "qwen3-vl-4b-heretic.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "krea2_turbo_int8_convrot.safetensors"
+        },
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        }
+      ]
+    },
+    {
+      "image_id": "img_a4b2f4360702",
+      "ordinal": 9,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/944b372e473cd93e6f3fc9c4f56bc6751454195719.png",
+      "width": 2720,
+      "height": 1536,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_a4b2f4360702.webp",
+          "width": 360,
+          "height": 203
+        },
+        "preview": {
+          "path": "media/preview/img_a4b2f4360702.webp",
+          "width": 1440,
+          "height": 813
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "A dynamic illustration of a girl driving on urban highway in the evening, looking at viewer, Dramatic rim lighting, high contrast, cinematic composition, dramatic rim lighting, high visual impact, rich background, wide-angle perspective.",
+          "source_node_id": "56"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "text_encoder",
+          "name": "qwen3-vl-4b-heretic.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "krea2_turbo_int8_convrot.safetensors"
+        },
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        }
+      ]
+    },
+    {
+      "image_id": "img_eedf65a2e683",
+      "ordinal": 10,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/e0b6d35df6588e8cdc63638123ec50961454195719.png",
+      "width": 2720,
+      "height": 1536,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_eedf65a2e683.webp",
+          "width": 360,
+          "height": 203
+        },
+        "preview": {
+          "path": "media/preview/img_eedf65a2e683.webp",
+          "width": 1440,
+          "height": 813
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "Dynamic illustration, first-person POV, the viewer's own hand and arm visible in the lower foreground, the girl is slightly ahead of the viewer, smiling, holding the viewer's hand and leading them forward across a large bridge at dusk. The girl is seen from three-quarter back view, turning her head slightly to look back at the viewer, dynamic walking pose, hair and clothes flowing in the wind. Golden-hour dusk, warm orange sunset afterglow, purple-blue shadows, dramatic rim lighting outlining the girl and the bridge cables, high contrast, cinematic composition, wide-angle perspective with strong leading lines, high visual impact, rich background: suspension bridge cables receding into the distance, glowing sky, subtle lens flare, atmospheric depth, detailed dynamic illustration, dramatic cinematic lighting.",
+          "source_node_id": "56"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "text_encoder",
+          "name": "qwen3-vl-4b-heretic.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "krea2_turbo_int8_convrot.safetensors"
+        },
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        }
+      ]
+    },
+    {
+      "image_id": "img_b580d5943442",
+      "ordinal": 11,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/857ba82ec554f622a85439ec839510bb1454195719.png",
+      "width": 2720,
+      "height": 1536,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_b580d5943442.webp",
+          "width": 360,
+          "height": 203
+        },
+        "preview": {
+          "path": "media/preview/img_b580d5943442.webp",
+          "width": 1440,
+          "height": 813
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "A dynamic illustration of a girl getting dressed, dramatic rim lighting, high contrast, cinematic composition, high visual impact, rich background, wide-angle perspective.",
+          "source_node_id": "56"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "text_encoder",
+          "name": "qwen3-vl-4b-heretic.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "krea2_turbo_int8_convrot.safetensors"
+        },
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        }
+      ]
+    },
+    {
+      "image_id": "img_365d2bbcb3df",
+      "ordinal": 12,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/b6071051b985785e2a7329cac1b6ece31454195719.png",
+      "width": 2720,
+      "height": 1536,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_365d2bbcb3df.webp",
+          "width": 360,
+          "height": 203
+        },
+        "preview": {
+          "path": "media/preview/img_365d2bbcb3df.webp",
+          "width": 1440,
+          "height": 813
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "A dynamic illustration of a girl in an outdoor hot spring, with rocks, bamboo, lanterns, night sky and rising steam, dramatic rim lighting, high contrast, cinematic composition, high visual impact, rich background, wide-angle perspective, warm and atmospheric, detailed anime illustration style.",
+          "source_node_id": "56"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "text_encoder",
+          "name": "qwen3-vl-4b-heretic.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "krea2_turbo_int8_convrot.safetensors"
+        },
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        }
+      ]
+    },
+    {
+      "image_id": "img_44b60921d4d3",
+      "ordinal": 13,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/7b99dd0754a269d823d1754bb6dec8961454195719.png",
+      "width": 2720,
+      "height": 1536,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_44b60921d4d3.webp",
+          "width": 360,
+          "height": 203
+        },
+        "preview": {
+          "path": "media/preview/img_44b60921d4d3.webp",
+          "width": 1440,
+          "height": 813
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "A dynamic illustration of a girl sitting on a sofa watching TV, dramatic rim lighting, high contrast, cinematic composition, high visual impact, rich background, wide-angle perspective.",
+          "source_node_id": "56"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "text_encoder",
+          "name": "qwen3-vl-4b-heretic.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "krea2_turbo_int8_convrot.safetensors"
+        },
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        }
+      ]
+    },
+    {
+      "image_id": "img_28dc3f65ab93",
+      "ordinal": 14,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/e8cfd96c07c5f975e9b3f90c843b238e1454195719.png",
+      "width": 2720,
+      "height": 1536,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_28dc3f65ab93.webp",
+          "width": 360,
+          "height": 203
+        },
+        "preview": {
+          "path": "media/preview/img_28dc3f65ab93.webp",
+          "width": 1440,
+          "height": 813
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "A dynamic illustration of a girl washing hands in dark restroom, dramatic rim lighting, high contrast, cinematic composition, high visual impact, wide-angle perspective.",
+          "source_node_id": "56"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "text_encoder",
+          "name": "qwen3-vl-4b-heretic.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "krea2_turbo_int8_convrot.safetensors"
+        },
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        }
+      ]
+    },
+    {
+      "image_id": "img_5308cc8739a8",
+      "ordinal": 15,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/73b13196bfa4b429738ddaac3bbd71c51454195719.png",
+      "width": 2720,
+      "height": 1536,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_5308cc8739a8.webp",
+          "width": 360,
+          "height": 203
+        },
+        "preview": {
+          "path": "media/preview/img_5308cc8739a8.webp",
+          "width": 1440,
+          "height": 813
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "A dynamic illustration of a girl holding a sword in her left fist, 3/4 pose facing left of frame, the sword’s pommel at the top-left of the frame and its blade pointing toward the bottom-right, aligned along her left forearm and obscuring most of her left arm, with the pommel up near her left thumb, her right hand completely out of frame, the word \"BLADE\" in expressive calligraphic brush lettering, ink-brush strokes, English letters, strong diagonal composition, dramatic lighting, high visual impact.",
+          "source_node_id": "56"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "text_encoder",
+          "name": "qwen3-vl-4b-heretic.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "krea2_turbo_int8_convrot.safetensors"
+        },
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        }
+      ]
+    }
+  ]
+}

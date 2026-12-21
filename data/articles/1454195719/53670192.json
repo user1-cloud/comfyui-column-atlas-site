@@ -1,0 +1,358 @@
+{
+  "schema_version": "1.0.0",
+  "article_id": "53670192",
+  "author_uid": "1454195719",
+  "title": "【krea2】动漫海报测试",
+  "url": "https://www.bilibili.com/read/cv53670192",
+  "published_at": "2026-10-29T23:36:26+08:00",
+  "updated_at": "2026-10-29T23:36:26+08:00",
+  "cover_image_id": "img_0ab36b63f76d",
+  "workflow_image_count": 8,
+  "image_count": 8,
+  "images": [
+    {
+      "image_id": "img_0ab36b63f76d",
+      "ordinal": 0,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/451e4eef190e1e749eeb9377e555165f1454195719.png",
+      "width": 2688,
+      "height": 1520,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_0ab36b63f76d.webp",
+          "width": 360,
+          "height": 204
+        },
+        "preview": {
+          "path": "media/preview/img_0ab36b63f76d.webp",
+          "width": 1440,
+          "height": 814
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "Dynamic cinematic illustration poster of the main protagonist group from Demon Slayer: Kimetsu no Yaiba — Tanjiro Kamado, Nezuko Kamado with bamboo bit gag in her mouth, Zenitsu Agatsuma, and Inosuke Hashibira. Nezuko clearly has a bamboo muzzle held in her mouth, bamboo bit gag visible, mouth closed around the bamboo. Tanjiro with hanafuda earrings and forehead scar, Zenitsu in yellow haori, Inosuke wearing the boar mask. Set in a moonlit wisteria forest at night, hanging purple wisteria flowers, distant mist, falling petals, faint warm embers and soft lantern glow in the background, dark forest silhouettes. high contrast, facial shadows, half-shadow on their faces, film grain, depth of field, foreground slightly blurred, background blurred, warm orange highlights vs cool blue shadows, dramatic lighting, high visual impact, dynamic composition, hard-line art style, clean lineart, dreamy light and shadow in thick painting style.\n\nCinematic English poster typography integrated into the composition, exact text as listed, elegant clean sans-serif with subtle glow: main title \"DEMON SLAYER\", subtitle \"KIMETSU NO YAIBA\", character names \"TANJIRO KAMADO / NEZUKO KAMADO / ZENITSU AGATSUMA / INOSUKE HASHIBIRA\", and official tagline \"Even if my body is destroyed, I will slay the demons!\". Correctly spelled and legible letters, clean poster layout integrated into the scene.",
+          "source_node_id": "56"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        },
+        {
+          "kind": "text_encoder",
+          "name": "qwen3-vl-4b-heretic.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "krea2_turbo_int8_convrot.safetensors"
+        }
+      ]
+    },
+    {
+      "image_id": "img_b062959864c6",
+      "ordinal": 1,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/65d993e7f731f894e252ed25cad0ad9b1454195719.png",
+      "width": 2688,
+      "height": 1520,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_b062959864c6.webp",
+          "width": 360,
+          "height": 204
+        },
+        "preview": {
+          "path": "media/preview/img_b062959864c6.webp",
+          "width": 1440,
+          "height": 814
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "Dynamic cinematic illustration poster of the main protagonist group from Bocchi the Rock! — Hitori Gotoh (Bocchi), Nijika Ijichi, Ryo Yamada, and Ikuyo Kita of Kessoku Band. Hitori: pink long hair with eye-covering bangs, yellow-and-blue cube hair ornaments on the right side, pink tracksuit, holding a dark Yamaha Pacifica electric guitar, anxious expression. Nijika: golden-blonde side ponytail, red hair ribbon, floating ahoge, seated behind a drum kit. Ryo: blue hair, cool detached expression, holding a white Fender Precision Bass. Ikuyo: red hair, bright smile, fronting the stage with a guitar and microphone. Set on the small stage of STARRY, a basement livehouse in Shimokitazawa: checkered stage floor, amps and cables, microphone stands, drum hardware catching light, a low ceiling with warm practical lights, faint audience silhouettes blurred in the foreground, a doorway glowing at the back of the room. High contrast, facial shadows, half-shadow on their faces, film grain, depth of field, foreground slightly blurred, background bokeh, warm amber stage-light highlights vs cool blue shadows in the corners, dramatic lighting, high visual impact, dynamic composition, hard-line art style, clean lineart, dreamy light and shadow in thick painting style.\n\nCinematic English rock-poster typography integrated into the composition, all text strictly in Latin alphabet only, no Japanese characters, no kanji, no hiragana, no katakana, no Chinese characters: main title \"BOCCHI THE ROCK!\" using the official Latin-alphabet Bocchi the Rock! logo; character names \"HITORI GOTOH / NIJIKA IJICHI / RYO YAMADA / IKUYO KITA\" in torn-sticker label typography, each name on a white sticker with ripped edges, black ink, slightly tilted; tagline \"FOUR PEOPLE, BUT ALONE.\" in bold condensed sans-serif with a subtle glow. Correctly spelled and legible Latin letters, clean poster layout integrated into the scene, no invented slogans, no extra taglines. No Demon Slayer elements, no bamboo gag, no unrelated characters or extra text.",
+          "source_node_id": "56"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        },
+        {
+          "kind": "text_encoder",
+          "name": "qwen3-vl-4b-heretic.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "krea2_turbo_int8_convrot.safetensors"
+        }
+      ]
+    },
+    {
+      "image_id": "img_6e13193cc4c8",
+      "ordinal": 2,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/0ff717cc44b6859dee9d5c492432ae571454195719.png",
+      "width": 2688,
+      "height": 1520,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_6e13193cc4c8.webp",
+          "width": 360,
+          "height": 204
+        },
+        "preview": {
+          "path": "media/preview/img_6e13193cc4c8.webp",
+          "width": 1440,
+          "height": 814
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "Dynamic cinematic illustration poster of the Shinjuku Showdown from Jujutsu Kaisen — Satoru Gojo and Ryomen Sukuna standing face-to-face in a tilted, off-axis confrontation composition.\n\nTilted camera / Dutch angle: the horizon line and ruined street plane cut diagonally across the frame, but the two figures remain on the same confrontation axis, directly facing each other, locked in direct eye contact, bodies squared toward one another. Satoru Gojo on one side of the frame, standing on the broken street, black blindfold removed and held loose in one hand, pale blue Six Eyes fully exposed, dark high-collared uniform, cursed energy bleeding faintly around his silhouette, calm and elevated. Ryomen Sukuna on the opposite side, standing on the same ruined street level, facing Gojo directly, four arms arranged asymmetrically, a second pair of eyes beneath the normal eyes, black tattoo-like curse marks across his face and body, the mouth on his abdomen faintly visible, pale kimono with black edges, expression cold and appraising. The space between them is charged negative space, no physical contact, their line of sight forming the central axis of the poster.\n\nSet in the ruined Shinjuku battlefield at night: collapsed high-rise silhouettes leaning at broken angles, exposed steel girders, shattered glass and concrete dust suspended mid-air, distant city lights dimmed to a cold blue haze, faint violet cursed-energy residue curling upward, thin winter mist drifting across the lower frame. Warm orange embers and a low sodium-lamp glow leak from one side of the ruins, clashing against cold blue-white moonlight, creating a high-contrast warm/cool split across their faces. Foreground slightly blurred with floating ash and an out-of-focus piece of concrete passing close to the lens. High contrast, facial shadows, half-shadow cutting across Gojo's face and Sukuna's markings, film grain, depth of field, background blurred, dramatic lighting, high visual impact, hard-line art style with clean lineart, thick-painting light and shadow.\n\nCinematic English poster typography integrated into the composition, laid out along the tilted diagonal axis: main title \"JUJUTSU KAISEN\", subtitle \"SHINJUKU SHOWDOWN\", character names \"SATORU GOJO / RYOMEN SUKUNA\", and the tagline — original manga / official English line, not self-written:\n\n\"Nah, I'd win.\"\n\nCorrectly spelled and legible letters, clean poster layout integrated into the scene. Main title placed in the darker upper diagonal negative-space pocket without covering either face or the Six Eyes; Gojo's name and Sukuna's name placed on opposite sides of the composition, aligned with their respective figures; the tagline anchored in the lower negative-space corner, clear of Sukuna's markings and abdominal mouth. Thin hairline separators, no text crossing the eyes or the space between the two figures.",
+          "source_node_id": "56"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        },
+        {
+          "kind": "text_encoder",
+          "name": "qwen3-vl-4b-heretic.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "krea2_turbo_int8_convrot.safetensors"
+        }
+      ]
+    },
+    {
+      "image_id": "img_852d2d7ace7a",
+      "ordinal": 3,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/ef240cc8ed006615540ff831391c63911454195719.png",
+      "width": 2688,
+      "height": 1520,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_852d2d7ace7a.webp",
+          "width": 360,
+          "height": 204
+        },
+        "preview": {
+          "path": "media/preview/img_852d2d7ace7a.webp",
+          "width": 1440,
+          "height": 814
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "Cinematic illustration poster, Attack on Titan. Eren Yeager at center: medium-length dark brown hair blown back, green eyes, Survey Corps jacket, half of his face in hard-edged shadow. Behind him, a dark shadowy Attack Titan facial silhouette in deep charcoal and near-black, not white, not glowing, blending into the night background like a dark memory imprint. Mikasa Ackerman half a step behind on his left: straight black hair, dark gray eyes, red scarf as the only warm anchor in the cold palette, calm and alert. Armin Arlert farther right: short blond hair blown across his forehead, blue eyes looking beyond the wall, an open book in his hands with wind-torn pages. Levi Ackerman crouched on broken rubble in the foreground: short black hair, narrow gray eyes, compact but tense silhouette, a blade edge catching a thin warm highlight across his cheek. Setting: top of Wall Sina at night, broken stone edge, ultrahard steel blade fragments in the foreground slightly blurred, three wall layers receding into cold blue darkness, steam rising from beyond the wall, faint Colossal Titan heat haze. High contrast, facial half-shadow, hard-line art style, clean lineart, film grain, shallow depth of field, foreground and background blurred. Cool blue shadows versus warm orange highlights concentrated only on the scarf, blade edge, and Eren's iris. Dynamic composition, dreamy light and shadow in thick painting style. Distant mist, dark stone silhouettes.\n\nThe poster has clean legible sans-serif typography with a subtle glow integrated into the negative space along the wall edge and lower third. At the top center in large bold letters the title ATTACK ON TITAN. Below the title on one line in smaller letters the names EREN YEAGER / MIKASA ACKERMAN / ARMIN ARLERT / LEVI ACKERMAN.\n\nHigh visual impact, dramatic lighting, dynamic composition, clean cinematic poster layout integrated into the scene.",
+          "source_node_id": "56"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        },
+        {
+          "kind": "text_encoder",
+          "name": "qwen3-vl-4b-heretic.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "krea2_turbo_int8_convrot.safetensors"
+        }
+      ]
+    },
+    {
+      "image_id": "img_e7588436eee3",
+      "ordinal": 4,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/46c43167bf387acbea0d6be84d3adc191454195719.png",
+      "width": 2688,
+      "height": 1520,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_e7588436eee3.webp",
+          "width": 360,
+          "height": 204
+        },
+        "preview": {
+          "path": "media/preview/img_e7588436eee3.webp",
+          "width": 1440,
+          "height": 814
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "Dynamic cinematic illustration poster, 2people, 1boy, 1girl, Kirito and Asuna, Sword Art Online, Black Swordsman and Lightning Flash, black coat, dual swords, chestnut long hair, white and red Knights of the Blood uniform, rapier, standing back to back, hard-line art style, clean lineart, high contrast, facial shadow, half-shadow on faces, film grain, depth of field, foreground slightly blurred, background blurred, warm orange highlights, cool blue shadows, dramatic lighting, high visual impact, dynamic composition, Dreamy light and shadow in thick painting style, Aincrad, floating castle, starry night sky, poster title text \"Sword Art Online\" in large stylized official-logo-style lettering, short subtitle text \"This is a game, but it's not just something you play.\"\n\n",
+          "source_node_id": "56"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        },
+        {
+          "kind": "text_encoder",
+          "name": "qwen3-vl-4b-heretic.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "krea2_turbo_int8_convrot.safetensors"
+        }
+      ]
+    },
+    {
+      "image_id": "img_c3acd79d6697",
+      "ordinal": 5,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/7b90412ba818a91cdd1a977dff4ace041454195719.png",
+      "width": 2688,
+      "height": 1520,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_c3acd79d6697.webp",
+          "width": 360,
+          "height": 204
+        },
+        "preview": {
+          "path": "media/preview/img_c3acd79d6697.webp",
+          "width": 1440,
+          "height": 814
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "Cinematic anime poster illustration of the central quartet from Mushoku Tensei: Jobless Reincarnation — Rudeus Greyrat, Eris Boreas Greyrat, Roxy Migurdia, and Sylphiette.\n\nRudeus Greyrat stands in the center-foreground. He has short ash brown hair, absolutely no blonde hair, no white hair. He has green eyes, a small ahoge on top, and a highly visible diagonal scar on his forehead. He is wearing a dark blue mage coat with gold trim over a white shirt, black pants, a brown belt, and a mechanical left arm. His expression carries quiet resolve, half-shadow cutting across his face.\n\nEris Boreas Greyrat is positioned slightly behind and to his right. She is a normal human girl with no horns. She has long vivid red hair, thick eyebrows, red eyes, human ears, and a flat black ribbon hairband tied across the top of her head. She is wearing an adventurer's outfit: a brown fur-trimmed open jacket, a white sleeveless cropped shirt, visible midriff, brown shorts, black fingerless gloves, and a brown belt. Her posture is fierce and protective, one hand resting near the hilt of her sword.\n\nRoxy Migurdia stands further back on the left, a petite young woman, long blue hair in twin braids, blue eyes, wearing a large black witch hat, a brown cape over her shoulders, a white jacket with long sleeves, a black skirt, black socks, and white boots, holding a wooden staff with a blue crystal, her small frame composed and her gaze calm and knowing.\n\nSylphiette is placed on the right, a young girl with short white hair, pointy elf ears, and red eyes. She is wearing a white long-sleeved robe under a green short cape, a brown belt, and long boots. Her expression is gentle but steady.\n\nSet in a moonlit ruin at night — broken stone pillars and cracked tiles overgrown with moss, faint magical particles drifting through cold blue air, a distant glowing magic circle on the ground, a single warm lantern burning on a fallen pillar casting orange light across the rubble. High contrast, facial shadows, half-shadow on their faces, film grain, depth of field, foreground slightly blurred, background blurred, warm orange lantern glow vs cool blue moonlight, dramatic lighting, high visual impact, dynamic composition, hard-line art style, clean lineart, dreamy light and shadow in thick painting style.\n\nCinematic English poster typography integrated into the composition, elegant clean sans-serif with subtle glow. Main title: “MUSHOKU TENSEI”. Subtitle: “JOBLESS REINCARNATION”. Character names: “RUDEUS GREYRAT / ERIS BOREAS GREYRAT / ROXY MIGURDIA / SYLPHIETTE”. Tagline, exact text: “In this world, I'm going to give it my all.” Secondary line, exact text: “I'll take you to the end of the world if I have to, but I'm not letting you die.” Correctly spelled and legible letters, clean poster layout integrated into the scene.",
+          "source_node_id": "56"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        },
+        {
+          "kind": "text_encoder",
+          "name": "qwen3-vl-4b-heretic.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "krea2_turbo_int8_convrot.safetensors"
+        }
+      ]
+    },
+    {
+      "image_id": "img_ed8c40d1ad3e",
+      "ordinal": 6,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/e99f6ce89d29ce6bea9791022b5a91131454195719.png",
+      "width": 2688,
+      "height": 1520,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_ed8c40d1ad3e.webp",
+          "width": 360,
+          "height": 204
+        },
+        "preview": {
+          "path": "media/preview/img_ed8c40d1ad3e.webp",
+          "width": 1440,
+          "height": 814
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "Cinematic anime poster illustration of the central trio from Death Note — Light Yagami, L, and Misa Amane.\n\nLight Yagami stands in the center-foreground, holding a black notebook labeled “DEATH NOTE” in one hand and a pen in the other, his expression cold and calculating, normal brown eyes, normal human pupils, no red glowing eyes, sharp gaze, half-shadow on his face. L crouches in his signature hunched-over squat on a chair to Light’s side, knees drawn to his chest, one thumb resting against his lip, deep shadows under his eyes. Misa Amane is positioned slightly behind and to the other side, blonde twintails, black gothic lolita dress with lace and ruffles, a cross necklace at her throat, her gaze fixed on Light.\n\nSet in a dim, cavernous investigation room at night — monitors casting pale blue light, scattered apples on a desk, a wall clock with its hands frozen, dust motes suspended in the air. A faint, translucent silhouette of Ryuk looms in the far background mist, barely visible. High contrast, facial shadows, half-shadow on their faces, film grain, depth of field, foreground slightly blurred, background blurred, warm orange desk-lamp highlights vs cool blue monitor glow, dramatic lighting, high visual impact, dynamic composition, hard-line art style, clean lineart, dreamy light and shadow in thick painting style.\n\nCinematic English poster typography integrated into the composition, elegant clean sans-serif with subtle glow. Main title: “DEATH NOTE”. Character names: “LIGHT YAGAMI / L / MISA AMANE”. Tagline, exact text: “I am justice.” Secondary line, exact text: “Justice will, without fail, prevail.” Correctly spelled and legible letters, clean poster layout integrated into the scene.\n\n",
+          "source_node_id": "56"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        },
+        {
+          "kind": "text_encoder",
+          "name": "qwen3-vl-4b-heretic.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "krea2_turbo_int8_convrot.safetensors"
+        }
+      ]
+    },
+    {
+      "image_id": "img_7f6047bcd4f6",
+      "ordinal": 7,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/f0aacd22e5c6baea3b48fb1cf2cf25b81454195719.png",
+      "width": 2688,
+      "height": 1520,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_7f6047bcd4f6.webp",
+          "width": 360,
+          "height": 204
+        },
+        "preview": {
+          "path": "media/preview/img_7f6047bcd4f6.webp",
+          "width": 1440,
+          "height": 814
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "Cinematic anime poster illustration of the central duo from Lycoris Recoil — Chisato Nishikigi and Takina Inoue.\n\nChisato Nishikigi stands in the center-foreground, short blonde bob hair tied with a red ribbon, vivid red eyes. She has a bright, confident smile. She is extending her right arm forward towards the viewer, creating a strong foreshortening effect. Her hand is close to the camera, making a clear V-sign directly at the viewer. She is wearing her signature red Lycoris uniform — a coat-dress hybrid with a pleated skirt. She has a relaxed, playful posture, with half-shadow cutting across her face from the side.\n\nTakina Inoue is positioned slightly behind and to Chisato’s right, long straight black hair, dark violet eyes, muted purple eyes, calm and composed features, no glowing eyes. She has a serious and focused expression. She is holding her black handgun in a natural low-ready position, with the muzzle pointing towards the ground, not aiming at the viewer. She is wearing her navy and gray Lycoris uniform with a green ribbon. Her posture is tactical, alert and precise.\n\nThe characters are positioned in the left and right halves of the image, leaving a clear empty space in the lower center of the image for typography.\n\nSet on a backstreet outside Café LycoReco at twilight — the sky painted with warm orange, pink, and deep purple sunset gradients, long shadows stretching across the dry pavement, the café’s warm wooden sign catching the last golden sunlight, a soft breeze blowing a few fallen leaves across the street, distant city buildings silhouetted against the glowing horizon. High contrast, facial shadows, half-shadow on their faces, film grain, depth of field, foreground slightly blurred, background blurred, warm golden sunset highlights vs cool purple twilight shadows, dramatic lighting, high visual impact, dynamic composition, hard-line art style, clean lineart, dreamy light and shadow in thick painting style.\n\nCinematic English poster typography integrated into the composition, elegant clean sans-serif with subtle glow. The typography is strictly placed in the lower center of the image. Main title: “LYCORIS RECOIL” placed prominently at the bottom center. Character names: “CHISATO NISHIKIGI / TAKINA INOUE” placed directly above the main title. Tagline, exact text: “I don’t have time to be taking lives.” placed below the main title. Secondary line, exact text: “I don’t care about the world. I just want to be by your side.” placed at the very bottom. Correctly spelled and legible letters, clean poster layout integrated into the scene.",
+          "source_node_id": "56"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        },
+        {
+          "kind": "text_encoder",
+          "name": "qwen3-vl-4b-heretic.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "krea2_turbo_int8_convrot.safetensors"
+        }
+      ]
+    }
+  ]
+}

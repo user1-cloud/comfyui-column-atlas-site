@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0.0",
+  "article_id": "53686738",
+  "author_uid": "1454195719",
+  "title": "【Krea2】工作流 + LoRA 分享",
+  "url": "https://www.bilibili.com/read/cv53686738",
+  "published_at": "2026-10-30T23:27:35+08:00",
+  "updated_at": "2026-10-30T23:27:35+08:00",
+  "cover_image_id": "img_cac676552764",
+  "workflow_image_count": 1,
+  "image_count": 1,
+  "images": [
+    {
+      "image_id": "img_cac676552764",
+      "ordinal": 0,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/724240aaf14b09fb030c1f84b25c1c611454195719.png",
+      "width": 2688,
+      "height": 1520,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_cac676552764.webp",
+          "width": 360,
+          "height": 204
+        },
+        "preview": {
+          "path": "media/preview/img_cac676552764.webp",
+          "width": 1440,
+          "height": 814
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "Dynamic cinematic illustration, overhead shot. The girl in black T-shirt kneeling-sitting on the floor between the bookshelves in the abandoned library, holding a book, turning her head and looking up to glance at viewer. with rain falling outside the large floor-to-ceiling windows. cool tone, ultra-wide-angle lens, High contrast, film grain, depth of field, foreground slightly blurred, background blurred, dramatic lighting, high visual impact, dynamic composition, hard-line art style, clean lineart, dreamy light and shadow in thick painting style. ",
+          "source_node_id": "56"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        },
+        {
+          "kind": "text_encoder",
+          "name": "qwen3-vl-4b-heretic.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "krea2_turbo_int8_convrot.safetensors"
+        }
+      ]
+    }
+  ]
+}

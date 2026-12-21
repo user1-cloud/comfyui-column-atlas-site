@@ -1,0 +1,100 @@
+{
+  "schema_version": "1.0.0",
+  "article_id": "53561671",
+  "author_uid": "1454195719",
+  "title": "【Krea 2】执剑鲸鱼",
+  "url": "https://www.bilibili.com/read/cv53561671",
+  "published_at": "2026-10-22T23:41:00+08:00",
+  "updated_at": "2026-10-22T23:41:00+08:00",
+  "cover_image_id": "img_40d8954f181a",
+  "workflow_image_count": 2,
+  "image_count": 2,
+  "images": [
+    {
+      "image_id": "img_40d8954f181a",
+      "ordinal": 0,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/a447bab0d3fc3d3f8294ed819c0998c41454195719.png",
+      "width": 2720,
+      "height": 1536,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_40d8954f181a.webp",
+          "width": 360,
+          "height": 203
+        },
+        "preview": {
+          "path": "media/preview/img_40d8954f181a.webp",
+          "width": 1440,
+          "height": 813
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "A flat graphic poster design featuring a whale girl in a navy maid outfit. Strictly symmetrical composition, framing her as a waist-up portrait in the exact center. She has very long wavy gradient blue hair, bangs, ahoge, whale fin ears, blue eyes, white frilled maid headdress and apron. She keeps a vigil: head lowered slightly, eyes lifted to the lens. Her right hand grips the sword handle just below the pommel, palm facing inward, fingers curling around the grip; her left hand rests directly on top of her right hand, palm down, fingers aligned over the back of her right hand, both thumbs side by side pointing upward along the sword's vertical axis. The hands are centered and symmetrical about the blade, with no finger interlocking and no extra hands. She holds a long straight sword point-down, the blade forming a perfect vertical line down the center of the poster. Only the tip of her whale tail curls into the lower left corner. Her silhouette casts a hard-edged flat graphic shadow onto the cathedral arch structure behind her — a crisp, solid dark-teal shadow shape rendered in the same two-dimensional poster style, slightly offset to one side to read as a projected shadow rather than 3D lighting. The background is not an empty void; it is a flat, two-dimensional poster layout. It features a large, flat graphic outline of a cathedral lancet arch framing her, and a flat, dark circular rose window graphic behind her head. The background uses a dual-tone palette of dark teal and charcoal grey. Thick, clean graphic lines and subtle typography grid lines decorate the empty spaces. No 3D shading, no realistic walls. Typography is a major part of the layout. The word \"DEEPSEEK\" is written horizontally across the lower-middle section. It is set in a massive, bold, bone-ivory Victorian gothic serif font. The vertical sword overlaps and cuts through the letters, passing directly in front of the text. Flat vector-like graphic poster style, clean edges, strong silhouette, limited palette.",
+          "source_node_id": "56"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "text_encoder",
+          "name": "qwen3-vl-4b-heretic.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "krea2_turbo_int8_convrot.safetensors"
+        },
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        }
+      ]
+    },
+    {
+      "image_id": "img_6ee22b0cc81c",
+      "ordinal": 1,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/abeedc56aca52f8aba933ac946f5e1f21454195719.png",
+      "width": 2720,
+      "height": 1536,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_6ee22b0cc81c.webp",
+          "width": 360,
+          "height": 203
+        },
+        "preview": {
+          "path": "media/preview/img_6ee22b0cc81c.webp",
+          "width": 1440,
+          "height": 813
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "A flat graphic poster design featuring a whale girl in a navy maid outfit. Strictly symmetrical composition, framing her as a waist-up portrait in the exact center. She is positioned in the foreground, standing directly in front of the “DEEPSEEK” wordmark, so her body and sword occlude parts of the letters behind her. She has very long wavy gradient blue hair, bangs, ahoge, whale fin ears, blue eyes, white frilled maid headdress and apron. She keeps a vigil: head lowered slightly, eyes lifted to the lens. Her right hand grips the sword handle just below the pommel, palm facing inward, fingers curling around the grip; her left hand rests directly on top of her right hand, palm down, fingers aligned over the back of her right hand, both thumbs side by side pointing upward along the sword’s vertical axis. The hands are centered and symmetrical about the blade, with no finger interlocking and no extra hands. She holds a long straight sword point-down, the blade forming a perfect vertical line down the center of the poster. Only the tip of her whale tail curls into the lower left corner. Her silhouette casts a hard-edged flat graphic shadow onto the cathedral arch structure behind her — a crisp, solid dark blue-purple shadow shape rendered in the same two-dimensional poster style, slightly offset to one side to read as a projected shadow rather than 3D lighting. The background is not an empty void; it is a flat, two-dimensional poster layout. It features a large, flat graphic outline of a cathedral lancet arch framing her, and a flat, dark circular rose window graphic behind her head. The overall dominant color palette is a flat poster gradient from blue in the upper-left to magenta / purple-red in the lower-right. Thick, clean graphic lines and subtle typography grid lines decorate the empty spaces. No 3D shading, no realistic walls. Typography is a major part of the layout. The word “DEEPSEEK” is written horizontally across the lower-middle section, placed behind the character so she stands in front of it and partially covers the letters. It is set in a massive, bold, bone-ivory Victorian gothic serif font. The vertical sword remains centered but does not cut through the letters in front of her; the character layer is clearly in front of the text layer. Flat vector-like graphic poster style, clean edges, strong silhouette, limited palette, upper-left blue to lower-right magenta-purple-red gradient theme.",
+          "source_node_id": "56"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "text_encoder",
+          "name": "qwen3-vl-4b-heretic.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "krea2_turbo_int8_convrot.safetensors"
+        },
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        }
+      ]
+    }
+  ]
+}

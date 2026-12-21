@@ -1,0 +1,229 @@
+{
+  "schema_version": "1.0.0",
+  "article_id": "53653209",
+  "author_uid": "1454195719",
+  "title": "【Krea2】-Ave Mujica-",
+  "url": "https://www.bilibili.com/read/cv53653209",
+  "published_at": "2026-10-28T23:10:10+08:00",
+  "updated_at": "2026-10-28T23:10:10+08:00",
+  "cover_image_id": "img_dbc8c012cbe8",
+  "workflow_image_count": 5,
+  "image_count": 5,
+  "images": [
+    {
+      "image_id": "img_dbc8c012cbe8",
+      "ordinal": 0,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/8e0b1375a68498dc61dda1417c953f011454195719.png",
+      "width": 2720,
+      "height": 1536,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_dbc8c012cbe8.webp",
+          "width": 360,
+          "height": 203
+        },
+        "preview": {
+          "path": "media/preview/img_dbc8c012cbe8.webp",
+          "width": 1440,
+          "height": 813
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "A cinematic poster artwork featuring Sakiko Togawa (Oblivionis) from BanG Dream! Ave Mujica, standing on the right third of the frame, her body angled toward the empty composition space on the left. She has light blue hair partially tied into twin pigtails with black striped ribbons, sidelocks braided into thin twists that fall over her ears, and slightly upturned gold-amber eyes. She has ordinary human ear anatomy, small rounded human ears, and a natural ear shape. She wears her Oblivionis stage attire: a red, black, and off-white asymmetrical dress with a black-and-brown corset, a black jabot collar, and an azure gem at the throat; an asymmetrical black lace half-mask covers the upper half of her face but leaves her eyes visible, and the mask ribbons pass near and partly cover the ear area; translucent black tights and black boots ending just above the ankle. Perfectly normal human anatomy, natural human hands with five fingers. Poster-style composition, strong asymmetric balance. A leading line of blurred piano keys and scattered sheet music extends from the out-of-focus foreground toward her hands and waist, pulling the eye from the bottom edge into the midground. Out-of-focus foreground framing via dark, soft-edged silhouettes of music-stand hardware and ribbon tails. In the background, a massive, asymmetrical fractured moon dominates the left and upper area, its broken edge glowing pale blue-gold, with a dark still lake reflecting it far below — a monumental background object consistent with the Ave Mujica stage cosmology of lunar maria and the “Lacus Oblivionis.” A deep, layered stage environment: a dimly lit masquerade hall dissolving into lunar distance, hard spotlight cutting diagonally across the frame, half-shadow on the face, sharp rim light on hair and accessories. High contrast, heavy film grain, painterly impasto texture, crisp line art, cinematic depth of field.\n\nTEXT ELEMENTS exactly as written: the main title is massive broken fractured typography reading “OBLIVIONIS”, treated as a physical layer in the scene, with her body and forearm cutting through the letters; directly below the main title, a short subtitle reads “I do not fear forgetting”; at the very bottom, a short tagline reads “Lacus Oblivionis”. Leave clean empty space at the bottom-left corner for poster credits to be added later. Render only these text elements.",
+          "source_node_id": "56"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        },
+        {
+          "kind": "text_encoder",
+          "name": "qwen3-vl-4b-heretic.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "krea2_turbo_int8_convrot.safetensors"
+        }
+      ]
+    },
+    {
+      "image_id": "img_bd8ae1ea8c82",
+      "ordinal": 1,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/5bed0615ced3f92acd709279f689f7751454195719.png",
+      "width": 2720,
+      "height": 1536,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_bd8ae1ea8c82.webp",
+          "width": 360,
+          "height": 203
+        },
+        "preview": {
+          "path": "media/preview/img_bd8ae1ea8c82.webp",
+          "width": 1440,
+          "height": 813
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "A cinematic poster artwork featuring Mutsumi Wakaba (Mortis) from BanG Dream! Ave Mujica, standing on the left third of the frame, her body angled toward the empty negative space on the right. She has long, pale grayish-green hair that falls past her shoulders and falls over and partly covers her ears, and striking gold eyes with a quiet, almost doll-like stillness. She has ordinary human ear anatomy, small rounded human ears, and a natural ear shape. She wears her Mortis stage attire: a dark, gothic-inspired ensemble featuring a black dress with a capelet, a dark red beret-style headwear, a high-collared cravat with a gem at the throat, and sheer, puffy sleeves that reveal her shoulders. A black lace mask with a subtle daisy motif covers the upper half of her face, but her gold eyes remain visible, and the mask ribbons pass near and partly cover the ear area. Perfectly normal human anatomy, natural human hands with five fingers. Poster-style composition, strong asymmetric balance. A leading line of blurred, thorny vines and scattered white daisy petals extends from the out-of-focus foreground toward her silent figure, pulling the eye inward. Out-of-focus foreground framing via soft silhouettes of dark rose stems and fragmented guitar strings. In the background, a massive, asymmetrical cracked bell tower looms, its surface overgrown with petrified white flowers, referencing the “dead lake” imagery of Lacus Mortis; the tower leans precariously, dominating the right side of the sky as a monumental background object. A deep, layered stage environment: a dimly lit, abandoned cathedral-like hall with shattered stained glass and cold mist, hard spotlight cutting diagonally across the frame, half-shadow on the face, sharp rim light on hair and accessories. High contrast, heavy film grain, painterly impasto texture, crisp line art, cinematic depth of field.\n\nTEXT ELEMENTS exactly as written: the main title is massive broken fractured typography reading “MORTIS”, treated as a physical layer in the scene, with her body and the neck of her guitar cutting through the letters; directly below the main title, a short subtitle reads “I do not fear death”; at the very bottom, a short tagline reads “Lacus Mortis”. Leave clean negative space at the bottom-left corner for poster credits to be added later. No other words, no extra letters, no gibberish.",
+          "source_node_id": "56"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        },
+        {
+          "kind": "text_encoder",
+          "name": "qwen3-vl-4b-heretic.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "krea2_turbo_int8_convrot.safetensors"
+        }
+      ]
+    },
+    {
+      "image_id": "img_e134cdeea563",
+      "ordinal": 2,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/f8b3b4d84150656fe03fce38fdcbec2a1454195719.png",
+      "width": 2720,
+      "height": 1536,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_e134cdeea563.webp",
+          "width": 360,
+          "height": 203
+        },
+        "preview": {
+          "path": "media/preview/img_e134cdeea563.webp",
+          "width": 1440,
+          "height": 813
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "A cinematic poster artwork featuring Nyamu Yūtenji (Amoris) from *BanG Dream! Ave Mujica*, standing on the right third of the frame, her body angled toward the empty negative space on the left. She has a short, messy, muted-purple bob haircut and large, pink, slightly downturned eyes, with a characteristically curved, expressive mouth. She wears her Amoris stage attire: a black lace mask with moth orchid motifs covering most of the upper half of her face while leaving her pink eyes visible; a black striped high-collared vest over a sheer black shirt with a red low-cut top; a black corset with two long flaps reaching her lower legs; three white pearl necklaces and a pink gem at the center of the collar; red shorts with straps buckling to black translucent knee-high socks; and red pump heels. She has completely normal human anatomy, with standard human ears and exactly five fingers on each hand. Poster-style composition, strong asymmetric balance. A leading line of blurred drumsticks, scattered pearl beads, and translucent orchid petals extends from the out-of-focus foreground toward her waist and hands, pulling the eye from the bottom edge into the midground. The out-of-focus foreground framing is composed entirely of soft silhouettes of cymbal edges and hanging chain links; there are absolutely no microphones and no vocal stands in the scene. In the background, a massive, asymmetrical broken crescent moon arcs across the upper left, its inner curve glowing with a warm rose-gold light that spills down like a shoreline, referencing the “Bay of Love” (Sinus Amoris); a dark, still tidal flat reflects the glow far below, making the moon a monumental background object consistent with the Ave Mujica lunar-stage cosmology. A deep, layered stage environment: a dimly lit burlesque theater dissolving into a lunar coast, hard spotlight cutting diagonally across the frame, half-shadow on the face, sharp rim light on hair and accessories. High contrast, heavy film grain, painterly impasto texture, crisp line art, cinematic depth of field.\n\nTEXT ELEMENTS exactly as written: the main title is massive broken fractured typography reading “AMORIS”, treated as a physical layer in the scene, with her body and one raised drumstick cutting through the letters; directly below the main title, a short subtitle reads “I do not fear love”; at the very bottom, a short tagline reads “Sinus Amoris”. Leave clean negative space at the bottom-left corner for poster credits to be added later. No other words, no extra letters, no gibberish.",
+          "source_node_id": "56"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        },
+        {
+          "kind": "text_encoder",
+          "name": "qwen3-vl-4b-heretic.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "krea2_turbo_int8_convrot.safetensors"
+        }
+      ]
+    },
+    {
+      "image_id": "img_63066ad3d16c",
+      "ordinal": 3,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/18427cba1ddc241056d6e94f3f2972f01454195719.png",
+      "width": 2720,
+      "height": 1536,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_63066ad3d16c.webp",
+          "width": 360,
+          "height": 203
+        },
+        "preview": {
+          "path": "media/preview/img_63066ad3d16c.webp",
+          "width": 1440,
+          "height": 813
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "A cinematic poster artwork featuring Misumi Uika (Doloris) from *BanG Dream! Ave Mujica*, standing on the left third of the frame, her body angled toward the empty negative space on the right. She has shoulder-length platinum blonde hair and gentle, lavender eyes, wearing an asymmetrical black lace mask with a marigold motif that completely covers the upper half of her face while leaving her eyes visible. She is dressed in her exact Doloris stage attire: an off-white frilly collar, a black dress with a red inner lining, a translucent off-white skirt layered underneath, a brown corset adorned with small belts at the bottom, gold buttons running down the center of the top, a gold gem on her chest, black shorts, gray socks, and black pumps. Perfectly normal human anatomy, (elf ears:-1.5), (animal ears:-1.5), (extra fingers:-1.5), (humanoid hands with five fingers:1.2). Poster-style composition, strong asymmetric balance. A leading line of blurred guitar strings, drifting marigold petals, and translucent tear-shaped fragments extends from the out-of-focus foreground toward her hands and waist, pulling the eye from the bottom edge into the midground. Out-of-focus foreground framing featuring a single microphone stand positioned directly in front of her body, along with soft silhouettes of pale flower petals, (multiple microphone stands:-1.5), (symmetrical foreground framing:-1.2). In the background, a massive, asymmetrical tear-shaped lunar basin dominates the upper right, its jagged rim broken and uneven, with pale blue-violet light seeping from deep cracks like slow tears, referencing the “Lake of Sorrow” (Lacus Doloris). A deep, layered stage environment: a dimly lit, water-stained theater dissolving into a lunar wasteland. Hard spotlight cutting diagonally across the frame, half-shadow on the face, sharp rim light on hair and accessories. High contrast, heavy film grain, painterly impasto texture, crisp line art, cinematic depth of field.\n\nTEXT ELEMENTS exactly as written: the main title is massive broken fractured typography reading “DOLORIS”, treated as a physical layer in the scene, with her body and the neck of her guitar cutting through the letters; directly below the main title, a short subtitle reads “I do not fear sorrow”; at the very bottom, a short tagline reads “Lacus Doloris”. Leave clean negative space at the bottom-left corner for poster credits to be added later. No other words, no extra letters, no gibberish.",
+          "source_node_id": "56"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        },
+        {
+          "kind": "text_encoder",
+          "name": "qwen3-vl-4b-heretic.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "krea2_turbo_int8_convrot.safetensors"
+        }
+      ]
+    },
+    {
+      "image_id": "img_bd8750a16aca",
+      "ordinal": 4,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/da8a6a0819d1831dcb5b674a387749ac1454195719.png",
+      "width": 2720,
+      "height": 1536,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_bd8750a16aca.webp",
+          "width": 360,
+          "height": 203
+        },
+        "preview": {
+          "path": "media/preview/img_bd8750a16aca.webp",
+          "width": 1440,
+          "height": 813
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "A cinematic poster artwork featuring Umiri Yahata (Timoris) from *BanG Dream! Ave Mujica*, positioned on the right third of the frame. She is captured from a slightly low angle to emphasize her authority, but without distorting her proportions, her body turned in a sharp three-quarter profile away from the viewer while her head turns back to look directly over her shoulder with a piercing, icy gaze. She stands with her feet naturally close together, one foot slightly forward in a graceful, deliberate step, projecting a cold, dominant presence. She has shoulder-length black hair that spikes slightly at the ends, angular turquoise eyes, and a black lace face mask covering only her mouth and nose with a vivid red spider lily motif. She wears an off-white button-up long-sleeved shirt, a black vest with a dark-cyan gem, a red shawl with gold lining blowing dramatically in the wind, black gloves, and black high-heeled boots reaching her lower thigh. She has completely normal human anatomy, with standard human ears and exactly five fingers on each hand. She holds a massive black electric bass guitar by its neck, the instrument slung diagonally across her back, its long neck pointing toward the empty negative space on the left. Poster-style composition, strong asymmetric balance. A leading line of taut bass guitar strings and glowing metallic chains extends from the out-of-focus foreground upward toward her waist and face. The out-of-focus foreground framing is composed entirely of thick, blurred crimson spider lily petals and the dark silhouette of a shattered bass amplifier cabinet; there are absolutely no microphones and no vocal stands in the scene. In the background, a massive, asymmetrical lunar basin dominates the upper left, its rim fractured into jagged, unsettling shards floating in the air, with a cold, sickly pale glow and glowing blue embers seeping from the deep cracks like a frozen lake of dread, referencing the “Lake of Fear” (Lacus Timoris). A deep, layered environment: a ruined, dimly lit gothic cathedral with shattered stained glass, dissolving into a barren, cratered lunar plain. Hard spotlight cutting diagonally across the frame, half-shadow on her face, sharp rim light on her hair and accessories. High contrast, heavy film grain, painterly impasto texture, crisp line art, cinematic depth of field.\n\nTEXT ELEMENTS exactly as written: the main title is massive broken fractured typography reading “TIMORIS”, treated as a physical layer in the scene, with her body and the diagonal bass guitar neck aggressively cutting through the letters, the cracks in the letters glowing with a faint red light; directly below the main title, a short subtitle reads “I do not fear being afraid”; at the very bottom, a short tagline reads “Lacus Timoris”. Leave clean negative space at the bottom-left corner for poster credits to be added later. No other words, no extra letters, no gibberish.",
+          "source_node_id": "56"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        },
+        {
+          "kind": "text_encoder",
+          "name": "qwen3-vl-4b-heretic.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "krea2_turbo_int8_convrot.safetensors"
+        }
+      ]
+    }
+  ]
+}

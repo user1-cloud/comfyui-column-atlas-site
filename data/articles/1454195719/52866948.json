@@ -1,0 +1,242 @@
+{
+  "schema_version": "1.0.0",
+  "article_id": "52866948",
+  "author_uid": "1454195719",
+  "title": "尝试用5060生图",
+  "url": "https://www.bilibili.com/read/cv52866948",
+  "published_at": "2026-09-06T16:19:58+08:00",
+  "updated_at": "2026-09-06T16:19:58+08:00",
+  "cover_image_id": "img_6bee1d4682dc",
+  "workflow_image_count": 4,
+  "image_count": 4,
+  "images": [
+    {
+      "image_id": "img_6bee1d4682dc",
+      "ordinal": 0,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/a3b3957a36e116d4e30d28f555c41b801454195719.png",
+      "width": 6272,
+      "height": 2688,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_6bee1d4682dc.webp",
+          "width": 360,
+          "height": 154
+        },
+        "preview": {
+          "path": "media/preview/img_6bee1d4682dc.webp",
+          "width": 1440,
+          "height": 617
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "hanozuku,ningen mame,[yoneyama mai],[midori foo],[mika pikazo],ciloranko,\nmasterpiece, best quality, ultra detailed, anime illustration, 21:9 cinematic widescreen, wide panoramic shot, soft volumetric atmospheric haze, diffused rim light, dreamy ambient lighting, subtle lens flare, muted desaturated color palette, cinematic color grading, depth of field, bokeh, one lone young character, distant vast environment, quiet melancholy atmosphere, soft particle floating in air, subtle film grain, soft shadow, wide composition, strong sense of space, moody serene vibe, intricate background details, soft cel shading, gentle color bleed\n\ncinematic lighting, dramatic hard rim light, high contrast, dutch angle, strong visual impact, sharp focus, depth of field, close-up bust shot, 1girl, endministrator_(arknights), solo, blue eyes, black hair, short hair, x hair ornament, hooded coat, turtleneck, ribbed sweater, long sleeves, black pantyhose, short shorts, black footwear, intense combat face, furrowed brows, sharp narrowed eyes, stern fierce expression, clenched jaw, cold piercing gaze, tense facial muscles, ready for battle, dark baroque ruined hall background, volumetric god rays, floating dust particles, intricate metal details, realistic fabric texture, dramatic atmosphere, endfield style\n\n\n,masterpiece,best quality,amazing quality,",
+          "source_node_id": "105:118:111"
+        },
+        {
+          "role": "negative",
+          "text": "bad quality,worst quality,worst detail,sketch,censor,",
+          "source_node_id": "105:118:110"
+        }
+      ],
+      "lora_usages": [
+        {
+          "model_key": "lora_sha256_51e0ca81da158334a9c7148a1e6d38dbc70e0f3678c657a2534e764eb6a4c460",
+          "enabled": true,
+          "stack_order": 0,
+          "strength_model": 0.5,
+          "strength_clip": 0.54,
+          "source_node_id": "13"
+        },
+        {
+          "model_key": "lora_sha256_51e0ca81da158334a9c7148a1e6d38dbc70e0f3678c657a2534e764eb6a4c460",
+          "enabled": true,
+          "stack_order": 1,
+          "strength_model": 0.43,
+          "strength_clip": 0.49,
+          "source_node_id": "46"
+        }
+      ],
+      "base_models": [
+        {
+          "kind": "checkpoint",
+          "name": "wailllustriousSDXL_v170.safetensors"
+        }
+      ]
+    },
+    {
+      "image_id": "img_7891ccba74ec",
+      "ordinal": 1,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/ba263a1a505d3c73a4e3f7590266f19f1454195719.png",
+      "width": 6272,
+      "height": 2688,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_7891ccba74ec.webp",
+          "width": 360,
+          "height": 154
+        },
+        "preview": {
+          "path": "media/preview/img_7891ccba74ec.webp",
+          "width": 1440,
+          "height": 617
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "hanozuku,ningen mame,[yoneyama mai],[midori foo],[mika pikazo],ciloranko,\nmasterpiece, best quality, ultra detailed, anime illustration, 21:9 cinematic widescreen, wide panoramic shot, soft volumetric atmospheric haze, diffused rim light, dreamy ambient lighting, subtle lens flare, muted desaturated color palette, cinematic color grading, depth of field, bokeh, one lone young character, distant vast environment, quiet melancholy atmosphere, soft particle floating in air, subtle film grain, soft shadow, wide composition, strong sense of space, moody serene vibe, intricate background details, soft cel shading, gentle color bleed\n\nmasterpiece, best quality, 8k, ultra detailed, cinematic lighting, dramatic hard rim light, high contrast, dutch angle, strong visual impact, sharp focus, depth of field, close-up bust shot, 1girl, perlica_(arknights), head wings, light blonde long hair, blue eyes, white open jacket, off‑shoulder, sleeveless dress, two‑tone gloves, black pantyhose, thigh strap, belt, belt pouch, strappy heels, intense combat face, furrowed brows, sharp narrowed eyes, stern fierce expression, clenched jaw, cold piercing gaze, tense facial muscles, ready for battle, dark baroque ruined hall background, volumetric god rays, floating dust particles, intricate metal details, realistic fabric texture, dramatic atmosphere, endfield style\n\n\n\n,masterpiece,best quality,amazing quality,",
+          "source_node_id": "105:118:111"
+        },
+        {
+          "role": "negative",
+          "text": "bad quality,worst quality,worst detail,sketch,censor,",
+          "source_node_id": "105:118:110"
+        }
+      ],
+      "lora_usages": [
+        {
+          "model_key": "lora_sha256_0e4a194eb6f7e3e6b75fe62bffeec0d3d9ae9917862712f9b0e1e8957f8920c9",
+          "enabled": true,
+          "stack_order": 0,
+          "strength_model": 0.5,
+          "strength_clip": 0.54,
+          "source_node_id": "13"
+        },
+        {
+          "model_key": "lora_sha256_0e4a194eb6f7e3e6b75fe62bffeec0d3d9ae9917862712f9b0e1e8957f8920c9",
+          "enabled": true,
+          "stack_order": 1,
+          "strength_model": 0.43,
+          "strength_clip": 0.49,
+          "source_node_id": "46"
+        }
+      ],
+      "base_models": [
+        {
+          "kind": "checkpoint",
+          "name": "wailllustriousSDXL_v170.safetensors"
+        }
+      ]
+    },
+    {
+      "image_id": "img_2bc5bf0b46ce",
+      "ordinal": 2,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/02e5370ad31885200adac0df5c78efb31454195719.png",
+      "width": 6272,
+      "height": 2688,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_2bc5bf0b46ce.webp",
+          "width": 360,
+          "height": 154
+        },
+        "preview": {
+          "path": "media/preview/img_2bc5bf0b46ce.webp",
+          "width": 1440,
+          "height": 617
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "hanozuku, ningen mame, [yoneyama mai], [midori foo], [mika pikazo], ciloranko,\n\nmasterpiece, best quality, 8k, ultra detailed, cinematic lighting, dramatic hard rim light, high contrast, dutch angle, strong visual impact, sharp focus, depth of field, close-up bust shot, \n1girl, Si (Arknights), light green hair, black hair, streaked hair, double bun, low_twintails, metal headpiece, hair intakes, blue eyes, red eyeliner, long earrings, thigh strap, gradient arms, colored extremities, chest jewelry, pointed ears, dragon horns, dragon tail, halterneck, sleeveless dress, layered skirt, chest cutout, detached sleeves, wide sleeves, yellow bead bracelet, white thigh strap, gradient socks, ankle socks, black boots, intense combat face, furrowed brows, sharp narrowed eyes, stern fierce expression, clenched jaw, cold piercing gaze, tense facial muscles, ready for battle, \n\nrainy forest background, dense forest, heavy rain, endfield style",
+          "source_node_id": "105:118:111"
+        },
+        {
+          "role": "negative",
+          "text": "bad quality,worst quality,worst detail,sketch,censor, watermark, text, signature, logo, stamp",
+          "source_node_id": "105:118:110"
+        }
+      ],
+      "lora_usages": [
+        {
+          "model_key": "lora_sha256_e3d8e6c439cbc80e709f0818ab1b1b87954c78e261f5da941e6cef039ac01a07",
+          "enabled": true,
+          "stack_order": 0,
+          "strength_model": 0.86,
+          "strength_clip": 0.82,
+          "source_node_id": "13"
+        },
+        {
+          "model_key": "lora_sha256_e3d8e6c439cbc80e709f0818ab1b1b87954c78e261f5da941e6cef039ac01a07",
+          "enabled": true,
+          "stack_order": 1,
+          "strength_model": 0.78,
+          "strength_clip": 0.74,
+          "source_node_id": "46"
+        }
+      ],
+      "base_models": [
+        {
+          "kind": "checkpoint",
+          "name": "wailllustriousSDXL_v170.safetensors"
+        }
+      ]
+    },
+    {
+      "image_id": "img_4910c1d1df70",
+      "ordinal": 3,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/a27f9660a1cc95ebf2a45e6923eec1151454195719.png",
+      "width": 6272,
+      "height": 2688,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_4910c1d1df70.webp",
+          "width": 360,
+          "height": 154
+        },
+        "preview": {
+          "path": "media/preview/img_4910c1d1df70.webp",
+          "width": 1440,
+          "height": 617
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "hanozuku, ningen mame, [yoneyama mai], [midori foo], [mika pikazo], ciloranko,\nmasterpiece, best quality, 8k, ultra detailed, cinematic lighting, dramatic hard rim light, high contrast, dutch angle, strong visual impact, sharp focus, depth of field, close-up bust shot, 1girl\n\ntyphoeusendfield, horn hairband, white thighhighs, detached sleeves, black gloves, bare shoulders, tail, holding bow (weapon), weapon\n\nintense combat face, furrowed brows, sharp narrowed eyes, stern fierce expression, clenched jaw, cold piercing gaze, tense facial muscles, ready for battle,\n\nvast open natural plain, wide empty grassland, dry yellow grass, cracked earth, low rocky hills in the distance, flat horizon, pale cloudy sky, wind blowing through the grass, fine sand particles floating in the air, cold silver rim light, soft overcast daylight, quiet natural wilderness, realistic fabric texture, cinematic lighting, depth of field\n",
+          "source_node_id": "105:118:111"
+        },
+        {
+          "role": "negative",
+          "text": "bad quality,worst quality,worst detail,sketch,censor, watermark, text, signature, logo, stamp, chibi, speech bubble, english text, multiple views, watermark, signature, meme",
+          "source_node_id": "105:118:110"
+        }
+      ],
+      "lora_usages": [
+        {
+          "model_key": "lora_sha256_15571cf06273d2c252fac75afe55d09707b860b2b42c59d1973d06598e00b26c",
+          "enabled": true,
+          "stack_order": 0,
+          "strength_model": 0.94,
+          "strength_clip": 0.9,
+          "source_node_id": "13"
+        },
+        {
+          "model_key": "lora_sha256_15571cf06273d2c252fac75afe55d09707b860b2b42c59d1973d06598e00b26c",
+          "enabled": true,
+          "stack_order": 1,
+          "strength_model": 0.88,
+          "strength_clip": 0.85,
+          "source_node_id": "46"
+        }
+      ],
+      "base_models": [
+        {
+          "kind": "checkpoint",
+          "name": "wailllustriousSDXL_v170.safetensors"
+        }
+      ]
+    }
+  ]
+}

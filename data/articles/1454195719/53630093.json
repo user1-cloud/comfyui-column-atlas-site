@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0.0",
+  "article_id": "53630093",
+  "author_uid": "1454195719",
+  "title": "【Krea2】听说大肥鱼在这里",
+  "url": "https://www.bilibili.com/read/cv53630093",
+  "published_at": "2026-10-27T14:58:30+08:00",
+  "updated_at": "2026-10-27T14:58:30+08:00",
+  "cover_image_id": "img_14120b2a0b88",
+  "workflow_image_count": 1,
+  "image_count": 1,
+  "images": [
+    {
+      "image_id": "img_14120b2a0b88",
+      "ordinal": 0,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/22a082e8e6c4cc3c7a9e89215ab5cd5b1454195719.png",
+      "width": 1920,
+      "height": 1088,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_14120b2a0b88.webp",
+          "width": 360,
+          "height": 204
+        },
+        "preview": {
+          "path": "media/preview/img_14120b2a0b88.webp",
+          "width": 1440,
+          "height": 816
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "Dynamic illustration. Dutch angle. A slim girl with orange hair, amber eyes, white capelet, white dress, black corset, forearm corsets, black ascot, jabot, brooch, high collar, frilled sleeves, puffy sleeves, long sleeves, orange flower on hair, black hair bow, earrings\n, In front of the DeepSeek building on a rainy evening, with word \"DeepSeek\" and DeepSeek whale logo on the building, holding an umbrella, turning her head toward the viewer, on a rainy night. ultra-wide angle, depth of field, motion blur, high contrast, facial shadow, film grain, high visual impact, high contrast.",
+          "source_node_id": "56"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "text_encoder",
+          "name": "qwen3-vl-4b-heretic.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "krea2_turbo_int8_convrot.safetensors"
+        },
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        }
+      ]
+    }
+  ]
+}

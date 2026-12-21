@@ -1,0 +1,129 @@
+{
+  "schema_version": "1.0.0",
+  "article_id": "53725834",
+  "author_uid": "1454195719",
+  "title": "哔哩哔哩图床如何决定生成式图像元数据的存续",
+  "url": "https://www.bilibili.com/read/cv53725834",
+  "published_at": "2026-11-02T20:42:24+08:00",
+  "updated_at": "2026-11-02T20:42:24+08:00",
+  "cover_image_id": "img_d34eb1eadede",
+  "workflow_image_count": 1,
+  "image_count": 4,
+  "images": [
+    {
+      "image_id": "img_d34eb1eadede",
+      "ordinal": 0,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/a7a790be8526352e365d37349c7712da1454195719.png",
+      "width": 2000,
+      "height": 1000,
+      "has_workflow": false,
+      "parse_status": "no_workflow",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_d34eb1eadede.webp",
+          "width": 360,
+          "height": 180
+        },
+        "preview": {
+          "path": "media/preview/img_d34eb1eadede.webp",
+          "width": 1440,
+          "height": 720
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    },
+    {
+      "image_id": "img_714a70a234e3",
+      "ordinal": 1,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/184d77b516bb499384e001b491e95c191454195719.png",
+      "width": 2000,
+      "height": 1080,
+      "has_workflow": false,
+      "parse_status": "no_workflow",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_714a70a234e3.webp",
+          "width": 360,
+          "height": 194
+        },
+        "preview": {
+          "path": "media/preview/img_714a70a234e3.webp",
+          "width": 1440,
+          "height": 778
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    },
+    {
+      "image_id": "img_9b4bd9186299",
+      "ordinal": 2,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/1e2b1bdef4403285276e260b993384921454195719.png",
+      "width": 2000,
+      "height": 800,
+      "has_workflow": false,
+      "parse_status": "no_workflow",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_9b4bd9186299.webp",
+          "width": 360,
+          "height": 144
+        },
+        "preview": {
+          "path": "media/preview/img_9b4bd9186299.webp",
+          "width": 1440,
+          "height": 576
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    },
+    {
+      "image_id": "img_38df52ceaf3f",
+      "ordinal": 3,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/705f56e4579d578c9bd5ef8f6f69574f1454195719.png",
+      "width": 2688,
+      "height": 1520,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_38df52ceaf3f.webp",
+          "width": 360,
+          "height": 204
+        },
+        "preview": {
+          "path": "media/preview/img_38df52ceaf3f.webp",
+          "width": 1440,
+          "height": 814
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "Dynamic cinematic illustration.\n\npolished anime illustration, refined flat coloring, delicate intricate details, precise expressive lineart, nuanced cel shading,\n\n\nyuuka \\(blue archive\\). high-angle shot, The girl sits in an office chair, holding a pen on the desk with her right hand, with her body turned partly toward the viewer. The chair faces the desk sideways.\n\ncool tone.\nFacial shadow and lighting.\nHigh contrast, film grain, depth of field, dramatic lighting, high visual impact, dynamic composition, hard-line art style, clean lineart, dreamy light and shadow in thick painting style. ",
+          "source_node_id": "56"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        },
+        {
+          "kind": "text_encoder",
+          "name": "qwen3-vl-4b-heretic.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "krea2_turbo_int8_convrot.safetensors"
+        }
+      ]
+    }
+  ]
+}

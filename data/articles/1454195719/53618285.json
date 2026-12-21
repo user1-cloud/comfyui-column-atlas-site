@@ -1,0 +1,358 @@
+{
+  "schema_version": "1.0.0",
+  "article_id": "53618285",
+  "author_uid": "1454195719",
+  "title": "【Krea2】与奶蛙环球旅行",
+  "url": "https://www.bilibili.com/read/cv53618285",
+  "published_at": "2026-10-26T20:59:57+08:00",
+  "updated_at": "2026-10-26T20:59:57+08:00",
+  "cover_image_id": "img_fc78079ab0c5",
+  "workflow_image_count": 8,
+  "image_count": 8,
+  "images": [
+    {
+      "image_id": "img_fc78079ab0c5",
+      "ordinal": 0,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/9c5daf8784382044b4c0708b91af27701454195719.png",
+      "width": 2720,
+      "height": 1536,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_fc78079ab0c5.webp",
+          "width": 360,
+          "height": 203
+        },
+        "preview": {
+          "path": "media/preview/img_fc78079ab0c5.webp",
+          "width": 1440,
+          "height": 813
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "Realistic cinematic illustration, medium shot, eye-level camera, slight wide-angle lens. NAIWA standing on the stone promenade of the Bund in Shanghai, China, beside the Huangpu River, at warm dusk. NAIWA is side-on to the camera. The Lujiazui skyline across the river is softly blurred in the background, with evening city lights beginning to glow through light mist. Large aperture, shallow depth of field, sharp focus on its face, heavy background bokeh, dramatic rim lighting, high contrast, cinematic composition, high visual impact, film grain, motion blur.",
+          "source_node_id": "56"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "text_encoder",
+          "name": "qwen3-vl-4b-heretic.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "krea2_turbo_int8_convrot.safetensors"
+        },
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        }
+      ]
+    },
+    {
+      "image_id": "img_b0faefbb1120",
+      "ordinal": 1,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/75ecd8d3397a07f2c7e9df9ab08531231454195719.png",
+      "width": 2720,
+      "height": 1536,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_b0faefbb1120.webp",
+          "width": 360,
+          "height": 203
+        },
+        "preview": {
+          "path": "media/preview/img_b0faefbb1120.webp",
+          "width": 1440,
+          "height": 813
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "Dynamic Dutch angle illustration, first-person POV. NAIWA walking ahead along the wet stone bridge Pont d'Iéna, wet stone promenade of Trocadéro toward the Eiffel Tower at blue-hour dusk. NAIWA is seen from behind at a three-quarter angle, head slightly turned back toward the camera with a soft inviting expression, gently pulling the viewer’s hand forward. The viewer’s hand enters from the lower foreground, its hand firmly holding it, arm extended in wide-angle perspective, leading the viewer toward the illuminated Eiffel Tower. The Eiffel Tower rises in the background, clearly recognizable but softly atmospheric, warm golden lights against a deep blue sky, scattered glowing bokeh from street lamps reflecting on wet pavement. Wide-angle perspective, large aperture, shallow depth of field, foreground hand and nearest pavement slightly motion-blurred, dramatic rim lighting on its silhouette, high contrast, cinematic composition, high visual impact, wet stone and railing textures, film grain, natural atmospheric perspective, motion blur from walking and wind.",
+          "source_node_id": "56"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "text_encoder",
+          "name": "qwen3-vl-4b-heretic.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "krea2_turbo_int8_convrot.safetensors"
+        },
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        }
+      ]
+    },
+    {
+      "image_id": "img_60b76297a312",
+      "ordinal": 2,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/e78e124e9063b209d8357ebcf5d5d5531454195719.png",
+      "width": 2720,
+      "height": 1536,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_60b76297a312.webp",
+          "width": 360,
+          "height": 203
+        },
+        "preview": {
+          "path": "media/preview/img_60b76297a312.webp",
+          "width": 1440,
+          "height": 813
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "Realistic cinematic illustration, medium shot, eye-level camera, slight wide-angle lens. NAIWA laughing on the busy pedestrian plaza of Times Square in New York City, USA, at night. NAIWA is captured mid-motion with a dynamic body posture, not static. The towering Times Square billboards and skyscrapers are softly blurred in the background, with vibrant neon and evening city lights beginning to glow through light mist. Large aperture, shallow depth of field, sharp focus on its face, heavy background bokeh, dramatic rim lighting, high contrast, cinematic composition, high visual impact, film grain, motion blur.",
+          "source_node_id": "56"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "text_encoder",
+          "name": "qwen3-vl-4b-heretic.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "krea2_turbo_int8_convrot.safetensors"
+        },
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        }
+      ]
+    },
+    {
+      "image_id": "img_7f6da288e454",
+      "ordinal": 3,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/93c019111815bb01ad6476ca0c82281b1454195719.png",
+      "width": 2720,
+      "height": 1536,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_7f6da288e454.webp",
+          "width": 360,
+          "height": 203
+        },
+        "preview": {
+          "path": "media/preview/img_7f6da288e454.webp",
+          "width": 1440,
+          "height": 813
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "Dynamic illustration, selfie POV, medium composition, slight wide-angle lens. NAIWA is holding an extended selfie stick, head turned toward the camera to form a strong diagonal line of motion. The Colosseum is softly blurred in the background, with warm evening city lights beginning to glow through light mist. Large aperture, shallow depth of field, sharp focus on its face, heavy background bokeh, dramatic rim lighting, high contrast, cinematic composition, high visual impact, film grain, motion blur.",
+          "source_node_id": "56"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "text_encoder",
+          "name": "qwen3-vl-4b-heretic.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "krea2_turbo_int8_convrot.safetensors"
+        },
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        }
+      ]
+    },
+    {
+      "image_id": "img_b28d84b0361f",
+      "ordinal": 4,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/03f8b35c3d00fcbb1a072d27c6a336121454195719.png",
+      "width": 2720,
+      "height": 1536,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_b28d84b0361f.webp",
+          "width": 360,
+          "height": 203
+        },
+        "preview": {
+          "path": "media/preview/img_b28d84b0361f.webp",
+          "width": 1440,
+          "height": 813
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "Realistic cinematic illustration, medium-long shot, Dutch angle, eye-level camera. NAIWA standing far away in the middle of Shibuya Crossing, Tokyo, at a rainy neon night. Its body is angled away from the camera, but its turns her head and looks directly into the lens with a calm, magnetic expression. Between the camera and it, dense crowds of pedestrians cross left and right in heavy motion blur, forming layered foreground and midground silhouettes that frame it without covering her face. A clear line of sight stays open to it face. The famous Shibuya scramble crossing is clearly recognizable: wide zebra stripes, giant neon billboards and screens glowing pink, blue and cyan, rain-slicked asphalt reflecting neon. It stands perfectly still while the crowd streaks past around it. Medium telephoto lens, compressed perspective, large aperture, shallow depth of field, focus on its face, motion-blurred pedestrians, neon bokeh, dramatic rim lighting on her silhouette, high contrast, cinematic composition, high visual impact, wet pavement textures, film grain, natural atmospheric perspective.\n\n",
+          "source_node_id": "56"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "text_encoder",
+          "name": "qwen3-vl-4b-heretic.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "krea2_turbo_int8_convrot.safetensors"
+        },
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        }
+      ]
+    },
+    {
+      "image_id": "img_5397dfbadbf3",
+      "ordinal": 5,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/963d82a8d32e8f476ee63d42f319e5211454195719.png",
+      "width": 2720,
+      "height": 1536,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_5397dfbadbf3.webp",
+          "width": 360,
+          "height": 203
+        },
+        "preview": {
+          "path": "media/preview/img_5397dfbadbf3.webp",
+          "width": 1440,
+          "height": 813
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "Interior POV from the passenger seat inside the open cabin of a Ferrari 296 GTS with the top down, camera inside the car looking at the driver NAIWA, NAIWA sitting in the driver's seat, one hand on the steering wheel, the other near the center console, turning its head to look at the viewer with a calm smile, three-quarter view of its face. The Ferrari's dashboard, steering wheel, and red leather interior fill the foreground and frame it. Through the windshield and side window: Dubai Sheikh Zayed Road at blue-hour dusk, warm golden streetlights, illuminated skyscrapers, Emirates Towers, the Burj Khalifa, cool blue dusk sky, wet asphalt reflections. Sharp focus on its face, shallow depth of field, dramatic rim lighting, high contrast, cinematic composition, film grain, motion blur outside the car.",
+          "source_node_id": "56"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "text_encoder",
+          "name": "qwen3-vl-4b-heretic.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "krea2_turbo_int8_convrot.safetensors"
+        },
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        }
+      ]
+    },
+    {
+      "image_id": "img_7bc0c3133d7e",
+      "ordinal": 6,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/f641d662f94e327d954c41a6d4d456561454195719.png",
+      "width": 2720,
+      "height": 1536,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_7bc0c3133d7e.webp",
+          "width": 360,
+          "height": 203
+        },
+        "preview": {
+          "path": "media/preview/img_7bc0c3133d7e.webp",
+          "width": 1440,
+          "height": 813
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "Realistic cinematic illustration, wide shot, slightly low-angle camera, slight wide-angle lens. NAIWA in a dynamic pose beside a dust-covered white Toyota Land Cruiser 79 Series dual-cab 4x4 pickup parked at an angle at a sunset viewpoint in Uluru, Australia, at warm golden-hour dusk. The vehicle is positioned off-center, leaving the iconic Uluru rock formation standing majestic, fully visible and unobstructed in the background. NAIWA is caught mid-motion: one foot planted on the front side step of the Land Cruiser, torso twisted toward the camera, one hand resting on its roof rack, the other arm swung back, head turned over the shoulder, forming a strong diagonal line of motion. Warm sunset glow, red desert dust haze, and distant vehicle headlights. Large aperture, shallow depth of field, sharp focus on its face, heavy background bokeh, dramatic rim lighting, high contrast, cinematic composition, film grain, motion blur.",
+          "source_node_id": "56"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "text_encoder",
+          "name": "qwen3-vl-4b-heretic.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "krea2_turbo_int8_convrot.safetensors"
+        },
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        }
+      ]
+    },
+    {
+      "image_id": "img_ea06b003a18c",
+      "ordinal": 7,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/7867feb79633be04df46770b2f3bf2c91454195719.png",
+      "width": 2720,
+      "height": 1536,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_ea06b003a18c.webp",
+          "width": 360,
+          "height": 203
+        },
+        "preview": {
+          "path": "media/preview/img_ea06b003a18c.webp",
+          "width": 1440,
+          "height": 813
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "Dynamic illustration. The NAIWA, back view standing alone at the waterfront railing on the promenade at night, both hands resting on the railing and leaning slightly forward, facing the breathtaking Victoria Harbour and Hong Kong Island skyline. Foreground railing visible in wide-angle perspective, large aperture, shallow depth of field, blurred ultra-dense neon-lit skyscrapers and glowing bokeh lights reflecting on the dark water. Dramatic rim lighting, high contrast, cinematic composition, high visual impact, wide-angle perspective for the foreground, motion blur. Wet pavement and railing textures, film grain, natural atmospheric perspective.",
+          "source_node_id": "56"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "text_encoder",
+          "name": "qwen3-vl-4b-heretic.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "krea2_turbo_int8_convrot.safetensors"
+        },
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        }
+      ]
+    }
+  ]
+}

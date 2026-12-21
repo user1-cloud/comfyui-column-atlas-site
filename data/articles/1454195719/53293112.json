@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0.0",
+  "article_id": "53293112",
+  "author_uid": "1454195719",
+  "title": "根本没有这种大肥鱼",
+  "url": "https://www.bilibili.com/read/cv53293112",
+  "published_at": "2026-10-04T22:56:01+08:00",
+  "updated_at": "2026-10-04T22:56:01+08:00",
+  "cover_image_id": "img_efceaed1b8ef",
+  "workflow_image_count": 1,
+  "image_count": 1,
+  "images": [
+    {
+      "image_id": "img_efceaed1b8ef",
+      "ordinal": 0,
+      "original_url": "https://i0.hdslb.com/bfs/new_dyn/91a4cc825917ade1bf09b26b09dd1dfa1454195719.png",
+      "width": 2368,
+      "height": 1792,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_efceaed1b8ef.webp",
+          "width": 360,
+          "height": 272
+        },
+        "preview": {
+          "path": "media/preview/img_efceaed1b8ef.webp",
+          "width": 1440,
+          "height": 1090
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "A high‑quality masterpiece in 3D‑to‑2D style.\nDutch‑angle shot, deepseek_whale_girl with whale fin ears and blue whale tail wearing a jacket,  cross‑legged sitting on the floor in the corner, holding a pistol in his right hand, looking at the camera. Behind her are dilapidated concrete walls. The blue whale tail presses against the wall. The tip of a whale's tail is two‑lobed. Facial lighting and shadows.\nShallow depth of field, strong light‑shadow contrast, realistic background and stylized anime‑style characters, stylized realistic photographic texture.",
+          "source_node_id": "56"
+        }
+      ],
+      "lora_usages": [],
+      "base_models": [
+        {
+          "kind": "text_encoder",
+          "name": "qwen3-vl-4b-heretic.safetensors"
+        },
+        {
+          "kind": "unet",
+          "name": "krea2_turbo_mxfp8.safetensors"
+        },
+        {
+          "kind": "vae",
+          "name": "qwen_image_vae.safetensors"
+        }
+      ]
+    }
+  ]
+}

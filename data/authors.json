@@ -2,15 +2,9 @@
   "schema_version": "1.0.0",
   "authors": [
     {
-      "uid": "900000000001",
-      "name": "示例作者甲",
-      "profile_url": "https://space.bilibili.com/900000000001",
-      "avatar_url": null
-    },
-    {
-      "uid": "900000000002",
-      "name": "示例作者乙",
-      "profile_url": "https://space.bilibili.com/900000000002",
+      "uid": "1454195719",
+      "name": "LoginAnonymous",
+      "profile_url": "https://space.bilibili.com/1454195719",
       "avatar_url": null
     }
   ]
