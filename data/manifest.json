@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0.0",
+  "site": {
+    "default_locale": "zh-CN",
+    "locales": [
+      "zh-CN",
+      "en"
+    ],
+    "base": "/",
+    "title": "ComfyUI 专栏图鉴",
+    "description": "A public atlas of ComfyUI workflows, prompts and LoRA usage shared in Bilibili columns."
+  },
+  "counts": {
+    "articles_published": 2,
+    "articles_excluded_without_workflow": 1,
+    "images_total": 4,
+    "images_failed": 0,
+    "models_total": 3,
+    "models_not_checked": 3
+  },
+  "files": {
+    "authors": "authors.json",
+    "articles_index": "articles.index.json",
+    "models_index": "models.index.json",
+    "report": "report.json",
+    "search": {
+      "zh-CN": "search/zh-CN.json",
+      "en": "search/en.json"
+    },
+    "article_files": [
+      "articles/900000000001/1000001.json",
+      "articles/900000000002/1000002.json"
+    ]
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "schema_version": "1.0.0",
+  "article_id": "1000001",
+  "author_uid": "900000000001",
+  "title": "示例专栏：城市夜景与胶片质感",
+  "url": "https://www.bilibili.com/read/cv1000001",
+  "published_at": "2000-01-01T00:00:00+08:00",
+  "updated_at": null,
+  "cover_image_id": "img_16ad41f843fd",
+  "workflow_image_count": 2,
+  "image_count": 2,
+  "images": [
+    {
+      "image_id": "img_16ad41f843fd",
+      "ordinal": 0,
+      "original_url": "https://example.invalid/fixture/city-night.png",
+      "width": 960,
+      "height": 640,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_16ad41f843fd.webp",
+          "width": 360,
+          "height": 240
+        },
+        "preview": {
+          "path": "media/preview/img_16ad41f843fd.webp",
+          "width": 960,
+          "height": 640
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "cinematic city street at night, 35mm film grain, neon reflections, wet asphalt, medium shot",
+          "source_node_id": "10"
+        },
+        {
+          "role": "negative",
+          "text": "low quality, blurry, watermark",
+          "source_node_id": "11"
+        }
+      ],
+      "lora_usages": [
+        {
+          "model_key": "lora_name_film-grain-xl",
+          "enabled": true,
+          "stack_order": 0,
+          "strength_model": 0.8,
+          "strength_clip": 0.6,
+          "source_node_id": "20"
+        },
+        {
+          "model_key": "lora_name_neon-lights",
+          "enabled": true,
+          "stack_order": 1,
+          "strength_model": 0.6,
+          "strength_clip": 0.6,
+          "source_node_id": "21"
+        }
+      ],
+      "base_models": [
+        {
+          "kind": "checkpoint",
+          "name": "synthetic-sdxl-base.safetensors"
+        },
+        {
+          "kind": "text_encoder",
+          "name": "synthetic-clip-l.safetensors"
+        },
+        {
+          "kind": "vae",
+          "name": "synthetic-vae.safetensors"
+        }
+      ]
+    },
+    {
+      "image_id": "img_ff35e4e993da",
+      "ordinal": 1,
+      "original_url": "https://example.invalid/fixture/traveler.png",
+      "width": 720,
+      "height": 960,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_ff35e4e993da.webp",
+          "width": 360,
+          "height": 480
+        },
+        "preview": {
+          "path": "media/preview/img_ff35e4e993da.webp",
+          "width": 720,
+          "height": 960
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "portrait of a synthetic traveler, soft window light, 85mm lens, detailed background",
+          "source_node_id": "10"
+        },
+        {
+          "role": "negative",
+          "text": "low quality, watermark",
+          "source_node_id": "11"
+        }
+      ],
+      "lora_usages": [
+        {
+          "model_key": "lora_name_film-grain-xl",
+          "enabled": true,
+          "stack_order": 0,
+          "strength_model": 0.5,
+          "strength_clip": 0.5,
+          "source_node_id": "20"
+        },
+        {
+          "model_key": "lora_name_unlisted-style",
+          "enabled": true,
+          "stack_order": 1,
+          "strength_model": 1.0,
+          "strength_clip": 1.0,
+          "source_node_id": "21"
+        }
+      ],
+      "base_models": [
+        {
+          "kind": "checkpoint",
+          "name": "synthetic-sdxl-base.safetensors"
+        },
+        {
+          "kind": "text_encoder",
+          "name": "synthetic-clip-l.safetensors"
+        },
+        {
+          "kind": "vae",
+          "name": "synthetic-vae.safetensors"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0.0",
+  "locale": "zh-CN",
+  "documents": [
+    {
+      "id": "900000000001:1000001",
+      "type": "article",
+      "title": "示例专栏：城市夜景与胶片质感",
+      "author": "示例作者甲",
+      "text": "示例专栏：城市夜景与胶片质感 示例作者甲 film-grain-xl neon-lights unlisted-style synthetic-sdxl-base.safetensors synthetic-clip-l.safetensors synthetic-vae.safetensors cinematic city street at night, 35mm film grain, neon reflections, wet asphalt, medium shot low quality, blurry, watermark portrait of a synthetic traveler, soft window light, 85mm lens, detailed background low quality, watermark",
+      "models": [
+        "film-grain-xl",
+        "neon-lights",
+        "unlisted-style"
+      ],
+      "author_uid": "900000000001",
+      "article_id": "1000001",
+      "published_at": "2000-01-01T00:00:00+08:00",
+      "thumbnail_path": "media/thumb/img_16ad41f843fd.webp"
+    },
+    {
+      "id": "900000000002:1000002",
+      "type": "article",
+      "title": "示例专栏：LoRA 叠层与权重对比",
+      "author": "示例作者乙",
+      "text": "示例专栏：LoRA 叠层与权重对比 示例作者乙 film-grain-xl synthetic-sdxl-base.safetensors synthetic-clip-l.safetensors synthetic-vae.safetensors abstract layered shapes, studio lighting, test chart low quality, watermark",
+      "models": [
+        "film-grain-xl"
+      ],
+      "author_uid": "900000000002",
+      "article_id": "1000002",
+      "published_at": "2000-01-02T00:00:00+08:00",
+      "thumbnail_path": "media/thumb/img_95c77601eee3.webp"
+    }
+  ]
+}

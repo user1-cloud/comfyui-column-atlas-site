@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.0.0",
+  "article_id": "1000002",
+  "author_uid": "900000000002",
+  "title": "示例专栏：LoRA 叠层与权重对比",
+  "url": "https://www.bilibili.com/read/cv1000002",
+  "published_at": "2000-01-02T00:00:00+08:00",
+  "updated_at": null,
+  "cover_image_id": "img_95c77601eee3",
+  "workflow_image_count": 1,
+  "image_count": 2,
+  "images": [
+    {
+      "image_id": "img_95c77601eee3",
+      "ordinal": 0,
+      "original_url": "https://example.invalid/fixture/abstract-b.png",
+      "width": 800,
+      "height": 600,
+      "has_workflow": true,
+      "parse_status": "ok",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_95c77601eee3.webp",
+          "width": 360,
+          "height": 270
+        },
+        "preview": {
+          "path": "media/preview/img_95c77601eee3.webp",
+          "width": 800,
+          "height": 600
+        }
+      },
+      "prompt_entries": [
+        {
+          "role": "positive",
+          "text": "abstract layered shapes, studio lighting, test chart",
+          "source_node_id": "10"
+        },
+        {
+          "role": "negative",
+          "text": "low quality, watermark",
+          "source_node_id": "11"
+        }
+      ],
+      "lora_usages": [
+        {
+          "model_key": "lora_name_film-grain-xl",
+          "enabled": true,
+          "stack_order": 0,
+          "strength_model": 1.0,
+          "strength_clip": 1.0,
+          "source_node_id": "20"
+        }
+      ],
+      "base_models": [
+        {
+          "kind": "checkpoint",
+          "name": "synthetic-sdxl-base.safetensors"
+        },
+        {
+          "kind": "text_encoder",
+          "name": "synthetic-clip-l.safetensors"
+        },
+        {
+          "kind": "vae",
+          "name": "synthetic-vae.safetensors"
+        }
+      ]
+    },
+    {
+      "image_id": "img_a077369b2331",
+      "ordinal": 1,
+      "original_url": "https://example.invalid/fixture/plain-photo.png",
+      "width": 600,
+      "height": 400,
+      "has_workflow": false,
+      "parse_status": "no_workflow",
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_a077369b2331.webp",
+          "width": 360,
+          "height": 240
+        },
+        "preview": {
+          "path": "media/preview/img_a077369b2331.webp",
+          "width": 600,
+          "height": 400
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    }
+  ]
+}

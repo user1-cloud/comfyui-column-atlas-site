@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0.0",
+  "status": "complete",
+  "counts": {
+    "articles_published": 2,
+    "articles_excluded_without_workflow": 1,
+    "images_total": 4,
+    "images_failed": 0,
+    "models_total": 3,
+    "models_not_checked": 3
+  },
+  "issues": []
+}

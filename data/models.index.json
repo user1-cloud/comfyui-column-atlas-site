@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0.0",
+  "models": [
+    {
+      "model_key": "lora_name_film-grain-xl",
+      "kind": "lora",
+      "marker": "film-grain-xl",
+      "local_filename": null,
+      "sha256": null,
+      "local_status": "not_checked",
+      "civitai_status": "not_checked",
+      "civitai": null,
+      "usages": [
+        {
+          "author_uid": "900000000001",
+          "article_id": "1000001",
+          "image_id": "img_16ad41f843fd",
+          "strength_model": 0.8,
+          "strength_clip": 0.6
+        },
+        {
+          "author_uid": "900000000001",
+          "article_id": "1000001",
+          "image_id": "img_ff35e4e993da",
+          "strength_model": 0.5,
+          "strength_clip": 0.5
+        },
+        {
+          "author_uid": "900000000002",
+          "article_id": "1000002",
+          "image_id": "img_95c77601eee3",
+          "strength_model": 1.0,
+          "strength_clip": 1.0
+        }
+      ]
+    },
+    {
+      "model_key": "lora_name_neon-lights",
+      "kind": "lora",
+      "marker": "neon-lights",
+      "local_filename": null,
+      "sha256": null,
+      "local_status": "not_checked",
+      "civitai_status": "not_checked",
+      "civitai": null,
+      "usages": [
+        {
+          "author_uid": "900000000001",
+          "article_id": "1000001",
+          "image_id": "img_16ad41f843fd",
+          "strength_model": 0.6,
+          "strength_clip": 0.6
+        }
+      ]
+    },
+    {
+      "model_key": "lora_name_unlisted-style",
+      "kind": "lora",
+      "marker": "unlisted-style",
+      "local_filename": null,
+      "sha256": null,
+      "local_status": "not_checked",
+      "civitai_status": "not_checked",
+      "civitai": null,
+      "usages": [
+        {
+          "author_uid": "900000000001",
+          "article_id": "1000001",
+          "image_id": "img_ff35e4e993da",
+          "strength_model": 1.0,
+          "strength_clip": 1.0
+        }
+      ]
+    }
+  ]
+}

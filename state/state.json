@@ -1,0 +1,115 @@
+{
+  "adapter_versions": {
+    "bilibili": "bilibili-fixture-1",
+    "media": "1",
+    "parser": "1"
+  },
+  "columns": {
+    "900000000001:1000001": {
+      "image_count": 2,
+      "published_at": "2000-01-01T00:00:00+08:00",
+      "source_hash": "fixture-source-1000001",
+      "status": "published",
+      "title": "示例专栏：城市夜景与胶片质感",
+      "updated_at": null,
+      "url": "https://www.bilibili.com/read/cv1000001",
+      "valid_image_count": 2
+    },
+    "900000000002:1000002": {
+      "image_count": 2,
+      "published_at": "2000-01-02T00:00:00+08:00",
+      "source_hash": "fixture-source-1000002",
+      "status": "published",
+      "title": "示例专栏：LoRA 叠层与权重对比",
+      "updated_at": null,
+      "url": "https://www.bilibili.com/read/cv1000002",
+      "valid_image_count": 1
+    },
+    "900000000002:1000003": {
+      "image_count": 1,
+      "published_at": "2000-01-03T00:00:00+08:00",
+      "source_hash": "fixture-source-1000003",
+      "status": "excluded",
+      "title": "示例专栏：仅含展示图（无工作流）",
+      "updated_at": null,
+      "url": "https://www.bilibili.com/read/cv1000003",
+      "valid_image_count": 0
+    }
+  },
+  "list_snapshots": {
+    "900000000001": [
+      {
+        "article_id": "1000001",
+        "author_name": "示例作者甲",
+        "author_uid": "900000000001",
+        "cover_url": "https://example.invalid/fixture/city-night.png",
+        "fingerprint": "fixture-list-1000001",
+        "published_at": "2000-01-01T00:00:00+08:00",
+        "summary": "演示用专栏：两张带 ComfyUI 工作流的图片。",
+        "title": "示例专栏：城市夜景与胶片质感",
+        "updated_at": null,
+        "url": "https://www.bilibili.com/read/cv1000001"
+      }
+    ],
+    "900000000002": [
+      {
+        "article_id": "1000002",
+        "author_name": "示例作者乙",
+        "author_uid": "900000000002",
+        "cover_url": "https://example.invalid/fixture/abstract-b.png",
+        "fingerprint": "fixture-list-1000002",
+        "published_at": "2000-01-02T00:00:00+08:00",
+        "summary": "演示用专栏：含工作流图片与纯展示图片。",
+        "title": "示例专栏：LoRA 叠层与权重对比",
+        "updated_at": null,
+        "url": "https://www.bilibili.com/read/cv1000002"
+      },
+      {
+        "article_id": "1000003",
+        "author_name": "示例作者乙",
+        "author_uid": "900000000002",
+        "cover_url": "https://example.invalid/fixture/excluded.png",
+        "fingerprint": "fixture-list-1000003",
+        "published_at": "2000-01-03T00:00:00+08:00",
+        "summary": "演示用专栏：没有任何工作流元数据，公开数据中应被排除。",
+        "title": "示例专栏：仅含展示图（无工作流）",
+        "updated_at": null,
+        "url": "https://www.bilibili.com/read/cv1000003"
+      }
+    ]
+  },
+  "model_aliases": {},
+  "models": {
+    "film-grain-xl": {
+      "civitai": null,
+      "civitai_checked_at": null,
+      "civitai_status": "not_checked",
+      "local_filename": null,
+      "local_status": "not_checked",
+      "marker": "film-grain-xl",
+      "model_key": "lora_name_film-grain-xl",
+      "sha256": null
+    },
+    "neon-lights": {
+      "civitai": null,
+      "civitai_checked_at": null,
+      "civitai_status": "not_checked",
+      "local_filename": null,
+      "local_status": "not_checked",
+      "marker": "neon-lights",
+      "model_key": "lora_name_neon-lights",
+      "sha256": null
+    },
+    "unlisted-style": {
+      "civitai": null,
+      "civitai_checked_at": null,
+      "civitai_status": "not_checked",
+      "local_filename": null,
+      "local_status": "not_checked",
+      "marker": "unlisted-style",
+      "model_key": "lora_name_unlisted-style",
+      "sha256": null
+    }
+  },
+  "schema_version": "1.0.0"
+}

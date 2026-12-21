@@ -1,0 +1,9 @@
+site:
+  title: ComfyUI 专栏图鉴
+  description: A public atlas of ComfyUI workflows, prompts and LoRA usage shared
+    in Bilibili columns.
+  default_locale: zh-CN
+  locales:
+  - zh-CN
+  - en
+  base: /

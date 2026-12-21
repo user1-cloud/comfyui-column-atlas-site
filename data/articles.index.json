@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0.0",
+  "articles": [
+    {
+      "article_id": "1000001",
+      "author_uid": "900000000001",
+      "title": "示例专栏：城市夜景与胶片质感",
+      "url": "https://www.bilibili.com/read/cv1000001",
+      "published_at": "2000-01-01T00:00:00+08:00",
+      "updated_at": null,
+      "cover_image_id": "img_16ad41f843fd",
+      "workflow_image_count": 2,
+      "image_count": 2,
+      "thumbnail": {
+        "path": "media/thumb/img_16ad41f843fd.webp",
+        "width": 360,
+        "height": 240
+      },
+      "preview": {
+        "path": "media/preview/img_16ad41f843fd.webp",
+        "width": 960,
+        "height": 640
+      }
+    },
+    {
+      "article_id": "1000002",
+      "author_uid": "900000000002",
+      "title": "示例专栏：LoRA 叠层与权重对比",
+      "url": "https://www.bilibili.com/read/cv1000002",
+      "published_at": "2000-01-02T00:00:00+08:00",
+      "updated_at": null,
+      "cover_image_id": "img_95c77601eee3",
+      "workflow_image_count": 1,
+      "image_count": 2,
+      "thumbnail": {
+        "path": "media/thumb/img_95c77601eee3.webp",
+        "width": 360,
+        "height": 270
+      },
+      "preview": {
+        "path": "media/preview/img_95c77601eee3.webp",
+        "width": 800,
+        "height": 600
+      }
+    }
+  ]
+}
