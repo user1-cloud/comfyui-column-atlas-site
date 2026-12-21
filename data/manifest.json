@@ -11,8 +11,8 @@
     "description": "A local atlas of ComfyUI workflows, prompts and LoRA usage built from a pre-crawled column archive."
   },
   "counts": {
-    "articles": 87,
-    "images": 148,
+    "articles": 92,
+    "images": 152,
     "models": 31,
     "authors": 1
   },
@@ -25,6 +25,7 @@
       "en": "search/en.json"
     },
     "article_files": [
+      "articles/1454195719/1284260440651595808.json",
       "articles/1454195719/1284096652017139735.json",
       "articles/1454195719/1283233659998961688.json",
       "articles/1454195719/1282772406220357632.json",
@@ -110,8 +111,12 @@
       "articles/1454195719/893452162236940340.json",
       "articles/1454195719/876042117171904601.json",
       "articles/1454195719/830836095996395555.json",
+      "articles/1454195719/BV14h4y1f7eb.json",
       "articles/1454195719/805593821580623880.json",
-      "articles/1454195719/685585434536837177.json"
+      "articles/1454195719/BV1qc411u7oz.json",
+      "articles/1454195719/BV1CY4y1178G.json",
+      "articles/1454195719/685585434536837177.json",
+      "articles/1454195719/BV1Ht4y157cB.json"
     ]
   }
 }

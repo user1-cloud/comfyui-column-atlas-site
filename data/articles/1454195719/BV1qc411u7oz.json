@@ -1,0 +1,36 @@
+{
+  "schema_version": "2.0.0",
+  "article_id": "BV1qc411u7oz",
+  "author_uid": "1454195719",
+  "title": "【byd系列】原神启动启神原",
+  "url": "https://www.bilibili.com/video/BV1qc411u7oz",
+  "opus_id": null,
+  "published_at": "2023-06-07T21:50:00+08:00",
+  "updated_at": "2023-06-07T21:50:00+08:00",
+  "cover_image_id": "img_c85f39dec852",
+  "image_count": 1,
+  "images": [
+    {
+      "image_id": "img_c85f39dec852",
+      "ordinal": 0,
+      "original_url": "https://i2.hdslb.com/bfs/archive/15a85632b95e631d22c69b5da86de3ff87170641.jpg",
+      "width": 960,
+      "height": 600,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_c85f39dec852.webp",
+          "width": 360,
+          "height": 225
+        },
+        "preview": {
+          "path": "media/preview/img_c85f39dec852.webp",
+          "width": 960,
+          "height": 600
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    }
+  ]
+}

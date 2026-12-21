@@ -1,0 +1,36 @@
+{
+  "schema_version": "2.0.0",
+  "article_id": "BV1CY4y1178G",
+  "author_uid": "1454195719",
+  "title": "【CODM】一名赛车玩家在一局地面战争中能做出什么",
+  "url": "https://www.bilibili.com/video/BV1CY4y1178G",
+  "opus_id": null,
+  "published_at": "2023-03-04T20:52:50+08:00",
+  "updated_at": "2023-03-04T20:52:50+08:00",
+  "cover_image_id": "img_7e4c3038ccc4",
+  "image_count": 1,
+  "images": [
+    {
+      "image_id": "img_7e4c3038ccc4",
+      "ordinal": 0,
+      "original_url": "https://i1.hdslb.com/bfs/archive/c8e65f4a3238d9611ecb4b1ca565e5acda4195b6.jpg",
+      "width": 1599,
+      "height": 999,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_7e4c3038ccc4.webp",
+          "width": 360,
+          "height": 225
+        },
+        "preview": {
+          "path": "media/preview/img_7e4c3038ccc4.webp",
+          "width": 1440,
+          "height": 900
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    }
+  ]
+}

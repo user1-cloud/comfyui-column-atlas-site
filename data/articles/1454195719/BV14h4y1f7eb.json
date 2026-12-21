@@ -1,0 +1,36 @@
+{
+  "schema_version": "2.0.0",
+  "article_id": "BV14h4y1f7eb",
+  "author_uid": "1454195719",
+  "title": "【byd系列】原神真好玩好真神原",
+  "url": "https://www.bilibili.com/video/BV14h4y1f7eb",
+  "opus_id": null,
+  "published_at": "2023-07-15T22:57:47+08:00",
+  "updated_at": "2023-07-15T22:57:47+08:00",
+  "cover_image_id": "img_c1c9f75a5055",
+  "image_count": 1,
+  "images": [
+    {
+      "image_id": "img_c1c9f75a5055",
+      "ordinal": 0,
+      "original_url": "https://i2.hdslb.com/bfs/archive/bd24e6e09e73d06e6c2a4e338030a660e6648a27.jpg",
+      "width": 1728,
+      "height": 1080,
+      "derivatives": {
+        "thumbnail": {
+          "path": "media/thumb/img_c1c9f75a5055.webp",
+          "width": 360,
+          "height": 225
+        },
+        "preview": {
+          "path": "media/preview/img_c1c9f75a5055.webp",
+          "width": 1440,
+          "height": 900
+        }
+      },
+      "prompt_entries": [],
+      "lora_usages": [],
+      "base_models": []
+    }
+  ]
+}
