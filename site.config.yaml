@@ -6,4 +6,4 @@ site:
   locales:
   - zh-CN
   - en
-  base: /
+  base: /comfyui-column-atlas-site/
