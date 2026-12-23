@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0.0",
+  "schema_version": "2.1.0",
   "article_id": "53630093",
   "author_uid": "1454195719",
   "title": "【Krea2】听说大肥鱼在这里",
@@ -17,15 +17,10 @@
       "width": 1920,
       "height": 1088,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_14120b2a0b88.webp",
-          "width": 360,
-          "height": 204
-        },
         "preview": {
           "path": "media/preview/img_14120b2a0b88.webp",
-          "width": 1440,
-          "height": 816
+          "width": 960,
+          "height": 544
         }
       },
       "prompt_entries": [

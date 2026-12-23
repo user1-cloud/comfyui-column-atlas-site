@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0.0",
+  "schema_version": "2.1.0",
   "article_id": "1282473102832304133",
   "author_uid": "1454195719",
   "title": "【豆包VS奶蛙】一镜到底版",
@@ -17,15 +17,10 @@
       "width": 1888,
       "height": 1062,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_04e4ac5eb52a.webp",
-          "width": 360,
-          "height": 202
-        },
         "preview": {
           "path": "media/preview/img_04e4ac5eb52a.webp",
-          "width": 1440,
-          "height": 810
+          "width": 960,
+          "height": 540
         }
       },
       "prompt_entries": [],

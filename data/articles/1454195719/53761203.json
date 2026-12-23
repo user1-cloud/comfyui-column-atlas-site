@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0.0",
+  "schema_version": "2.1.0",
   "article_id": "53761203",
   "author_uid": "1454195719",
   "title": "【豆包可用】涂鸦风",
@@ -17,15 +17,10 @@
       "width": 1376,
       "height": 1856,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_af75dd32574e.webp",
-          "width": 360,
-          "height": 486
-        },
         "preview": {
           "path": "media/preview/img_af75dd32574e.webp",
-          "width": 1376,
-          "height": 1856
+          "width": 960,
+          "height": 1295
         }
       },
       "prompt_entries": [],
@@ -39,15 +34,10 @@
       "width": 1376,
       "height": 1856,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_5d8ec61c0bf2.webp",
-          "width": 360,
-          "height": 486
-        },
         "preview": {
           "path": "media/preview/img_5d8ec61c0bf2.webp",
-          "width": 1376,
-          "height": 1856
+          "width": 960,
+          "height": 1295
         }
       },
       "prompt_entries": [],
@@ -61,15 +51,10 @@
       "width": 1280,
       "height": 1920,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_b6cce0e41962.webp",
-          "width": 360,
-          "height": 540
-        },
         "preview": {
           "path": "media/preview/img_b6cce0e41962.webp",
-          "width": 1280,
-          "height": 1920
+          "width": 960,
+          "height": 1440
         }
       },
       "prompt_entries": [],

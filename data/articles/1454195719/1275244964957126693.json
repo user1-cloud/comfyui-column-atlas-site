@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0.0",
+  "schema_version": "2.1.0",
   "article_id": "1275244964957126693",
   "author_uid": "1454195719",
   "title": "衣服给我",
@@ -17,15 +17,10 @@
       "width": 1920,
       "height": 1080,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_54324944888c.webp",
-          "width": 360,
-          "height": 202
-        },
         "preview": {
           "path": "media/preview/img_54324944888c.webp",
-          "width": 1440,
-          "height": 810
+          "width": 960,
+          "height": 540
         }
       },
       "prompt_entries": [],

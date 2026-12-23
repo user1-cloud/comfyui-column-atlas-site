@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0.0",
+  "schema_version": "2.1.0",
   "article_id": "1253042303340118021",
   "author_uid": "1454195719",
   "title": "ㅤ",
@@ -17,11 +17,6 @@
       "width": 576,
       "height": 324,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_96fd1da6251c.webp",
-          "width": 360,
-          "height": 202
-        },
         "preview": {
           "path": "media/preview/img_96fd1da6251c.webp",
           "width": 576,

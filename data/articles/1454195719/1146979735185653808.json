@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0.0",
+  "schema_version": "2.1.0",
   "article_id": "1146979735185653808",
   "author_uid": "1454195719",
   "title": "python实现的3d魔方命令行渲染",
@@ -17,15 +17,10 @@
       "width": 1307,
       "height": 735,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_db9dfea7af1c.webp",
-          "width": 360,
-          "height": 202
-        },
         "preview": {
           "path": "media/preview/img_db9dfea7af1c.webp",
-          "width": 1307,
-          "height": 735
+          "width": 960,
+          "height": 540
         }
       },
       "prompt_entries": [],

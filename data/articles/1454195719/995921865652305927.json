@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0.0",
+  "schema_version": "2.1.0",
   "article_id": "995921865652305927",
   "author_uid": "1454195719",
   "title": "我能在电脑健忘的情况下通关我的世界吗？",
@@ -17,11 +17,6 @@
       "width": 480,
       "height": 360,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_f998537ef9b5.webp",
-          "width": 360,
-          "height": 270
-        },
         "preview": {
           "path": "media/preview/img_f998537ef9b5.webp",
           "width": 480,

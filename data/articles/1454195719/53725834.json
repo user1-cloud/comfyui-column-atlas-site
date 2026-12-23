@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0.0",
+  "schema_version": "2.1.0",
   "article_id": "53725834",
   "author_uid": "1454195719",
   "title": "哔哩哔哩图床如何决定生成式图像元数据的存续",
@@ -17,15 +17,10 @@
       "width": 2000,
       "height": 1000,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_d34eb1eadede.webp",
-          "width": 360,
-          "height": 180
-        },
         "preview": {
           "path": "media/preview/img_d34eb1eadede.webp",
-          "width": 1440,
-          "height": 720
+          "width": 960,
+          "height": 480
         }
       },
       "prompt_entries": [],
@@ -39,15 +34,10 @@
       "width": 2000,
       "height": 1080,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_714a70a234e3.webp",
-          "width": 360,
-          "height": 194
-        },
         "preview": {
           "path": "media/preview/img_714a70a234e3.webp",
-          "width": 1440,
-          "height": 778
+          "width": 960,
+          "height": 518
         }
       },
       "prompt_entries": [],
@@ -61,15 +51,10 @@
       "width": 2000,
       "height": 800,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_9b4bd9186299.webp",
-          "width": 360,
-          "height": 144
-        },
         "preview": {
           "path": "media/preview/img_9b4bd9186299.webp",
-          "width": 1440,
-          "height": 576
+          "width": 960,
+          "height": 384
         }
       },
       "prompt_entries": [],
@@ -83,15 +68,10 @@
       "width": 2688,
       "height": 1520,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_38df52ceaf3f.webp",
-          "width": 360,
-          "height": 204
-        },
         "preview": {
           "path": "media/preview/img_38df52ceaf3f.webp",
-          "width": 1440,
-          "height": 814
+          "width": 960,
+          "height": 543
         }
       },
       "prompt_entries": [

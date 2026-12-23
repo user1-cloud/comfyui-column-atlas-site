@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0.0",
+  "schema_version": "2.1.0",
   "models": [
     {
       "model_key": "lora_sha256_b6186f0dad9c393a5f0a29b8424255ebd0b33e51e260e107df2206d3f0a6d2ba",

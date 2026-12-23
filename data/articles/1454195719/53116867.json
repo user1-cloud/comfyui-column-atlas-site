@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0.0",
+  "schema_version": "2.1.0",
   "article_id": "53116867",
   "author_uid": "1454195719",
   "title": "Qwen Image 2.1 用5060生成的一些测试图",
@@ -17,15 +17,10 @@
       "width": 2720,
       "height": 1536,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_acf0a49ad9ef.webp",
-          "width": 360,
-          "height": 203
-        },
         "preview": {
           "path": "media/preview/img_acf0a49ad9ef.webp",
-          "width": 1440,
-          "height": 813
+          "width": 960,
+          "height": 542
         }
       },
       "prompt_entries": [
@@ -63,15 +58,10 @@
       "width": 2048,
       "height": 2048,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_c73ad0b1b913.webp",
-          "width": 360,
-          "height": 360
-        },
         "preview": {
           "path": "media/preview/img_c73ad0b1b913.webp",
-          "width": 1440,
-          "height": 1440
+          "width": 960,
+          "height": 960
         }
       },
       "prompt_entries": [
@@ -109,15 +99,10 @@
       "width": 2720,
       "height": 1536,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_e6936668ace4.webp",
-          "width": 360,
-          "height": 203
-        },
         "preview": {
           "path": "media/preview/img_e6936668ace4.webp",
-          "width": 1440,
-          "height": 813
+          "width": 960,
+          "height": 542
         }
       },
       "prompt_entries": [
@@ -155,15 +140,10 @@
       "width": 1664,
       "height": 2496,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_097cc5dfbcdc.webp",
-          "width": 360,
-          "height": 540
-        },
         "preview": {
           "path": "media/preview/img_097cc5dfbcdc.webp",
-          "width": 1440,
-          "height": 2160
+          "width": 960,
+          "height": 1440
         }
       },
       "prompt_entries": [

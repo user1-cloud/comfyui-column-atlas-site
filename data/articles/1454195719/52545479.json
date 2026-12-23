@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0.0",
+  "schema_version": "2.1.0",
   "article_id": "52545479",
   "author_uid": "1454195719",
   "title": "《台风无名持续发展》",
@@ -17,15 +17,10 @@
       "width": 2560,
       "height": 1599,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_8398a864d48f.webp",
-          "width": 360,
-          "height": 225
-        },
         "preview": {
           "path": "media/preview/img_8398a864d48f.webp",
-          "width": 1440,
-          "height": 899
+          "width": 960,
+          "height": 600
         }
       },
       "prompt_entries": [],
@@ -39,15 +34,10 @@
       "width": 2560,
       "height": 1599,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_4b2181486211.webp",
-          "width": 360,
-          "height": 225
-        },
         "preview": {
           "path": "media/preview/img_4b2181486211.webp",
-          "width": 1440,
-          "height": 899
+          "width": 960,
+          "height": 600
         }
       },
       "prompt_entries": [],

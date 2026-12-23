@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0.0",
+  "schema_version": "2.1.0",
   "article_id": "53741192",
   "author_uid": "1454195719",
   "title": "【Anima】一种平涂画风",
@@ -17,15 +17,10 @@
       "width": 1760,
       "height": 2368,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_b5f5419f8d43.webp",
-          "width": 360,
-          "height": 484
-        },
         "preview": {
           "path": "media/preview/img_b5f5419f8d43.webp",
-          "width": 1440,
-          "height": 1937
+          "width": 960,
+          "height": 1292
         }
       },
       "prompt_entries": [
@@ -86,15 +81,10 @@
       "width": 1760,
       "height": 2368,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_1e68e6882504.webp",
-          "width": 360,
-          "height": 484
-        },
         "preview": {
           "path": "media/preview/img_1e68e6882504.webp",
-          "width": 1440,
-          "height": 1937
+          "width": 960,
+          "height": 1292
         }
       },
       "prompt_entries": [

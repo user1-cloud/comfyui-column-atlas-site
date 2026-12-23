@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0.0",
+  "schema_version": "2.1.0",
   "article_id": "53293112",
   "author_uid": "1454195719",
   "title": "根本没有这种大肥鱼",
@@ -17,15 +17,10 @@
       "width": 2368,
       "height": 1792,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_efceaed1b8ef.webp",
-          "width": 360,
-          "height": 272
-        },
         "preview": {
           "path": "media/preview/img_efceaed1b8ef.webp",
-          "width": 1440,
-          "height": 1090
+          "width": 960,
+          "height": 726
         }
       },
       "prompt_entries": [

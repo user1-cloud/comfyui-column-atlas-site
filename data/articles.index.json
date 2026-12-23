@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0.0",
+  "schema_version": "2.1.0",
   "articles": [
     {
       "article_id": "1284260440651595808",
@@ -10,7 +10,6 @@
       "updated_at": "2026-12-21T19:46:25+08:00",
       "cover_image_id": null,
       "image_count": 0,
-      "thumbnail": null,
       "preview": null,
       "has_workflow": false,
       "workflow_image_count": 0
@@ -24,15 +23,10 @@
       "updated_at": "2026-12-21T09:10:50+08:00",
       "cover_image_id": "img_db8dd5347d1b",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_db8dd5347d1b.webp",
-        "width": 360,
-        "height": 202
-      },
       "preview": {
         "path": "media/preview/img_db8dd5347d1b.webp",
-        "width": 1440,
-        "height": 810
+        "width": 960,
+        "height": 540
       },
       "has_workflow": false,
       "workflow_image_count": 0
@@ -46,15 +40,10 @@
       "updated_at": "2026-12-19T01:21:59+08:00",
       "cover_image_id": "img_1f89f02f23d1",
       "image_count": 3,
-      "thumbnail": {
-        "path": "media/thumb/img_1f89f02f23d1.webp",
-        "width": 360,
-        "height": 203
-      },
       "preview": {
         "path": "media/preview/img_1f89f02f23d1.webp",
-        "width": 1440,
-        "height": 813
+        "width": 960,
+        "height": 542
       },
       "has_workflow": true,
       "workflow_image_count": 3
@@ -68,15 +57,10 @@
       "updated_at": "2026-12-17T19:32:05+08:00",
       "cover_image_id": "img_392f1403208d",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_392f1403208d.webp",
-        "width": 360,
-        "height": 202
-      },
       "preview": {
         "path": "media/preview/img_392f1403208d.webp",
-        "width": 1440,
-        "height": 810
+        "width": 960,
+        "height": 540
       },
       "has_workflow": false,
       "workflow_image_count": 0
@@ -90,15 +74,10 @@
       "updated_at": "2026-12-17T00:10:38+08:00",
       "cover_image_id": "img_04e4ac5eb52a",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_04e4ac5eb52a.webp",
-        "width": 360,
-        "height": 202
-      },
       "preview": {
         "path": "media/preview/img_04e4ac5eb52a.webp",
-        "width": 1440,
-        "height": 810
+        "width": 960,
+        "height": 540
       },
       "has_workflow": false,
       "workflow_image_count": 0
@@ -112,15 +91,10 @@
       "updated_at": "2026-12-15T20:38:07+08:00",
       "cover_image_id": "img_8bddaa683b4e",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_8bddaa683b4e.webp",
-        "width": 360,
-        "height": 202
-      },
       "preview": {
         "path": "media/preview/img_8bddaa683b4e.webp",
-        "width": 1440,
-        "height": 810
+        "width": 960,
+        "height": 540
       },
       "has_workflow": false,
       "workflow_image_count": 0
@@ -134,15 +108,10 @@
       "updated_at": "2026-12-14T10:39:19+08:00",
       "cover_image_id": "img_d8c601a5ca13",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_d8c601a5ca13.webp",
-        "width": 360,
-        "height": 202
-      },
       "preview": {
         "path": "media/preview/img_d8c601a5ca13.webp",
-        "width": 1440,
-        "height": 810
+        "width": 960,
+        "height": 540
       },
       "has_workflow": false,
       "workflow_image_count": 0
@@ -156,15 +125,10 @@
       "updated_at": "2026-12-07T13:50:42+08:00",
       "cover_image_id": "img_88e161240375",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_88e161240375.webp",
-        "width": 360,
-        "height": 202
-      },
       "preview": {
         "path": "media/preview/img_88e161240375.webp",
-        "width": 1440,
-        "height": 810
+        "width": 960,
+        "height": 540
       },
       "has_workflow": false,
       "workflow_image_count": 0
@@ -178,15 +142,10 @@
       "updated_at": "2026-12-03T23:24:59+08:00",
       "cover_image_id": "img_9085e0ba8a56",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_9085e0ba8a56.webp",
-        "width": 360,
-        "height": 202
-      },
       "preview": {
         "path": "media/preview/img_9085e0ba8a56.webp",
-        "width": 1440,
-        "height": 810
+        "width": 960,
+        "height": 540
       },
       "has_workflow": false,
       "workflow_image_count": 0
@@ -200,15 +159,10 @@
       "updated_at": "2026-12-02T23:06:54+08:00",
       "cover_image_id": "img_abd56a0efb6a",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_abd56a0efb6a.webp",
-        "width": 360,
-        "height": 202
-      },
       "preview": {
         "path": "media/preview/img_abd56a0efb6a.webp",
-        "width": 1440,
-        "height": 810
+        "width": 960,
+        "height": 540
       },
       "has_workflow": false,
       "workflow_image_count": 0
@@ -222,15 +176,10 @@
       "updated_at": "2026-12-02T18:46:41+08:00",
       "cover_image_id": "img_d17ccf49bc71",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_d17ccf49bc71.webp",
-        "width": 360,
-        "height": 202
-      },
       "preview": {
         "path": "media/preview/img_d17ccf49bc71.webp",
-        "width": 1440,
-        "height": 810
+        "width": 960,
+        "height": 540
       },
       "has_workflow": false,
       "workflow_image_count": 0
@@ -244,15 +193,10 @@
       "updated_at": "2026-11-27T12:41:46+08:00",
       "cover_image_id": "img_54324944888c",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_54324944888c.webp",
-        "width": 360,
-        "height": 202
-      },
       "preview": {
         "path": "media/preview/img_54324944888c.webp",
-        "width": 1440,
-        "height": 810
+        "width": 960,
+        "height": 540
       },
       "has_workflow": false,
       "workflow_image_count": 0
@@ -266,15 +210,10 @@
       "updated_at": "2026-11-21T21:55:28+08:00",
       "cover_image_id": "img_a6b3c9fe11fc",
       "image_count": 2,
-      "thumbnail": {
-        "path": "media/thumb/img_a6b3c9fe11fc.webp",
-        "width": 360,
-        "height": 484
-      },
       "preview": {
         "path": "media/preview/img_a6b3c9fe11fc.webp",
-        "width": 1440,
-        "height": 1937
+        "width": 960,
+        "height": 1292
       },
       "has_workflow": true,
       "workflow_image_count": 1
@@ -288,15 +227,10 @@
       "updated_at": "2026-11-20T23:27:47+08:00",
       "cover_image_id": "img_b0e1ff076c74",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_b0e1ff076c74.webp",
-        "width": 360,
-        "height": 202
-      },
       "preview": {
         "path": "media/preview/img_b0e1ff076c74.webp",
-        "width": 1440,
-        "height": 810
+        "width": 960,
+        "height": 540
       },
       "has_workflow": false,
       "workflow_image_count": 0
@@ -310,15 +244,10 @@
       "updated_at": "2026-11-20T20:29:32+08:00",
       "cover_image_id": "img_dd6180a172b1",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_dd6180a172b1.webp",
-        "width": 360,
-        "height": 268
-      },
       "preview": {
         "path": "media/preview/img_dd6180a172b1.webp",
-        "width": 1440,
-        "height": 1070
+        "width": 960,
+        "height": 714
       },
       "has_workflow": true,
       "workflow_image_count": 1
@@ -332,15 +261,10 @@
       "updated_at": "2026-11-19T00:35:04+08:00",
       "cover_image_id": "img_0934be207b35",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_0934be207b35.webp",
-        "width": 360,
-        "height": 202
-      },
       "preview": {
         "path": "media/preview/img_0934be207b35.webp",
-        "width": 1440,
-        "height": 810
+        "width": 960,
+        "height": 540
       },
       "has_workflow": false,
       "workflow_image_count": 0
@@ -354,7 +278,6 @@
       "updated_at": "2026-11-18T21:05:32+08:00",
       "cover_image_id": null,
       "image_count": 0,
-      "thumbnail": null,
       "preview": null,
       "has_workflow": false,
       "workflow_image_count": 0
@@ -368,15 +291,10 @@
       "updated_at": "2026-11-18T00:14:39+08:00",
       "cover_image_id": "img_67811b4e5628",
       "image_count": 3,
-      "thumbnail": {
-        "path": "media/thumb/img_67811b4e5628.webp",
-        "width": 360,
-        "height": 204
-      },
       "preview": {
         "path": "media/preview/img_67811b4e5628.webp",
-        "width": 1440,
-        "height": 816
+        "width": 960,
+        "height": 544
       },
       "has_workflow": true,
       "workflow_image_count": 3
@@ -390,15 +308,10 @@
       "updated_at": "2026-11-16T22:27:22+08:00",
       "cover_image_id": "img_54d601a1ffa5",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_54d601a1ffa5.webp",
-        "width": 360,
-        "height": 202
-      },
       "preview": {
         "path": "media/preview/img_54d601a1ffa5.webp",
-        "width": 1440,
-        "height": 810
+        "width": 960,
+        "height": 540
       },
       "has_workflow": false,
       "workflow_image_count": 0
@@ -412,15 +325,10 @@
       "updated_at": "2026-11-15T22:01:55+08:00",
       "cover_image_id": "img_6cf1747d2dee",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_6cf1747d2dee.webp",
-        "width": 360,
-        "height": 106
-      },
       "preview": {
         "path": "media/preview/img_6cf1747d2dee.webp",
-        "width": 1071,
-        "height": 315
+        "width": 960,
+        "height": 282
       },
       "has_workflow": false,
       "workflow_image_count": 0
@@ -434,15 +342,10 @@
       "updated_at": "2026-11-14T15:03:06+08:00",
       "cover_image_id": "img_d50ec191bf92",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_d50ec191bf92.webp",
-        "width": 360,
-        "height": 202
-      },
       "preview": {
         "path": "media/preview/img_d50ec191bf92.webp",
-        "width": 1440,
-        "height": 810
+        "width": 960,
+        "height": 540
       },
       "has_workflow": false,
       "workflow_image_count": 0
@@ -456,15 +359,10 @@
       "updated_at": "2026-11-13T21:27:39+08:00",
       "cover_image_id": "img_241c4822800b",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_241c4822800b.webp",
-        "width": 360,
-        "height": 202
-      },
       "preview": {
         "path": "media/preview/img_241c4822800b.webp",
-        "width": 1440,
-        "height": 810
+        "width": 960,
+        "height": 540
       },
       "has_workflow": false,
       "workflow_image_count": 0
@@ -478,15 +376,10 @@
       "updated_at": "2026-11-11T21:38:23+08:00",
       "cover_image_id": "img_89e087aa51ee",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_89e087aa51ee.webp",
-        "width": 360,
-        "height": 202
-      },
       "preview": {
         "path": "media/preview/img_89e087aa51ee.webp",
-        "width": 1440,
-        "height": 810
+        "width": 960,
+        "height": 540
       },
       "has_workflow": false,
       "workflow_image_count": 0
@@ -500,15 +393,10 @@
       "updated_at": "2026-11-10T10:53:58+08:00",
       "cover_image_id": "img_6a8e9f92f496",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_6a8e9f92f496.webp",
-        "width": 360,
-        "height": 202
-      },
       "preview": {
         "path": "media/preview/img_6a8e9f92f496.webp",
-        "width": 1440,
-        "height": 810
+        "width": 960,
+        "height": 540
       },
       "has_workflow": false,
       "workflow_image_count": 0
@@ -522,15 +410,10 @@
       "updated_at": "2026-11-08T20:15:45+08:00",
       "cover_image_id": "img_a55c88dae455",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_a55c88dae455.webp",
-        "width": 360,
-        "height": 638
-      },
       "preview": {
         "path": "media/preview/img_a55c88dae455.webp",
-        "width": 1440,
-        "height": 2550
+        "width": 960,
+        "height": 1700
       },
       "has_workflow": false,
       "workflow_image_count": 0
@@ -544,15 +427,10 @@
       "updated_at": "2026-11-07T16:22:06+08:00",
       "cover_image_id": "img_69adb3d9966e",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_69adb3d9966e.webp",
-        "width": 360,
-        "height": 485
-      },
       "preview": {
         "path": "media/preview/img_69adb3d9966e.webp",
-        "width": 1248,
-        "height": 1680
+        "width": 960,
+        "height": 1292
       },
       "has_workflow": true,
       "workflow_image_count": 1
@@ -566,15 +444,10 @@
       "updated_at": "2026-11-07T14:16:49+08:00",
       "cover_image_id": "img_a5511c94cee1",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_a5511c94cee1.webp",
-        "width": 360,
-        "height": 202
-      },
       "preview": {
         "path": "media/preview/img_a5511c94cee1.webp",
-        "width": 1440,
-        "height": 810
+        "width": 960,
+        "height": 540
       },
       "has_workflow": false,
       "workflow_image_count": 0
@@ -588,15 +461,10 @@
       "updated_at": "2026-11-07T00:39:34+08:00",
       "cover_image_id": "img_6415a07e6de9",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_6415a07e6de9.webp",
-        "width": 360,
-        "height": 484
-      },
       "preview": {
         "path": "media/preview/img_6415a07e6de9.webp",
-        "width": 1440,
-        "height": 1937
+        "width": 960,
+        "height": 1292
       },
       "has_workflow": true,
       "workflow_image_count": 1
@@ -610,11 +478,6 @@
       "updated_at": "2026-11-05T22:26:50+08:00",
       "cover_image_id": "img_588b8ef3942b",
       "image_count": 8,
-      "thumbnail": {
-        "path": "media/thumb/img_588b8ef3942b.webp",
-        "width": 360,
-        "height": 476
-      },
       "preview": {
         "path": "media/preview/img_588b8ef3942b.webp",
         "width": 896,
@@ -632,15 +495,10 @@
       "updated_at": "2026-11-05T21:52:46+08:00",
       "cover_image_id": "img_6904b34dc5a9",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_6904b34dc5a9.webp",
-        "width": 360,
-        "height": 360
-      },
       "preview": {
         "path": "media/preview/img_6904b34dc5a9.webp",
-        "width": 1024,
-        "height": 1024
+        "width": 960,
+        "height": 960
       },
       "has_workflow": false,
       "workflow_image_count": 0
@@ -654,15 +512,10 @@
       "updated_at": "2026-11-04T23:54:43+08:00",
       "cover_image_id": "img_af75dd32574e",
       "image_count": 3,
-      "thumbnail": {
-        "path": "media/thumb/img_af75dd32574e.webp",
-        "width": 360,
-        "height": 486
-      },
       "preview": {
         "path": "media/preview/img_af75dd32574e.webp",
-        "width": 1376,
-        "height": 1856
+        "width": 960,
+        "height": 1295
       },
       "has_workflow": false,
       "workflow_image_count": 0
@@ -676,15 +529,10 @@
       "updated_at": "2026-11-03T18:28:13+08:00",
       "cover_image_id": "img_b5f5419f8d43",
       "image_count": 2,
-      "thumbnail": {
-        "path": "media/thumb/img_b5f5419f8d43.webp",
-        "width": 360,
-        "height": 484
-      },
       "preview": {
         "path": "media/preview/img_b5f5419f8d43.webp",
-        "width": 1440,
-        "height": 1937
+        "width": 960,
+        "height": 1292
       },
       "has_workflow": true,
       "workflow_image_count": 2
@@ -698,15 +546,10 @@
       "updated_at": "2026-11-02T20:42:24+08:00",
       "cover_image_id": "img_d34eb1eadede",
       "image_count": 4,
-      "thumbnail": {
-        "path": "media/thumb/img_d34eb1eadede.webp",
-        "width": 360,
-        "height": 180
-      },
       "preview": {
         "path": "media/preview/img_d34eb1eadede.webp",
-        "width": 1440,
-        "height": 720
+        "width": 960,
+        "height": 480
       },
       "has_workflow": true,
       "workflow_image_count": 1
@@ -720,15 +563,10 @@
       "updated_at": "2026-10-31T22:02:42+08:00",
       "cover_image_id": "img_9cb0d0cee38e",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_9cb0d0cee38e.webp",
-        "width": 360,
-        "height": 203
-      },
       "preview": {
         "path": "media/preview/img_9cb0d0cee38e.webp",
-        "width": 1440,
-        "height": 810
+        "width": 960,
+        "height": 540
       },
       "has_workflow": false,
       "workflow_image_count": 0
@@ -742,15 +580,10 @@
       "updated_at": "2026-10-30T23:27:35+08:00",
       "cover_image_id": "img_cac676552764",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_cac676552764.webp",
-        "width": 360,
-        "height": 204
-      },
       "preview": {
         "path": "media/preview/img_cac676552764.webp",
-        "width": 1440,
-        "height": 814
+        "width": 960,
+        "height": 543
       },
       "has_workflow": true,
       "workflow_image_count": 1
@@ -764,15 +597,10 @@
       "updated_at": "2026-10-29T23:38:14+08:00",
       "cover_image_id": "img_54b5d2bd9314",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_54b5d2bd9314.webp",
-        "width": 360,
-        "height": 202
-      },
       "preview": {
         "path": "media/preview/img_54b5d2bd9314.webp",
-        "width": 1440,
-        "height": 810
+        "width": 960,
+        "height": 540
       },
       "has_workflow": false,
       "workflow_image_count": 0
@@ -786,15 +614,10 @@
       "updated_at": "2026-10-29T23:36:26+08:00",
       "cover_image_id": "img_0ab36b63f76d",
       "image_count": 8,
-      "thumbnail": {
-        "path": "media/thumb/img_0ab36b63f76d.webp",
-        "width": 360,
-        "height": 204
-      },
       "preview": {
         "path": "media/preview/img_0ab36b63f76d.webp",
-        "width": 1440,
-        "height": 814
+        "width": 960,
+        "height": 543
       },
       "has_workflow": true,
       "workflow_image_count": 8
@@ -808,15 +631,10 @@
       "updated_at": "2026-10-29T12:02:09+08:00",
       "cover_image_id": "img_c3d2ddc7e6bb",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_c3d2ddc7e6bb.webp",
-        "width": 360,
-        "height": 202
-      },
       "preview": {
         "path": "media/preview/img_c3d2ddc7e6bb.webp",
-        "width": 1440,
-        "height": 810
+        "width": 960,
+        "height": 540
       },
       "has_workflow": false,
       "workflow_image_count": 0
@@ -830,15 +648,10 @@
       "updated_at": "2026-10-29T00:08:01+08:00",
       "cover_image_id": "img_dbc8c012cbe8",
       "image_count": 5,
-      "thumbnail": {
-        "path": "media/thumb/img_dbc8c012cbe8.webp",
-        "width": 360,
-        "height": 203
-      },
       "preview": {
         "path": "media/preview/img_dbc8c012cbe8.webp",
-        "width": 1440,
-        "height": 813
+        "width": 960,
+        "height": 542
       },
       "has_workflow": true,
       "workflow_image_count": 5
@@ -852,15 +665,10 @@
       "updated_at": "2026-10-28T22:50:46+08:00",
       "cover_image_id": "img_cdeecd14ff23",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_cdeecd14ff23.webp",
-        "width": 360,
-        "height": 203
-      },
       "preview": {
         "path": "media/preview/img_cdeecd14ff23.webp",
-        "width": 1440,
-        "height": 813
+        "width": 960,
+        "height": 542
       },
       "has_workflow": true,
       "workflow_image_count": 1
@@ -874,15 +682,10 @@
       "updated_at": "2026-10-28T14:06:02+08:00",
       "cover_image_id": "img_8264e9c3e72c",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_8264e9c3e72c.webp",
-        "width": 360,
-        "height": 203
-      },
       "preview": {
         "path": "media/preview/img_8264e9c3e72c.webp",
-        "width": 1440,
-        "height": 813
+        "width": 960,
+        "height": 542
       },
       "has_workflow": true,
       "workflow_image_count": 1
@@ -896,15 +699,10 @@
       "updated_at": "2026-10-27T14:58:30+08:00",
       "cover_image_id": "img_14120b2a0b88",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_14120b2a0b88.webp",
-        "width": 360,
-        "height": 204
-      },
       "preview": {
         "path": "media/preview/img_14120b2a0b88.webp",
-        "width": 1440,
-        "height": 816
+        "width": 960,
+        "height": 544
       },
       "has_workflow": true,
       "workflow_image_count": 1
@@ -918,15 +716,10 @@
       "updated_at": "2026-10-26T23:52:35+08:00",
       "cover_image_id": "img_5878af1f89fa",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_5878af1f89fa.webp",
-        "width": 360,
-        "height": 202
-      },
       "preview": {
         "path": "media/preview/img_5878af1f89fa.webp",
-        "width": 1440,
-        "height": 810
+        "width": 960,
+        "height": 540
       },
       "has_workflow": false,
       "workflow_image_count": 0
@@ -940,15 +733,10 @@
       "updated_at": "2026-10-26T20:59:57+08:00",
       "cover_image_id": "img_fc78079ab0c5",
       "image_count": 8,
-      "thumbnail": {
-        "path": "media/thumb/img_fc78079ab0c5.webp",
-        "width": 360,
-        "height": 203
-      },
       "preview": {
         "path": "media/preview/img_fc78079ab0c5.webp",
-        "width": 1440,
-        "height": 813
+        "width": 960,
+        "height": 542
       },
       "has_workflow": true,
       "workflow_image_count": 8
@@ -962,15 +750,10 @@
       "updated_at": "2026-10-25T21:11:02+08:00",
       "cover_image_id": "img_b0db41cbcd7a",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_b0db41cbcd7a.webp",
-        "width": 360,
-        "height": 203
-      },
       "preview": {
         "path": "media/preview/img_b0db41cbcd7a.webp",
-        "width": 1440,
-        "height": 813
+        "width": 960,
+        "height": 542
       },
       "has_workflow": true,
       "workflow_image_count": 1
@@ -984,15 +767,10 @@
       "updated_at": "2026-10-24T18:50:37+08:00",
       "cover_image_id": "img_c1dc299d0323",
       "image_count": 16,
-      "thumbnail": {
-        "path": "media/thumb/img_c1dc299d0323.webp",
-        "width": 360,
-        "height": 203
-      },
       "preview": {
         "path": "media/preview/img_c1dc299d0323.webp",
-        "width": 1440,
-        "height": 813
+        "width": 960,
+        "height": 542
       },
       "has_workflow": true,
       "workflow_image_count": 16
@@ -1006,15 +784,10 @@
       "updated_at": "2026-10-24T18:46:31+08:00",
       "cover_image_id": "img_4f21d4abb9a5",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_4f21d4abb9a5.webp",
-        "width": 360,
-        "height": 202
-      },
       "preview": {
         "path": "media/preview/img_4f21d4abb9a5.webp",
-        "width": 1440,
-        "height": 810
+        "width": 960,
+        "height": 540
       },
       "has_workflow": false,
       "workflow_image_count": 0
@@ -1028,15 +801,10 @@
       "updated_at": "2026-10-22T23:41:00+08:00",
       "cover_image_id": "img_40d8954f181a",
       "image_count": 2,
-      "thumbnail": {
-        "path": "media/thumb/img_40d8954f181a.webp",
-        "width": 360,
-        "height": 203
-      },
       "preview": {
         "path": "media/preview/img_40d8954f181a.webp",
-        "width": 1440,
-        "height": 813
+        "width": 960,
+        "height": 542
       },
       "has_workflow": true,
       "workflow_image_count": 2
@@ -1050,11 +818,6 @@
       "updated_at": "2026-10-19T19:52:47+08:00",
       "cover_image_id": "img_c77aa2200e72",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_c77aa2200e72.webp",
-        "width": 360,
-        "height": 203
-      },
       "preview": {
         "path": "media/preview/img_c77aa2200e72.webp",
         "width": 805,
@@ -1072,15 +835,10 @@
       "updated_at": "2026-10-16T13:12:10+08:00",
       "cover_image_id": "img_f1297e86fc6d",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_f1297e86fc6d.webp",
-        "width": 360,
-        "height": 202
-      },
       "preview": {
         "path": "media/preview/img_f1297e86fc6d.webp",
-        "width": 1080,
-        "height": 607
+        "width": 960,
+        "height": 540
       },
       "has_workflow": false,
       "workflow_image_count": 0
@@ -1094,15 +852,10 @@
       "updated_at": "2026-10-11T22:39:22+08:00",
       "cover_image_id": "img_4c09258a4b27",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_4c09258a4b27.webp",
-        "width": 360,
-        "height": 202
-      },
       "preview": {
         "path": "media/preview/img_4c09258a4b27.webp",
-        "width": 1440,
-        "height": 810
+        "width": 960,
+        "height": 540
       },
       "has_workflow": false,
       "workflow_image_count": 0
@@ -1116,15 +869,10 @@
       "updated_at": "2026-10-04T22:56:01+08:00",
       "cover_image_id": "img_efceaed1b8ef",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_efceaed1b8ef.webp",
-        "width": 360,
-        "height": 272
-      },
       "preview": {
         "path": "media/preview/img_efceaed1b8ef.webp",
-        "width": 1440,
-        "height": 1090
+        "width": 960,
+        "height": 726
       },
       "has_workflow": true,
       "workflow_image_count": 1
@@ -1138,15 +886,10 @@
       "updated_at": "2026-10-01T00:56:39+08:00",
       "cover_image_id": "img_c61a74b28eb4",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_c61a74b28eb4.webp",
-        "width": 360,
-        "height": 202
-      },
       "preview": {
         "path": "media/preview/img_c61a74b28eb4.webp",
-        "width": 1296,
-        "height": 729
+        "width": 960,
+        "height": 540
       },
       "has_workflow": false,
       "workflow_image_count": 0
@@ -1160,11 +903,6 @@
       "updated_at": "2026-09-30T13:47:31+08:00",
       "cover_image_id": "img_9b601aaea1e4",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_9b601aaea1e4.webp",
-        "width": 360,
-        "height": 202
-      },
       "preview": {
         "path": "media/preview/img_9b601aaea1e4.webp",
         "width": 960,
@@ -1182,11 +920,6 @@
       "updated_at": "2026-09-28T16:44:06+08:00",
       "cover_image_id": "img_96fd1da6251c",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_96fd1da6251c.webp",
-        "width": 360,
-        "height": 202
-      },
       "preview": {
         "path": "media/preview/img_96fd1da6251c.webp",
         "width": 576,
@@ -1204,15 +937,10 @@
       "updated_at": "2026-09-23T22:11:52+08:00",
       "cover_image_id": "img_755f093853e5",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_755f093853e5.webp",
-        "width": 360,
-        "height": 484
-      },
       "preview": {
         "path": "media/preview/img_755f093853e5.webp",
-        "width": 1440,
-        "height": 1937
+        "width": 960,
+        "height": 1292
       },
       "has_workflow": true,
       "workflow_image_count": 1
@@ -1226,15 +954,10 @@
       "updated_at": "2026-09-21T22:11:05+08:00",
       "cover_image_id": "img_acf0a49ad9ef",
       "image_count": 4,
-      "thumbnail": {
-        "path": "media/thumb/img_acf0a49ad9ef.webp",
-        "width": 360,
-        "height": 203
-      },
       "preview": {
         "path": "media/preview/img_acf0a49ad9ef.webp",
-        "width": 1440,
-        "height": 813
+        "width": 960,
+        "height": 542
       },
       "has_workflow": true,
       "workflow_image_count": 4
@@ -1248,15 +971,10 @@
       "updated_at": "2026-09-20T21:28:16+08:00",
       "cover_image_id": "img_9852d3c1ee9b",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_9852d3c1ee9b.webp",
-        "width": 360,
-        "height": 203
-      },
       "preview": {
         "path": "media/preview/img_9852d3c1ee9b.webp",
-        "width": 1440,
-        "height": 810
+        "width": 960,
+        "height": 540
       },
       "has_workflow": false,
       "workflow_image_count": 0
@@ -1270,15 +988,10 @@
       "updated_at": "2026-09-17T23:21:06+08:00",
       "cover_image_id": "img_12aacf4e2901",
       "image_count": 4,
-      "thumbnail": {
-        "path": "media/thumb/img_12aacf4e2901.webp",
-        "width": 360,
-        "height": 480
-      },
       "preview": {
         "path": "media/preview/img_12aacf4e2901.webp",
-        "width": 1440,
-        "height": 1920
+        "width": 960,
+        "height": 1280
       },
       "has_workflow": true,
       "workflow_image_count": 4
@@ -1292,11 +1005,6 @@
       "updated_at": "2026-09-11T14:30:47+08:00",
       "cover_image_id": "img_c1077f10330a",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_c1077f10330a.webp",
-        "width": 360,
-        "height": 480
-      },
       "preview": {
         "path": "media/preview/img_c1077f10330a.webp",
         "width": 750,
@@ -1314,15 +1022,10 @@
       "updated_at": "2026-09-06T16:19:58+08:00",
       "cover_image_id": "img_6bee1d4682dc",
       "image_count": 4,
-      "thumbnail": {
-        "path": "media/thumb/img_6bee1d4682dc.webp",
-        "width": 360,
-        "height": 154
-      },
       "preview": {
         "path": "media/preview/img_6bee1d4682dc.webp",
-        "width": 1440,
-        "height": 617
+        "width": 960,
+        "height": 411
       },
       "has_workflow": true,
       "workflow_image_count": 4
@@ -1336,15 +1039,10 @@
       "updated_at": "2026-09-04T22:34:26+08:00",
       "cover_image_id": "img_ad89347cdc7b",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_ad89347cdc7b.webp",
-        "width": 360,
-        "height": 202
-      },
       "preview": {
         "path": "media/preview/img_ad89347cdc7b.webp",
-        "width": 1440,
-        "height": 810
+        "width": 960,
+        "height": 540
       },
       "has_workflow": false,
       "workflow_image_count": 0
@@ -1358,15 +1056,10 @@
       "updated_at": "2026-08-27T20:43:42+08:00",
       "cover_image_id": "img_5441718a4e03",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_5441718a4e03.webp",
-        "width": 360,
-        "height": 202
-      },
       "preview": {
         "path": "media/preview/img_5441718a4e03.webp",
-        "width": 1440,
-        "height": 810
+        "width": 960,
+        "height": 540
       },
       "has_workflow": false,
       "workflow_image_count": 0
@@ -1380,15 +1073,10 @@
       "updated_at": "2026-08-23T21:31:45+08:00",
       "cover_image_id": "img_995176f86a5d",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_995176f86a5d.webp",
-        "width": 360,
-        "height": 202
-      },
       "preview": {
         "path": "media/preview/img_995176f86a5d.webp",
-        "width": 1440,
-        "height": 810
+        "width": 960,
+        "height": 540
       },
       "has_workflow": false,
       "workflow_image_count": 0
@@ -1402,15 +1090,10 @@
       "updated_at": "2026-08-21T20:15:47+08:00",
       "cover_image_id": "img_8398a864d48f",
       "image_count": 2,
-      "thumbnail": {
-        "path": "media/thumb/img_8398a864d48f.webp",
-        "width": 360,
-        "height": 225
-      },
       "preview": {
         "path": "media/preview/img_8398a864d48f.webp",
-        "width": 1440,
-        "height": 899
+        "width": 960,
+        "height": 600
       },
       "has_workflow": false,
       "workflow_image_count": 0
@@ -1424,15 +1107,10 @@
       "updated_at": "2026-08-20T01:08:19+08:00",
       "cover_image_id": "img_ed05528f43b5",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_ed05528f43b5.webp",
-        "width": 360,
-        "height": 202
-      },
       "preview": {
         "path": "media/preview/img_ed05528f43b5.webp",
-        "width": 1440,
-        "height": 810
+        "width": 960,
+        "height": 540
       },
       "has_workflow": false,
       "workflow_image_count": 0
@@ -1446,15 +1124,10 @@
       "updated_at": "2026-08-18T13:53:02+08:00",
       "cover_image_id": "img_921a36cc71a1",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_921a36cc71a1.webp",
-        "width": 360,
-        "height": 202
-      },
       "preview": {
         "path": "media/preview/img_921a36cc71a1.webp",
-        "width": 1440,
-        "height": 810
+        "width": 960,
+        "height": 540
       },
       "has_workflow": false,
       "workflow_image_count": 0
@@ -1468,15 +1141,10 @@
       "updated_at": "2026-08-16T20:05:32+08:00",
       "cover_image_id": "img_597b714237f1",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_597b714237f1.webp",
-        "width": 360,
-        "height": 202
-      },
       "preview": {
         "path": "media/preview/img_597b714237f1.webp",
-        "width": 1440,
-        "height": 810
+        "width": 960,
+        "height": 540
       },
       "has_workflow": false,
       "workflow_image_count": 0
@@ -1490,15 +1158,10 @@
       "updated_at": "2026-08-14T20:29:28+08:00",
       "cover_image_id": "img_589f781f1bf2",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_589f781f1bf2.webp",
-        "width": 360,
-        "height": 202
-      },
       "preview": {
         "path": "media/preview/img_589f781f1bf2.webp",
-        "width": 1440,
-        "height": 810
+        "width": 960,
+        "height": 540
       },
       "has_workflow": false,
       "workflow_image_count": 0
@@ -1512,15 +1175,10 @@
       "updated_at": "2026-08-13T19:35:23+08:00",
       "cover_image_id": "img_32bece369833",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_32bece369833.webp",
-        "width": 360,
-        "height": 202
-      },
       "preview": {
         "path": "media/preview/img_32bece369833.webp",
-        "width": 1440,
-        "height": 810
+        "width": 960,
+        "height": 540
       },
       "has_workflow": false,
       "workflow_image_count": 0
@@ -1534,15 +1192,10 @@
       "updated_at": "2026-08-12T18:09:33+08:00",
       "cover_image_id": "img_3a60b4b8489e",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_3a60b4b8489e.webp",
-        "width": 360,
-        "height": 202
-      },
       "preview": {
         "path": "media/preview/img_3a60b4b8489e.webp",
-        "width": 1440,
-        "height": 810
+        "width": 960,
+        "height": 540
       },
       "has_workflow": false,
       "workflow_image_count": 0
@@ -1556,15 +1209,10 @@
       "updated_at": "2026-08-06T12:29:15+08:00",
       "cover_image_id": "img_8310caeeb07f",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_8310caeeb07f.webp",
-        "width": 360,
-        "height": 202
-      },
       "preview": {
         "path": "media/preview/img_8310caeeb07f.webp",
-        "width": 1440,
-        "height": 810
+        "width": 960,
+        "height": 540
       },
       "has_workflow": false,
       "workflow_image_count": 0
@@ -1578,15 +1226,10 @@
       "updated_at": "2026-07-19T21:51:35+08:00",
       "cover_image_id": "img_b0d58f454572",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_b0d58f454572.webp",
-        "width": 360,
-        "height": 202
-      },
       "preview": {
         "path": "media/preview/img_b0d58f454572.webp",
-        "width": 1440,
-        "height": 810
+        "width": 960,
+        "height": 540
       },
       "has_workflow": false,
       "workflow_image_count": 0
@@ -1600,15 +1243,10 @@
       "updated_at": "2026-05-23T17:45:28+08:00",
       "cover_image_id": "img_555155ec3a8f",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_555155ec3a8f.webp",
-        "width": 360,
-        "height": 202
-      },
       "preview": {
         "path": "media/preview/img_555155ec3a8f.webp",
-        "width": 1440,
-        "height": 810
+        "width": 960,
+        "height": 540
       },
       "has_workflow": false,
       "workflow_image_count": 0
@@ -1622,15 +1260,10 @@
       "updated_at": "2026-05-09T13:39:36+08:00",
       "cover_image_id": "img_3f1e15722f1e",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_3f1e15722f1e.webp",
-        "width": 360,
-        "height": 203
-      },
       "preview": {
         "path": "media/preview/img_3f1e15722f1e.webp",
-        "width": 1440,
-        "height": 810
+        "width": 960,
+        "height": 540
       },
       "has_workflow": false,
       "workflow_image_count": 0
@@ -1644,15 +1277,10 @@
       "updated_at": "2026-02-25T21:08:33+08:00",
       "cover_image_id": "img_8ae5fb2b32e7",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_8ae5fb2b32e7.webp",
-        "width": 360,
-        "height": 202
-      },
       "preview": {
         "path": "media/preview/img_8ae5fb2b32e7.webp",
-        "width": 1440,
-        "height": 810
+        "width": 960,
+        "height": 540
       },
       "has_workflow": false,
       "workflow_image_count": 0
@@ -1666,15 +1294,10 @@
       "updated_at": "2025-12-16T21:07:10+08:00",
       "cover_image_id": "img_db9dfea7af1c",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_db9dfea7af1c.webp",
-        "width": 360,
-        "height": 202
-      },
       "preview": {
         "path": "media/preview/img_db9dfea7af1c.webp",
-        "width": 1307,
-        "height": 735
+        "width": 960,
+        "height": 540
       },
       "has_workflow": false,
       "workflow_image_count": 0
@@ -1688,11 +1311,6 @@
       "updated_at": "2025-11-22T14:51:16+08:00",
       "cover_image_id": "img_cc09eaa53643",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_cc09eaa53643.webp",
-        "width": 360,
-        "height": 203
-      },
       "preview": {
         "path": "media/preview/img_cc09eaa53643.webp",
         "width": 654,
@@ -1710,11 +1328,6 @@
       "updated_at": "2025-08-19T18:33:19+08:00",
       "cover_image_id": "img_af10d8966478",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_af10d8966478.webp",
-        "width": 360,
-        "height": 202
-      },
       "preview": {
         "path": "media/preview/img_af10d8966478.webp",
         "width": 626,
@@ -1732,15 +1345,10 @@
       "updated_at": "2025-06-28T22:19:34+08:00",
       "cover_image_id": "img_2adea5c50c9b",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_2adea5c50c9b.webp",
-        "width": 360,
-        "height": 202
-      },
       "preview": {
         "path": "media/preview/img_2adea5c50c9b.webp",
-        "width": 1440,
-        "height": 810
+        "width": 960,
+        "height": 540
       },
       "has_workflow": false,
       "workflow_image_count": 0
@@ -1754,11 +1362,6 @@
       "updated_at": "2025-01-29T21:08:33+08:00",
       "cover_image_id": "img_227af024c5a3",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_227af024c5a3.webp",
-        "width": 360,
-        "height": 270
-      },
       "preview": {
         "path": "media/preview/img_227af024c5a3.webp",
         "width": 640,
@@ -1776,11 +1379,6 @@
       "updated_at": "2024-11-04T19:25:29+08:00",
       "cover_image_id": "img_f998537ef9b5",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_f998537ef9b5.webp",
-        "width": 360,
-        "height": 270
-      },
       "preview": {
         "path": "media/preview/img_f998537ef9b5.webp",
         "width": 480,
@@ -1798,15 +1396,10 @@
       "updated_at": "2024-02-10T16:29:17+08:00",
       "cover_image_id": "img_e258fdb3d50e",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_e258fdb3d50e.webp",
-        "width": 360,
-        "height": 225
-      },
       "preview": {
         "path": "media/preview/img_e258fdb3d50e.webp",
-        "width": 980,
-        "height": 612
+        "width": 960,
+        "height": 600
       },
       "has_workflow": false,
       "workflow_image_count": 0
@@ -1820,15 +1413,10 @@
       "updated_at": "2024-02-02T16:10:42+08:00",
       "cover_image_id": "img_ee81650430dc",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_ee81650430dc.webp",
-        "width": 360,
-        "height": 166
-      },
       "preview": {
         "path": "media/preview/img_ee81650430dc.webp",
-        "width": 1440,
-        "height": 665
+        "width": 960,
+        "height": 444
       },
       "has_workflow": false,
       "workflow_image_count": 0
@@ -1842,11 +1430,6 @@
       "updated_at": "2023-12-17T18:10:50+08:00",
       "cover_image_id": "img_08f53c9760a7",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_08f53c9760a7.webp",
-        "width": 300,
-        "height": 300
-      },
       "preview": {
         "path": "media/preview/img_08f53c9760a7.webp",
         "width": 300,
@@ -1864,11 +1447,6 @@
       "updated_at": "2023-08-17T22:28:23+08:00",
       "cover_image_id": "img_d80c0a528aea",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_d80c0a528aea.webp",
-        "width": 337,
-        "height": 81
-      },
       "preview": {
         "path": "media/preview/img_d80c0a528aea.webp",
         "width": 337,
@@ -1886,15 +1464,10 @@
       "updated_at": "2023-07-15T22:57:47+08:00",
       "cover_image_id": "img_c1c9f75a5055",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_c1c9f75a5055.webp",
-        "width": 360,
-        "height": 225
-      },
       "preview": {
         "path": "media/preview/img_c1c9f75a5055.webp",
-        "width": 1440,
-        "height": 900
+        "width": 960,
+        "height": 600
       },
       "has_workflow": false,
       "workflow_image_count": 0
@@ -1908,11 +1481,6 @@
       "updated_at": "2023-06-10T21:55:28+08:00",
       "cover_image_id": "img_b14bf6bc59c4",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_b14bf6bc59c4.webp",
-        "width": 360,
-        "height": 480
-      },
       "preview": {
         "path": "media/preview/img_b14bf6bc59c4.webp",
         "width": 750,
@@ -1930,11 +1498,6 @@
       "updated_at": "2023-06-07T21:50:00+08:00",
       "cover_image_id": "img_c85f39dec852",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_c85f39dec852.webp",
-        "width": 360,
-        "height": 225
-      },
       "preview": {
         "path": "media/preview/img_c85f39dec852.webp",
         "width": 960,
@@ -1952,15 +1515,10 @@
       "updated_at": "2023-03-04T20:52:50+08:00",
       "cover_image_id": "img_7e4c3038ccc4",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_7e4c3038ccc4.webp",
-        "width": 360,
-        "height": 225
-      },
       "preview": {
         "path": "media/preview/img_7e4c3038ccc4.webp",
-        "width": 1440,
-        "height": 900
+        "width": 960,
+        "height": 600
       },
       "has_workflow": false,
       "workflow_image_count": 0
@@ -1974,11 +1532,6 @@
       "updated_at": "2022-07-22T12:21:38+08:00",
       "cover_image_id": "img_4e8dae38e394",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_4e8dae38e394.webp",
-        "width": 360,
-        "height": 480
-      },
       "preview": {
         "path": "media/preview/img_4e8dae38e394.webp",
         "width": 750,
@@ -1996,15 +1549,10 @@
       "updated_at": "2022-07-19T19:05:00+08:00",
       "cover_image_id": "img_d2eabd422c97",
       "image_count": 1,
-      "thumbnail": {
-        "path": "media/thumb/img_d2eabd422c97.webp",
-        "width": 360,
-        "height": 225
-      },
       "preview": {
         "path": "media/preview/img_d2eabd422c97.webp",
-        "width": 1286,
-        "height": 805
+        "width": 960,
+        "height": 601
       },
       "has_workflow": false,
       "workflow_image_count": 0

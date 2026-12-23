@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0.0",
+  "schema_version": "2.1.0",
   "article_id": "1278973580674072584",
   "author_uid": "1454195719",
   "title": "【精神污染】滚木之刻（猎奇部分已打码）",
@@ -17,15 +17,10 @@
       "width": 1920,
       "height": 1080,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_88e161240375.webp",
-          "width": 360,
-          "height": 202
-        },
         "preview": {
           "path": "media/preview/img_88e161240375.webp",
-          "width": 1440,
-          "height": 810
+          "width": 960,
+          "height": 540
         }
       },
       "prompt_entries": [],

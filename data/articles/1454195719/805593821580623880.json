@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0.0",
+  "schema_version": "2.1.0",
   "article_id": "805593821580623880",
   "author_uid": "1454195719",
   "title": "LoginAnonymous的动态",
@@ -17,11 +17,6 @@
       "width": 750,
       "height": 1000,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_b14bf6bc59c4.webp",
-          "width": 360,
-          "height": 480
-        },
         "preview": {
           "path": "media/preview/img_b14bf6bc59c4.webp",
           "width": 750,

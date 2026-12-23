@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0.0",
+  "schema_version": "2.1.0",
   "article_id": "53960279",
   "author_uid": "1454195719",
   "title": "【Krea2】莉莉 | 鸣潮",
@@ -17,15 +17,10 @@
       "width": 1920,
       "height": 1088,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_67811b4e5628.webp",
-          "width": 360,
-          "height": 204
-        },
         "preview": {
           "path": "media/preview/img_67811b4e5628.webp",
-          "width": 1440,
-          "height": 816
+          "width": 960,
+          "height": 544
         }
       },
       "prompt_entries": [
@@ -147,15 +142,10 @@
       "width": 2720,
       "height": 1536,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_1b07407b5756.webp",
-          "width": 360,
-          "height": 203
-        },
         "preview": {
           "path": "media/preview/img_1b07407b5756.webp",
-          "width": 1440,
-          "height": 813
+          "width": 960,
+          "height": 542
         }
       },
       "prompt_entries": [
@@ -277,15 +267,10 @@
       "width": 2720,
       "height": 1536,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_0aa22553a00f.webp",
-          "width": 360,
-          "height": 203
-        },
         "preview": {
           "path": "media/preview/img_0aa22553a00f.webp",
-          "width": 1440,
-          "height": 813
+          "width": 960,
+          "height": 542
         }
       },
       "prompt_entries": [

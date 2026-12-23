@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0.0",
+  "schema_version": "2.1.0",
   "article_id": "53653209",
   "author_uid": "1454195719",
   "title": "【Krea2】-Ave Mujica-",
@@ -17,15 +17,10 @@
       "width": 2720,
       "height": 1536,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_dbc8c012cbe8.webp",
-          "width": 360,
-          "height": 203
-        },
         "preview": {
           "path": "media/preview/img_dbc8c012cbe8.webp",
-          "width": 1440,
-          "height": 813
+          "width": 960,
+          "height": 542
         }
       },
       "prompt_entries": [
@@ -114,15 +109,10 @@
       "width": 2720,
       "height": 1536,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_bd8ae1ea8c82.webp",
-          "width": 360,
-          "height": 203
-        },
         "preview": {
           "path": "media/preview/img_bd8ae1ea8c82.webp",
-          "width": 1440,
-          "height": 813
+          "width": 960,
+          "height": 542
         }
       },
       "prompt_entries": [
@@ -211,15 +201,10 @@
       "width": 2720,
       "height": 1536,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_e134cdeea563.webp",
-          "width": 360,
-          "height": 203
-        },
         "preview": {
           "path": "media/preview/img_e134cdeea563.webp",
-          "width": 1440,
-          "height": 813
+          "width": 960,
+          "height": 542
         }
       },
       "prompt_entries": [
@@ -308,15 +293,10 @@
       "width": 2720,
       "height": 1536,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_63066ad3d16c.webp",
-          "width": 360,
-          "height": 203
-        },
         "preview": {
           "path": "media/preview/img_63066ad3d16c.webp",
-          "width": 1440,
-          "height": 813
+          "width": 960,
+          "height": 542
         }
       },
       "prompt_entries": [
@@ -416,15 +396,10 @@
       "width": 2720,
       "height": 1536,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_bd8750a16aca.webp",
-          "width": 360,
-          "height": 203
-        },
         "preview": {
           "path": "media/preview/img_bd8750a16aca.webp",
-          "width": 1440,
-          "height": 813
+          "width": 960,
+          "height": 542
         }
       },
       "prompt_entries": [

@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0.0",
+  "schema_version": "2.1.0",
   "article_id": "53618285",
   "author_uid": "1454195719",
   "title": "【Krea2】与奶蛙环球旅行",
@@ -17,15 +17,10 @@
       "width": 2720,
       "height": 1536,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_fc78079ab0c5.webp",
-          "width": 360,
-          "height": 203
-        },
         "preview": {
           "path": "media/preview/img_fc78079ab0c5.webp",
-          "width": 1440,
-          "height": 813
+          "width": 960,
+          "height": 542
         }
       },
       "prompt_entries": [
@@ -125,15 +120,10 @@
       "width": 2720,
       "height": 1536,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_b0faefbb1120.webp",
-          "width": 360,
-          "height": 203
-        },
         "preview": {
           "path": "media/preview/img_b0faefbb1120.webp",
-          "width": 1440,
-          "height": 813
+          "width": 960,
+          "height": 542
         }
       },
       "prompt_entries": [
@@ -233,15 +223,10 @@
       "width": 2720,
       "height": 1536,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_60b76297a312.webp",
-          "width": 360,
-          "height": 203
-        },
         "preview": {
           "path": "media/preview/img_60b76297a312.webp",
-          "width": 1440,
-          "height": 813
+          "width": 960,
+          "height": 542
         }
       },
       "prompt_entries": [
@@ -341,15 +326,10 @@
       "width": 2720,
       "height": 1536,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_7f6da288e454.webp",
-          "width": 360,
-          "height": 203
-        },
         "preview": {
           "path": "media/preview/img_7f6da288e454.webp",
-          "width": 1440,
-          "height": 813
+          "width": 960,
+          "height": 542
         }
       },
       "prompt_entries": [
@@ -449,15 +429,10 @@
       "width": 2720,
       "height": 1536,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_b28d84b0361f.webp",
-          "width": 360,
-          "height": 203
-        },
         "preview": {
           "path": "media/preview/img_b28d84b0361f.webp",
-          "width": 1440,
-          "height": 813
+          "width": 960,
+          "height": 542
         }
       },
       "prompt_entries": [
@@ -557,15 +532,10 @@
       "width": 2720,
       "height": 1536,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_5397dfbadbf3.webp",
-          "width": 360,
-          "height": 203
-        },
         "preview": {
           "path": "media/preview/img_5397dfbadbf3.webp",
-          "width": 1440,
-          "height": 813
+          "width": 960,
+          "height": 542
         }
       },
       "prompt_entries": [
@@ -665,15 +635,10 @@
       "width": 2720,
       "height": 1536,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_7bc0c3133d7e.webp",
-          "width": 360,
-          "height": 203
-        },
         "preview": {
           "path": "media/preview/img_7bc0c3133d7e.webp",
-          "width": 1440,
-          "height": 813
+          "width": 960,
+          "height": 542
         }
       },
       "prompt_entries": [
@@ -773,15 +738,10 @@
       "width": 2720,
       "height": 1536,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_ea06b003a18c.webp",
-          "width": 360,
-          "height": 203
-        },
         "preview": {
           "path": "media/preview/img_ea06b003a18c.webp",
-          "width": 1440,
-          "height": 813
+          "width": 960,
+          "height": 542
         }
       },
       "prompt_entries": [

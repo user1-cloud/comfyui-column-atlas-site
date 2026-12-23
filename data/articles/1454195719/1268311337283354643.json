@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0.0",
+  "schema_version": "2.1.0",
   "article_id": "1268311337283354643",
   "author_uid": "1454195719",
   "title": "Krea 2",
@@ -17,15 +17,10 @@
       "width": 1536,
       "height": 2720,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_a55c88dae455.webp",
-          "width": 360,
-          "height": 638
-        },
         "preview": {
           "path": "media/preview/img_a55c88dae455.webp",
-          "width": 1440,
-          "height": 2550
+          "width": 960,
+          "height": 1700
         }
       },
       "prompt_entries": [],

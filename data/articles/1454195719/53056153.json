@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0.0",
+  "schema_version": "2.1.0",
   "article_id": "53056153",
   "author_uid": "1454195719",
   "title": "跑的一些图",
@@ -17,15 +17,10 @@
       "width": 1680,
       "height": 2240,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_12aacf4e2901.webp",
-          "width": 360,
-          "height": 480
-        },
         "preview": {
           "path": "media/preview/img_12aacf4e2901.webp",
-          "width": 1440,
-          "height": 1920
+          "width": 960,
+          "height": 1280
         }
       },
       "prompt_entries": [
@@ -98,15 +93,10 @@
       "width": 1680,
       "height": 2240,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_a2e1898ed7d0.webp",
-          "width": 360,
-          "height": 480
-        },
         "preview": {
           "path": "media/preview/img_a2e1898ed7d0.webp",
-          "width": 1440,
-          "height": 1920
+          "width": 960,
+          "height": 1280
         }
       },
       "prompt_entries": [
@@ -179,15 +169,10 @@
       "width": 2240,
       "height": 1680,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_e8f56c451a2a.webp",
-          "width": 360,
-          "height": 270
-        },
         "preview": {
           "path": "media/preview/img_e8f56c451a2a.webp",
-          "width": 1440,
-          "height": 1080
+          "width": 960,
+          "height": 720
         }
       },
       "prompt_entries": [
@@ -260,15 +245,10 @@
       "width": 2424,
       "height": 1368,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_905492ad15a2.webp",
-          "width": 360,
-          "height": 203
-        },
         "preview": {
           "path": "media/preview/img_905492ad15a2.webp",
-          "width": 1440,
-          "height": 813
+          "width": 960,
+          "height": 542
         }
       },
       "prompt_entries": [

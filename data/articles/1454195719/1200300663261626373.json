@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0.0",
+  "schema_version": "2.1.0",
   "article_id": "1200300663261626373",
   "author_uid": "1454195719",
   "title": "我参与了投票​谁是最大的太阳？ 我投给了“3Blue1Brown”",
@@ -17,15 +17,10 @@
       "width": 1816,
       "height": 1022,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_3f1e15722f1e.webp",
-          "width": 360,
-          "height": 203
-        },
         "preview": {
           "path": "media/preview/img_3f1e15722f1e.webp",
-          "width": 1440,
-          "height": 810
+          "width": 960,
+          "height": 540
         }
       },
       "prompt_entries": [],

@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0.0",
+  "schema_version": "2.1.0",
   "article_id": "52866948",
   "author_uid": "1454195719",
   "title": "尝试用5060生图",
@@ -17,15 +17,10 @@
       "width": 6272,
       "height": 2688,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_6bee1d4682dc.webp",
-          "width": 360,
-          "height": 154
-        },
         "preview": {
           "path": "media/preview/img_6bee1d4682dc.webp",
-          "width": 1440,
-          "height": 617
+          "width": 960,
+          "height": 411
         }
       },
       "prompt_entries": [
@@ -78,15 +73,10 @@
       "width": 6272,
       "height": 2688,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_7891ccba74ec.webp",
-          "width": 360,
-          "height": 154
-        },
         "preview": {
           "path": "media/preview/img_7891ccba74ec.webp",
-          "width": 1440,
-          "height": 617
+          "width": 960,
+          "height": 411
         }
       },
       "prompt_entries": [
@@ -139,15 +129,10 @@
       "width": 6272,
       "height": 2688,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_2bc5bf0b46ce.webp",
-          "width": 360,
-          "height": 154
-        },
         "preview": {
           "path": "media/preview/img_2bc5bf0b46ce.webp",
-          "width": 1440,
-          "height": 617
+          "width": 960,
+          "height": 411
         }
       },
       "prompt_entries": [
@@ -200,15 +185,10 @@
       "width": 6272,
       "height": 2688,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_4910c1d1df70.webp",
-          "width": 360,
-          "height": 154
-        },
         "preview": {
           "path": "media/preview/img_4910c1d1df70.webp",
-          "width": 1440,
-          "height": 617
+          "width": 960,
+          "height": 411
         }
       },
       "prompt_entries": [

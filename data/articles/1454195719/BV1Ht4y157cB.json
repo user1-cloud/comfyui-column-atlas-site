@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0.0",
+  "schema_version": "2.1.0",
   "article_id": "BV1Ht4y157cB",
   "author_uid": "1454195719",
   "title": "了使开该，了等了，该开始了",
@@ -17,15 +17,10 @@
       "width": 1286,
       "height": 805,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_d2eabd422c97.webp",
-          "width": 360,
-          "height": 225
-        },
         "preview": {
           "path": "media/preview/img_d2eabd422c97.webp",
-          "width": 1286,
-          "height": 805
+          "width": 960,
+          "height": 601
         }
       },
       "prompt_entries": [],

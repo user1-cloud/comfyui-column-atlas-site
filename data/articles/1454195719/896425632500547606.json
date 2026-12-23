@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0.0",
+  "schema_version": "2.1.0",
   "article_id": "896425632500547606",
   "author_uid": "1454195719",
   "title": "我参与了投票​梅西在中国的评价 我投给了“哟西”",
@@ -17,15 +17,10 @@
       "width": 980,
       "height": 612,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_e258fdb3d50e.webp",
-          "width": 360,
-          "height": 225
-        },
         "preview": {
           "path": "media/preview/img_e258fdb3d50e.webp",
-          "width": 980,
-          "height": 612
+          "width": 960,
+          "height": 600
         }
       },
       "prompt_entries": [],

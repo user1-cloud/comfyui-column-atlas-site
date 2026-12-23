@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0.0",
+  "schema_version": "2.1.0",
   "article_id": "1267637151929991171",
   "author_uid": "1454195719",
   "title": "【Anima】珂莱塔",
@@ -17,15 +17,10 @@
       "width": 3520,
       "height": 4736,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_6415a07e6de9.webp",
-          "width": 360,
-          "height": 484
-        },
         "preview": {
           "path": "media/preview/img_6415a07e6de9.webp",
-          "width": 1440,
-          "height": 1937
+          "width": 960,
+          "height": 1292
         }
       },
       "prompt_entries": [

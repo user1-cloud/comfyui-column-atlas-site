@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0.0",
+  "schema_version": "2.1.0",
   "article_id": "1253911402866802688",
   "author_uid": "1454195719",
   "title": "“高冷西装的硬核才是王道，你的萌系鲸娘根本没技巧”",
@@ -17,15 +17,10 @@
       "width": 1296,
       "height": 729,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_c61a74b28eb4.webp",
-          "width": 360,
-          "height": 202
-        },
         "preview": {
           "path": "media/preview/img_c61a74b28eb4.webp",
-          "width": 1296,
-          "height": 729
+          "width": 960,
+          "height": 540
         }
       },
       "prompt_entries": [],

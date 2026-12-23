@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0.0",
+  "schema_version": "2.1.0",
   "article_id": "1269445887240699906",
   "author_uid": "1454195719",
   "title": "【AI】666漂子这期在教学楼摸到专武了 四区兄弟秒开仙豪模式",
@@ -17,15 +17,10 @@
       "width": 1890,
       "height": 1063,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_89e087aa51ee.webp",
-          "width": 360,
-          "height": 202
-        },
         "preview": {
           "path": "media/preview/img_89e087aa51ee.webp",
-          "width": 1440,
-          "height": 810
+          "width": 960,
+          "height": 540
         }
       },
       "prompt_entries": [],

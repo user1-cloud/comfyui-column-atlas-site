@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0.0",
+  "schema_version": "2.1.0",
   "article_id": "1272089014398091289",
   "author_uid": "1454195719",
   "title": "【终末地】女管の东京闪景",
@@ -17,15 +17,10 @@
       "width": 1920,
       "height": 1080,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_0934be207b35.webp",
-          "width": 360,
-          "height": 202
-        },
         "preview": {
           "path": "media/preview/img_0934be207b35.webp",
-          "width": 1440,
-          "height": 810
+          "width": 960,
+          "height": 540
         }
       },
       "prompt_entries": [],

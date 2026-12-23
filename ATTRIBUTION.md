@@ -2,7 +2,7 @@
 
 - Column titles, prompts, author names, images and any other original content remain the property of their respective authors.
 - This site indexes only public information, keeps original links (`https://www.bilibili.com/read/cv<id>`) and does not claim any additional license.
-- Original images are never stored in this repository; only sanitized thumbnails and previews are generated for display, with an external link back to the original image URL.
+- Original images are never stored in this repository; only one sanitized WebP preview per image is generated for display, with an external link back to the original image URL.
 - LoRA model names and filenames are shown for identification purposes only. External lookup links search by the SHA256 hash when available, falling back to a model-name search only when no valid hash is known; neither guarantees that a matching model exists.
 - To request a correction or removal, open an issue in this repository or contact the original author.
 

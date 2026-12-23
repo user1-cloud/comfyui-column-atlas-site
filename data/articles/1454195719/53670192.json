@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0.0",
+  "schema_version": "2.1.0",
   "article_id": "53670192",
   "author_uid": "1454195719",
   "title": "【krea2】动漫海报测试",
@@ -17,15 +17,10 @@
       "width": 2688,
       "height": 1520,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_0ab36b63f76d.webp",
-          "width": 360,
-          "height": 204
-        },
         "preview": {
           "path": "media/preview/img_0ab36b63f76d.webp",
-          "width": 1440,
-          "height": 814
+          "width": 960,
+          "height": 543
         }
       },
       "prompt_entries": [
@@ -114,15 +109,10 @@
       "width": 2688,
       "height": 1520,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_b062959864c6.webp",
-          "width": 360,
-          "height": 204
-        },
         "preview": {
           "path": "media/preview/img_b062959864c6.webp",
-          "width": 1440,
-          "height": 814
+          "width": 960,
+          "height": 543
         }
       },
       "prompt_entries": [
@@ -211,15 +201,10 @@
       "width": 2688,
       "height": 1520,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_6e13193cc4c8.webp",
-          "width": 360,
-          "height": 204
-        },
         "preview": {
           "path": "media/preview/img_6e13193cc4c8.webp",
-          "width": 1440,
-          "height": 814
+          "width": 960,
+          "height": 543
         }
       },
       "prompt_entries": [
@@ -308,15 +293,10 @@
       "width": 2688,
       "height": 1520,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_852d2d7ace7a.webp",
-          "width": 360,
-          "height": 204
-        },
         "preview": {
           "path": "media/preview/img_852d2d7ace7a.webp",
-          "width": 1440,
-          "height": 814
+          "width": 960,
+          "height": 543
         }
       },
       "prompt_entries": [
@@ -405,15 +385,10 @@
       "width": 2688,
       "height": 1520,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_e7588436eee3.webp",
-          "width": 360,
-          "height": 204
-        },
         "preview": {
           "path": "media/preview/img_e7588436eee3.webp",
-          "width": 1440,
-          "height": 814
+          "width": 960,
+          "height": 543
         }
       },
       "prompt_entries": [
@@ -502,15 +477,10 @@
       "width": 2688,
       "height": 1520,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_c3acd79d6697.webp",
-          "width": 360,
-          "height": 204
-        },
         "preview": {
           "path": "media/preview/img_c3acd79d6697.webp",
-          "width": 1440,
-          "height": 814
+          "width": 960,
+          "height": 543
         }
       },
       "prompt_entries": [
@@ -599,15 +569,10 @@
       "width": 2688,
       "height": 1520,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_ed8c40d1ad3e.webp",
-          "width": 360,
-          "height": 204
-        },
         "preview": {
           "path": "media/preview/img_ed8c40d1ad3e.webp",
-          "width": 1440,
-          "height": 814
+          "width": 960,
+          "height": 543
         }
       },
       "prompt_entries": [
@@ -696,15 +661,10 @@
       "width": 2688,
       "height": 1520,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_7f6047bcd4f6.webp",
-          "width": 360,
-          "height": 204
-        },
         "preview": {
           "path": "media/preview/img_7f6047bcd4f6.webp",
-          "width": 1440,
-          "height": 814
+          "width": 960,
+          "height": 543
         }
       },
       "prompt_entries": [

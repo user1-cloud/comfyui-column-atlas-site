@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0.0",
+  "schema_version": "2.1.0",
   "article_id": "53588902",
   "author_uid": "1454195719",
   "title": "【Krea 2】杂图分享20261024",
@@ -17,15 +17,10 @@
       "width": 2720,
       "height": 1536,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_c1dc299d0323.webp",
-          "width": 360,
-          "height": 203
-        },
         "preview": {
           "path": "media/preview/img_c1dc299d0323.webp",
-          "width": 1440,
-          "height": 813
+          "width": 960,
+          "height": 542
         }
       },
       "prompt_entries": [
@@ -114,15 +109,10 @@
       "width": 2720,
       "height": 1536,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_9d58f82a765b.webp",
-          "width": 360,
-          "height": 203
-        },
         "preview": {
           "path": "media/preview/img_9d58f82a765b.webp",
-          "width": 1440,
-          "height": 813
+          "width": 960,
+          "height": 542
         }
       },
       "prompt_entries": [
@@ -211,15 +201,10 @@
       "width": 2720,
       "height": 1536,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_ebd8a35734cc.webp",
-          "width": 360,
-          "height": 203
-        },
         "preview": {
           "path": "media/preview/img_ebd8a35734cc.webp",
-          "width": 1440,
-          "height": 813
+          "width": 960,
+          "height": 542
         }
       },
       "prompt_entries": [
@@ -308,15 +293,10 @@
       "width": 2720,
       "height": 1536,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_eba6140f1f35.webp",
-          "width": 360,
-          "height": 203
-        },
         "preview": {
           "path": "media/preview/img_eba6140f1f35.webp",
-          "width": 1440,
-          "height": 813
+          "width": 960,
+          "height": 542
         }
       },
       "prompt_entries": [
@@ -405,15 +385,10 @@
       "width": 2720,
       "height": 1536,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_7c04878b4045.webp",
-          "width": 360,
-          "height": 203
-        },
         "preview": {
           "path": "media/preview/img_7c04878b4045.webp",
-          "width": 1440,
-          "height": 813
+          "width": 960,
+          "height": 542
         }
       },
       "prompt_entries": [
@@ -502,15 +477,10 @@
       "width": 2720,
       "height": 1536,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_63b622b90e5d.webp",
-          "width": 360,
-          "height": 203
-        },
         "preview": {
           "path": "media/preview/img_63b622b90e5d.webp",
-          "width": 1440,
-          "height": 813
+          "width": 960,
+          "height": 542
         }
       },
       "prompt_entries": [
@@ -599,15 +569,10 @@
       "width": 2720,
       "height": 1536,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_b5d47aee6750.webp",
-          "width": 360,
-          "height": 203
-        },
         "preview": {
           "path": "media/preview/img_b5d47aee6750.webp",
-          "width": 1440,
-          "height": 813
+          "width": 960,
+          "height": 542
         }
       },
       "prompt_entries": [
@@ -696,15 +661,10 @@
       "width": 2720,
       "height": 1536,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_26ee9809fd4a.webp",
-          "width": 360,
-          "height": 203
-        },
         "preview": {
           "path": "media/preview/img_26ee9809fd4a.webp",
-          "width": 1440,
-          "height": 813
+          "width": 960,
+          "height": 542
         }
       },
       "prompt_entries": [
@@ -793,15 +753,10 @@
       "width": 2720,
       "height": 1536,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_d4f1746e1688.webp",
-          "width": 360,
-          "height": 203
-        },
         "preview": {
           "path": "media/preview/img_d4f1746e1688.webp",
-          "width": 1440,
-          "height": 813
+          "width": 960,
+          "height": 542
         }
       },
       "prompt_entries": [
@@ -890,15 +845,10 @@
       "width": 2720,
       "height": 1536,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_a4b2f4360702.webp",
-          "width": 360,
-          "height": 203
-        },
         "preview": {
           "path": "media/preview/img_a4b2f4360702.webp",
-          "width": 1440,
-          "height": 813
+          "width": 960,
+          "height": 542
         }
       },
       "prompt_entries": [
@@ -987,15 +937,10 @@
       "width": 2720,
       "height": 1536,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_eedf65a2e683.webp",
-          "width": 360,
-          "height": 203
-        },
         "preview": {
           "path": "media/preview/img_eedf65a2e683.webp",
-          "width": 1440,
-          "height": 813
+          "width": 960,
+          "height": 542
         }
       },
       "prompt_entries": [
@@ -1084,15 +1029,10 @@
       "width": 2720,
       "height": 1536,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_b580d5943442.webp",
-          "width": 360,
-          "height": 203
-        },
         "preview": {
           "path": "media/preview/img_b580d5943442.webp",
-          "width": 1440,
-          "height": 813
+          "width": 960,
+          "height": 542
         }
       },
       "prompt_entries": [
@@ -1181,15 +1121,10 @@
       "width": 2720,
       "height": 1536,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_365d2bbcb3df.webp",
-          "width": 360,
-          "height": 203
-        },
         "preview": {
           "path": "media/preview/img_365d2bbcb3df.webp",
-          "width": 1440,
-          "height": 813
+          "width": 960,
+          "height": 542
         }
       },
       "prompt_entries": [
@@ -1278,15 +1213,10 @@
       "width": 2720,
       "height": 1536,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_44b60921d4d3.webp",
-          "width": 360,
-          "height": 203
-        },
         "preview": {
           "path": "media/preview/img_44b60921d4d3.webp",
-          "width": 1440,
-          "height": 813
+          "width": 960,
+          "height": 542
         }
       },
       "prompt_entries": [
@@ -1375,15 +1305,10 @@
       "width": 2720,
       "height": 1536,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_28dc3f65ab93.webp",
-          "width": 360,
-          "height": 203
-        },
         "preview": {
           "path": "media/preview/img_28dc3f65ab93.webp",
-          "width": 1440,
-          "height": 813
+          "width": 960,
+          "height": 542
         }
       },
       "prompt_entries": [
@@ -1472,15 +1397,10 @@
       "width": 2720,
       "height": 1536,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_5308cc8739a8.webp",
-          "width": 360,
-          "height": 203
-        },
         "preview": {
           "path": "media/preview/img_5308cc8739a8.webp",
-          "width": 1440,
-          "height": 813
+          "width": 960,
+          "height": 542
         }
       },
       "prompt_entries": [

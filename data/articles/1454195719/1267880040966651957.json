@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0.0",
+  "schema_version": "2.1.0",
   "article_id": "1267880040966651957",
   "author_uid": "1454195719",
   "title": "【Moss】本子生成测试",
@@ -17,15 +17,10 @@
       "width": 1248,
       "height": 1680,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_69adb3d9966e.webp",
-          "width": 360,
-          "height": 485
-        },
         "preview": {
           "path": "media/preview/img_69adb3d9966e.webp",
-          "width": 1248,
-          "height": 1680
+          "width": 960,
+          "height": 1292
         }
       },
       "prompt_entries": [

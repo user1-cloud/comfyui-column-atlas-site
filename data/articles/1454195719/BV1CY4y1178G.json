@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0.0",
+  "schema_version": "2.1.0",
   "article_id": "BV1CY4y1178G",
   "author_uid": "1454195719",
   "title": "【CODM】一名赛车玩家在一局地面战争中能做出什么",
@@ -17,15 +17,10 @@
       "width": 1599,
       "height": 999,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_7e4c3038ccc4.webp",
-          "width": 360,
-          "height": 225
-        },
         "preview": {
           "path": "media/preview/img_7e4c3038ccc4.webp",
-          "width": 1440,
-          "height": 900
+          "width": 960,
+          "height": 600
         }
       },
       "prompt_entries": [],

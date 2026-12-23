@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0.0",
+  "schema_version": "2.1.0",
   "article_id": "1267223082728161284",
   "author_uid": "1454195719",
   "title": "随便更张图",
@@ -17,15 +17,10 @@
       "width": 1024,
       "height": 1024,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_6904b34dc5a9.webp",
-          "width": 360,
-          "height": 360
-        },
         "preview": {
           "path": "media/preview/img_6904b34dc5a9.webp",
-          "width": 1024,
-          "height": 1024
+          "width": 960,
+          "height": 960
         }
       },
       "prompt_entries": [],

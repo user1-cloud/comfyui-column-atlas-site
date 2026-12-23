@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0.0",
+  "schema_version": "2.1.0",
   "article_id": "1270185291646238721",
   "author_uid": "1454195719",
   "title": "视频模型的开源盛世",
@@ -17,15 +17,10 @@
       "width": 1672,
       "height": 940,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_241c4822800b.webp",
-          "width": 360,
-          "height": 202
-        },
         "preview": {
           "path": "media/preview/img_241c4822800b.webp",
-          "width": 1440,
-          "height": 810
+          "width": 960,
+          "height": 540
         }
       },
       "prompt_entries": [],

@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0.0",
+  "schema_version": "2.1.0",
   "article_id": "1272767911320092672",
   "author_uid": "1454195719",
   "title": "更一张莉莉",
@@ -17,15 +17,10 @@
       "width": 2368,
       "height": 1760,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_dd6180a172b1.webp",
-          "width": 360,
-          "height": 268
-        },
         "preview": {
           "path": "media/preview/img_dd6180a172b1.webp",
-          "width": 1440,
-          "height": 1070
+          "width": 960,
+          "height": 714
         }
       },
       "prompt_entries": [

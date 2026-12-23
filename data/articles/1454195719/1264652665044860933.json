@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0.0",
+  "schema_version": "2.1.0",
   "article_id": "1264652665044860933",
   "author_uid": "1454195719",
   "title": "【Krea2】一些动漫海报主题 AI 图",
@@ -17,15 +17,10 @@
       "width": 1920,
       "height": 1080,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_54b5d2bd9314.webp",
-          "width": 360,
-          "height": 202
-        },
         "preview": {
           "path": "media/preview/img_54b5d2bd9314.webp",
-          "width": 1440,
-          "height": 810
+          "width": 960,
+          "height": 540
         }
       },
       "prompt_entries": [],

@@ -1,4 +1,4 @@
-schema_version: "2.0.0"
+schema_version: "2.1.0"
 
 sources:
   # LoginAnonymous 的 B 站账号。可被 ATLAS_UIDS / --uid 覆盖；登录 Cookie 只从环境变量 BILIBILI_COOKIE 读取。
@@ -10,6 +10,8 @@ sources:
     cookie_env: "BILIBILI_COOKIE"
     timeout_s: 20.0
     page_size: 30
+    # 单篇图文最多保留的图片数（超出不下载，优先保留含工作流的图片）
+    max_images_per_article: 10
     api_base: "https://api.bilibili.com"
     web_base: "https://www.bilibili.com"
 
@@ -27,8 +29,8 @@ models:
   name_overrides: {}
 
 media:
-  thumbnail_max_width: 360
-  preview_max_width: 1440
+  # 每张图只生成一张 WebP 预览图（卡片、画廊、灯箱共用）
+  image_max_width: 960
   webp_quality: 82
 
 privacy:

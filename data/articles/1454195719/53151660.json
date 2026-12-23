@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0.0",
+  "schema_version": "2.1.0",
   "article_id": "53151660",
   "author_uid": "1454195719",
   "title": "5060生成臭鸡炸炸炸",
@@ -17,15 +17,10 @@
       "width": 1760,
       "height": 2368,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_755f093853e5.webp",
-          "width": 360,
-          "height": 484
-        },
         "preview": {
           "path": "media/preview/img_755f093853e5.webp",
-          "width": 1440,
-          "height": 1937
+          "width": 960,
+          "height": 1292
         }
       },
       "prompt_entries": [

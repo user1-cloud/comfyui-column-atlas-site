@@ -43,6 +43,14 @@ $atlas = "..\comfyui-column-atlas-template\.venv\Scripts\atlas.exe"
 .\sync.ps1
 ```
 
+如果还想自动提交、推送并等待网站部署，运行：
+
+```powershell
+.\sync-and-push.ps1
+```
+
+它会在 `sync.ps1` 成功后暂存全部变更，根据新旧数据对比自动生成详细提交说明（新增/更新/删除的专栏、图片、工作流、LoRA 模型、媒体文件等），提交并推送到当前分支，随后等待 GitHub Actions 的 `deploy-pages` 工作流完成。可选参数：`-DryRun`（只运行并打印提交说明，不提交）、`-SkipPush`（只本地提交）、`-NoWatch`（推送后不等待部署）、`-SkipSync`（跳过同步，直接处理当前已有变更）、`-Note "说明"`（附加一行说明）。
+
 构建结果在 `dist/`，可本地打开，例如访问 `http://localhost:4321/comfyui-column-atlas-site/`：
 
 ```powershell
@@ -60,7 +68,7 @@ python -m http.server 4321 --directory dist
 | 路径 | 用途 |
 | --- | --- |
 | `data/` | 网页数据库与派生索引（提交） |
-| `public/media/` | 生成的 WebP 缩略图与预览图（提交） |
+| `public/media/` | 生成的 WebP 预览图（每图一张，提交） |
 | `.cache/`、`.originals/`、`logs/`、`dist/` | 本地缓存、原图、日志与构建产物（已忽略） |
 
 ## GitHub Actions
@@ -69,4 +77,4 @@ python -m http.server 4321 --directory dist
 
 ## 数据与版权
 
-内容来自维护者自己的 B 站专栏与本地整理记录，保留文章标题、作者 UID、发布时间与原文链接。图片与专栏版权归原作者所有；原图仅保存在本地忽略目录，站点展示的是规范化生成的 WebP 缩略图与预览图。
+内容来自维护者自己的 B 站专栏与本地整理记录，保留文章标题、作者 UID、发布时间与原文链接。图片与专栏版权归原作者所有；原图仅保存在本地忽略目录，站点展示的是规范化生成并剥离元数据的单张 WebP 预览图。

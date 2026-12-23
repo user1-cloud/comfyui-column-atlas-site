@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0.0",
+  "schema_version": "2.1.0",
   "article_id": "1284096652017139735",
   "author_uid": "1454195719",
   "title": "源 石 战 甲 ！",
@@ -17,15 +17,10 @@
       "width": 2048,
       "height": 1152,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_db8dd5347d1b.webp",
-          "width": 360,
-          "height": 202
-        },
         "preview": {
           "path": "media/preview/img_db8dd5347d1b.webp",
-          "width": 1440,
-          "height": 810
+          "width": 960,
+          "height": 540
         }
       },
       "prompt_entries": [],

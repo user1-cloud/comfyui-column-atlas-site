@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0.0",
+  "schema_version": "2.1.0",
   "article_id": "1273161141290270728",
   "author_uid": "1454195719",
   "title": "【Krea 2】一张老飞宇",
@@ -17,15 +17,10 @@
       "width": 1760,
       "height": 2368,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_a6b3c9fe11fc.webp",
-          "width": 360,
-          "height": 484
-        },
         "preview": {
           "path": "media/preview/img_a6b3c9fe11fc.webp",
-          "width": 1440,
-          "height": 1937
+          "width": 960,
+          "height": 1292
         }
       },
       "prompt_entries": [
@@ -114,11 +109,6 @@
       "width": 592,
       "height": 9,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_1e84aad53711.webp",
-          "width": 360,
-          "height": 5
-        },
         "preview": {
           "path": "media/preview/img_1e84aad53711.webp",
           "width": 592,

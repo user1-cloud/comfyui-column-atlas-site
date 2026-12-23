@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0.0",
+  "schema_version": "2.1.0",
   "article_id": "1267231861623488521",
   "author_uid": "1454195719",
   "title": "蔚蓝档案",
@@ -17,11 +17,6 @@
       "width": 896,
       "height": 1184,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_588b8ef3942b.webp",
-          "width": 360,
-          "height": 476
-        },
         "preview": {
           "path": "media/preview/img_588b8ef3942b.webp",
           "width": 896,
@@ -39,11 +34,6 @@
       "width": 896,
       "height": 1184,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_f775e0a5133d.webp",
-          "width": 360,
-          "height": 476
-        },
         "preview": {
           "path": "media/preview/img_f775e0a5133d.webp",
           "width": 896,
@@ -61,11 +51,6 @@
       "width": 896,
       "height": 1184,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_5a440cfadcda.webp",
-          "width": 360,
-          "height": 476
-        },
         "preview": {
           "path": "media/preview/img_5a440cfadcda.webp",
           "width": 896,
@@ -83,11 +68,6 @@
       "width": 896,
       "height": 1184,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_c511d8e2b33a.webp",
-          "width": 360,
-          "height": 476
-        },
         "preview": {
           "path": "media/preview/img_c511d8e2b33a.webp",
           "width": 896,
@@ -105,11 +85,6 @@
       "width": 896,
       "height": 1184,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_aedad4b9545a.webp",
-          "width": 360,
-          "height": 476
-        },
         "preview": {
           "path": "media/preview/img_aedad4b9545a.webp",
           "width": 896,
@@ -127,11 +102,6 @@
       "width": 896,
       "height": 1184,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_502a1e88e636.webp",
-          "width": 360,
-          "height": 476
-        },
         "preview": {
           "path": "media/preview/img_502a1e88e636.webp",
           "width": 896,
@@ -149,11 +119,6 @@
       "width": 896,
       "height": 1184,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_0de2489ff0b4.webp",
-          "width": 360,
-          "height": 476
-        },
         "preview": {
           "path": "media/preview/img_0de2489ff0b4.webp",
           "width": 896,
@@ -171,11 +136,6 @@
       "width": 896,
       "height": 1184,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_00b5ffa3ea67.webp",
-          "width": 360,
-          "height": 476
-        },
         "preview": {
           "path": "media/preview/img_00b5ffa3ea67.webp",
           "width": 896,

@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0.0",
+  "schema_version": "2.1.0",
   "article_id": "1027861750705291264",
   "author_uid": "1454195719",
   "title": "Lost Rivers，但是升高24个调并且加速为4倍",
@@ -17,11 +17,6 @@
       "width": 640,
       "height": 480,
       "derivatives": {
-        "thumbnail": {
-          "path": "media/thumb/img_227af024c5a3.webp",
-          "width": 360,
-          "height": 270
-        },
         "preview": {
           "path": "media/preview/img_227af024c5a3.webp",
           "width": 640,
